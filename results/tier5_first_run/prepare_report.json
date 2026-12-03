@@ -1,0 +1,76 @@
+{
+  "files": {
+    "Friday-02-03-2018.csv": 6311371,
+    "Friday-16-02-2018.csv": 7390266,
+    "Friday-23-02-2018.csv": 5976481,
+    "Thursday-01-03-2018.csv": 6551401,
+    "Thursday-15-02-2018.csv": 5410102,
+    "Thursday-22-02-2018.csv": 6071153,
+    "Tuesday-20-02-2018.csv": 6054702,
+    "Wednesday-14-02-2018.csv": 5898350,
+    "Wednesday-21-02-2018.csv": 6962593,
+    "Wednesday-28-02-2018.csv": 6568726
+  },
+  "flows_total": 63195145,
+  "kept": 3925364,
+  "eligible": 3251946,
+  "labels_all_flows": {
+    "BENIGN": 59353486,
+    "Botnet Ares": 143183,
+    "DoS Hulk": 1803246,
+    "FTP-BruteForce": 298874,
+    "Web Attack - Brute Force": 268,
+    "Web Attack - XSS": 117,
+    "Web Attack - SQL": 53,
+    "Infiltration - NMAP Portscan": 89374,
+    "Infiltration - Communication Victim Attacker": 204,
+    "Infiltration - Dropbox Download": 113,
+    "DoS GoldenEye": 26861,
+    "DoS Slowloris": 10770,
+    "DDoS-LOIC-HTTP": 289328,
+    "DDoS-LOIC-UDP": 2778,
+    "SSH-BruteForce": 94197,
+    "DDoS-HOIC": 1082293
+  },
+  "kept_before_caps": {
+    "BENIGN": 2967250,
+    "DoS Hulk": 1803160,
+    "DDoS": 1374148,
+    "Bot": 142921,
+    "SSH-Patator": 94197,
+    "PortScan": 89374,
+    "DoS GoldenEye": 22560,
+    "DoS slowloris": 8490,
+    "Infiltration": 289,
+    "Web": 283
+  },
+  "caps": {
+    "benign": 3000000,
+    "attack_per_family": 300000
+  },
+  "categories_eligible": {
+    "BENIGN": 2368833,
+    "DoS": 631049,
+    "Bot": 142921,
+    "BruteForce": 94197,
+    "Scan": 14374,
+    "Infiltration": 289,
+    "Web": 283
+  },
+  "source_type_by_category": {
+    "BENIGN|dedicated": 3,
+    "BENIGN|mixed": 2368830,
+    "Bot|mixed": 142921,
+    "BruteForce|dedicated": 94197,
+    "DoS|dedicated": 631049,
+    "Infiltration|mixed": 289,
+    "Scan|mixed": 14374,
+    "Web|dedicated": 283
+  },
+  "time_range": [
+    "2018-02-14 12:28:10.760841",
+    "2018-03-03 00:38:28.460793"
+  ],
+  "windows": "computed per capture day (file); 24h service popularity has no cross-day history",
+  "runtime_s": 1729
+}

@@ -1,0 +1,59 @@
+[2018] 10 CSV files | benign sample rate 0.05 | 2017 features: 82
+[2018] windows are computed PER CAPTURE DAY (one file at a time) to bound memory
+   Friday-02-03-2018.csv                           6,311,371 flows | kept 451,339 | 173s | RAM used 1.9 GB
+   Friday-16-02-2018.csv                           7,390,266 flows | kept 2,077,074 | 366s | RAM used 3.5 GB
+   Friday-23-02-2018.csv                           5,976,481 flows | kept 298,418 | 524s | RAM used 3.4 GB
+   Thursday-01-03-2018.csv                         6,551,401 flows | kept 365,449 | 700s | RAM used 3.2 GB
+   Thursday-15-02-2018.csv                         5,410,102 flows | kept 299,113 | 840s | RAM used 4.3 GB
+   Thursday-22-02-2018.csv                         6,071,153 flows | kept 303,234 | 1004s | RAM used 3.6 GB
+   Tuesday-20-02-2018.csv                          6,054,702 flows | kept 578,979 | 1168s | RAM used 3.7 GB
+   Wednesday-14-02-2018.csv                        5,898,350 flows | kept 374,685 | 1325s | RAM used 4.1 GB
+   Wednesday-21-02-2018.csv                        6,962,593 flows | kept 1,378,488 | 1512s | RAM used 5.0 GB
+   Wednesday-28-02-2018.csv                        6,568,726 flows | kept 375,893 | 1694s | RAM used 5.3 GB
+{
+  "flows_total": 63195145,
+  "kept": 3925364,
+  "eligible": 3251946,
+  "labels_all_flows": {
+    "BENIGN": 59353486,
+    "Botnet Ares": 143183,
+    "DoS Hulk": 1803246,
+    "FTP-BruteForce": 298874,
+    "Web Attack - Brute Force": 268,
+    "Web Attack - XSS": 117,
+    "Web Attack - SQL": 53,
+    "Infiltration - NMAP Portscan": 89374,
+    "Infiltration - Communication Victim Attacker": 204,
+    "Infiltration - Dropbox Download": 113,
+    "DoS GoldenEye": 26861,
+    "DoS Slowloris": 10770,
+    "DDoS-LOIC-HTTP": 289328,
+    "DDoS-LOIC-UDP": 2778,
+    "SSH-BruteForce": 94197,
+    "DDoS-HOIC": 1082293
+  },
+  "categories_eligible": {
+    "BENIGN": 2368833,
+    "DoS": 631049,
+    "Bot": 142921,
+    "BruteForce": 94197,
+    "Scan": 14374,
+    "Infiltration": 289,
+    "Web": 283
+  },
+  "source_type_by_category": {
+    "BENIGN|dedicated": 3,
+    "BENIGN|mixed": 2368830,
+    "Bot|mixed": 142921,
+    "BruteForce|dedicated": 94197,
+    "DoS|dedicated": 631049,
+    "Infiltration|mixed": 289,
+    "Scan|mixed": 14374,
+    "Web|dedicated": 283
+  },
+  "time_range": [
+    "2018-02-14 12:28:10.760841",
+    "2018-03-03 00:38:28.460793"
+  ]
+}
+[2018] prepared in 1729s -> /kaggle/working/nsids/transfer2018 | RAM used 6.1 GB

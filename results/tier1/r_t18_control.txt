@@ -1,0 +1,173 @@
+[control] device=cuda | 2018 benign calib split: fit 829,409 / early-stop 118,487 / threshold 236,974 | test benign 1,183,963 | categories ['Bot', 'BruteForce', 'DoS', 'Scan', 'Web']
+   epoch  1 | train mse 0.30697 | val-benign mse 0.10734
+   epoch  2 | train mse 0.07556 | val-benign mse 0.06075
+   epoch  3 | train mse 0.05114 | val-benign mse 0.04419
+   epoch  4 | train mse 0.03921 | val-benign mse 0.03667
+   epoch  5 | train mse 0.03368 | val-benign mse 0.03224
+   epoch  6 | train mse 0.03025 | val-benign mse 0.03704
+   epoch  7 | train mse 0.02829 | val-benign mse 0.02815
+   epoch  8 | train mse 0.02681 | val-benign mse 0.02670
+   epoch  9 | train mse 0.02581 | val-benign mse 0.02555
+   epoch 10 | train mse 0.02490 | val-benign mse 0.02490
+   epoch 11 | train mse 0.02406 | val-benign mse 0.02403
+   epoch 12 | train mse 0.02345 | val-benign mse 0.02354
+   epoch 13 | train mse 0.02286 | val-benign mse 0.02294
+   epoch 14 | train mse 0.02237 | val-benign mse 0.02288
+   epoch 15 | train mse 0.02168 | val-benign mse 0.02174
+   epoch  1 | train mse 0.23645 | val-benign mse 0.07211
+   epoch  2 | train mse 0.05163 | val-benign mse 0.03951
+   epoch  3 | train mse 0.03216 | val-benign mse 0.02639
+   epoch  4 | train mse 0.02330 | val-benign mse 0.02094
+   epoch  5 | train mse 0.01917 | val-benign mse 0.01768
+   epoch  6 | train mse 0.01659 | val-benign mse 0.01593
+   epoch  7 | train mse 0.01484 | val-benign mse 0.01419
+   epoch  8 | train mse 0.01375 | val-benign mse 0.01324
+   epoch  9 | train mse 0.01279 | val-benign mse 0.01245
+   epoch 10 | train mse 0.01203 | val-benign mse 0.01171
+   epoch 11 | train mse 0.01139 | val-benign mse 0.01112
+   epoch 12 | train mse 0.01084 | val-benign mse 0.01059
+   epoch 13 | train mse 0.01042 | val-benign mse 0.01022
+   epoch 14 | train mse 0.01004 | val-benign mse 0.00982
+   epoch 15 | train mse 0.00968 | val-benign mse 0.00966
+[control] seed 42 done
+   epoch  1 | train mse 0.31961 | val-benign mse 0.11546
+   epoch  2 | train mse 0.07732 | val-benign mse 0.05911
+   epoch  3 | train mse 0.04835 | val-benign mse 0.04432
+   epoch  4 | train mse 0.03835 | val-benign mse 0.03736
+   epoch  5 | train mse 0.03339 | val-benign mse 0.03334
+   epoch  6 | train mse 0.02988 | val-benign mse 0.03088
+   epoch  7 | train mse 0.02710 | val-benign mse 0.02719
+   epoch  8 | train mse 0.02511 | val-benign mse 0.02583
+   epoch  9 | train mse 0.02380 | val-benign mse 0.02602
+   epoch 10 | train mse 0.02240 | val-benign mse 0.02324
+   epoch 11 | train mse 0.02130 | val-benign mse 0.02159
+   epoch 12 | train mse 0.02040 | val-benign mse 0.02068
+   epoch 13 | train mse 0.01963 | val-benign mse 0.02019
+   epoch 14 | train mse 0.01903 | val-benign mse 0.01958
+   epoch 15 | train mse 0.01862 | val-benign mse 0.01940
+   epoch  1 | train mse 0.25073 | val-benign mse 0.07710
+   epoch  2 | train mse 0.05245 | val-benign mse 0.04004
+   epoch  3 | train mse 0.03331 | val-benign mse 0.02861
+   epoch  4 | train mse 0.02542 | val-benign mse 0.02277
+   epoch  5 | train mse 0.02057 | val-benign mse 0.01888
+   epoch  6 | train mse 0.01750 | val-benign mse 0.01630
+   epoch  7 | train mse 0.01541 | val-benign mse 0.01475
+   epoch  8 | train mse 0.01396 | val-benign mse 0.01348
+   epoch  9 | train mse 0.01268 | val-benign mse 0.01236
+   epoch 10 | train mse 0.01174 | val-benign mse 0.01145
+   epoch 11 | train mse 0.01105 | val-benign mse 0.01077
+   epoch 12 | train mse 0.01053 | val-benign mse 0.01044
+   epoch 13 | train mse 0.01008 | val-benign mse 0.00991
+   epoch 14 | train mse 0.00972 | val-benign mse 0.00960
+   epoch 15 | train mse 0.00939 | val-benign mse 0.00944
+[control] seed 7 done
+   epoch  1 | train mse 0.28526 | val-benign mse 0.09548
+   epoch  2 | train mse 0.06993 | val-benign mse 0.06007
+   epoch  3 | train mse 0.04775 | val-benign mse 0.04376
+   epoch  4 | train mse 0.03716 | val-benign mse 0.03671
+   epoch  5 | train mse 0.03213 | val-benign mse 0.03169
+   epoch  6 | train mse 0.02847 | val-benign mse 0.02838
+   epoch  7 | train mse 0.02611 | val-benign mse 0.02638
+   epoch  8 | train mse 0.02446 | val-benign mse 0.02720
+   epoch  9 | train mse 0.02314 | val-benign mse 0.02460
+   epoch 10 | train mse 0.02218 | val-benign mse 0.02310
+   epoch 11 | train mse 0.02134 | val-benign mse 0.02184
+   epoch 12 | train mse 0.02049 | val-benign mse 0.02101
+   epoch 13 | train mse 0.01964 | val-benign mse 0.01989
+   epoch 14 | train mse 0.01897 | val-benign mse 0.01960
+   epoch 15 | train mse 0.01839 | val-benign mse 0.01874
+   epoch  1 | train mse 0.24300 | val-benign mse 0.07235
+   epoch  2 | train mse 0.05023 | val-benign mse 0.03689
+   epoch  3 | train mse 0.03054 | val-benign mse 0.02625
+   epoch  4 | train mse 0.02329 | val-benign mse 0.02111
+   epoch  5 | train mse 0.01928 | val-benign mse 0.01777
+   epoch  6 | train mse 0.01661 | val-benign mse 0.01565
+   epoch  7 | train mse 0.01485 | val-benign mse 0.01460
+   epoch  8 | train mse 0.01357 | val-benign mse 0.01308
+   epoch  9 | train mse 0.01262 | val-benign mse 0.01225
+   epoch 10 | train mse 0.01178 | val-benign mse 0.01151
+   epoch 11 | train mse 0.01119 | val-benign mse 0.01116
+   epoch 12 | train mse 0.01066 | val-benign mse 0.01056
+   epoch 13 | train mse 0.01020 | val-benign mse 0.01012
+   epoch 14 | train mse 0.00985 | val-benign mse 0.00985
+   epoch 15 | train mse 0.00951 | val-benign mse 0.00947
+[control] seed 13 done
+   epoch  1 | train mse 0.32451 | val-benign mse 0.10988
+   epoch  2 | train mse 0.07760 | val-benign mse 0.05888
+   epoch  3 | train mse 0.04817 | val-benign mse 0.04255
+   epoch  4 | train mse 0.03824 | val-benign mse 0.03554
+   epoch  5 | train mse 0.03321 | val-benign mse 0.03180
+   epoch  6 | train mse 0.02999 | val-benign mse 0.02999
+   epoch  7 | train mse 0.02783 | val-benign mse 0.02710
+   epoch  8 | train mse 0.02600 | val-benign mse 0.02618
+   epoch  9 | train mse 0.02480 | val-benign mse 0.02473
+   epoch 10 | train mse 0.02347 | val-benign mse 0.02346
+   epoch 11 | train mse 0.02234 | val-benign mse 0.02230
+   epoch 12 | train mse 0.02127 | val-benign mse 0.02127
+   epoch 13 | train mse 0.02069 | val-benign mse 0.02087
+   epoch 14 | train mse 0.01998 | val-benign mse 0.02011
+   epoch 15 | train mse 0.01949 | val-benign mse 0.01959
+   epoch  1 | train mse 0.24956 | val-benign mse 0.07632
+   epoch  2 | train mse 0.05365 | val-benign mse 0.04046
+   epoch  3 | train mse 0.03306 | val-benign mse 0.02790
+   epoch  4 | train mse 0.02466 | val-benign mse 0.02226
+   epoch  5 | train mse 0.02011 | val-benign mse 0.01876
+   epoch  6 | train mse 0.01750 | val-benign mse 0.01656
+   epoch  7 | train mse 0.01570 | val-benign mse 0.01507
+   epoch  8 | train mse 0.01439 | val-benign mse 0.01397
+   epoch  9 | train mse 0.01332 | val-benign mse 0.01287
+   epoch 10 | train mse 0.01245 | val-benign mse 0.01234
+   epoch 11 | train mse 0.01177 | val-benign mse 0.01168
+   epoch 12 | train mse 0.01122 | val-benign mse 0.01115
+   epoch 13 | train mse 0.01076 | val-benign mse 0.01080
+   epoch 14 | train mse 0.01033 | val-benign mse 0.01123
+   epoch 15 | train mse 0.01001 | val-benign mse 0.00988
+[control] seed 101 done
+   epoch  1 | train mse 0.31527 | val-benign mse 0.10483
+   epoch  2 | train mse 0.07272 | val-benign mse 0.05298
+   epoch  3 | train mse 0.04690 | val-benign mse 0.04164
+   epoch  4 | train mse 0.03831 | val-benign mse 0.03565
+   epoch  5 | train mse 0.03362 | val-benign mse 0.03304
+   epoch  6 | train mse 0.03024 | val-benign mse 0.03226
+   epoch  7 | train mse 0.02731 | val-benign mse 0.02599
+   epoch  8 | train mse 0.02496 | val-benign mse 0.02376
+   epoch  9 | train mse 0.02350 | val-benign mse 0.02261
+   epoch 10 | train mse 0.02249 | val-benign mse 0.02170
+   epoch 11 | train mse 0.02178 | val-benign mse 0.02124
+   epoch 12 | train mse 0.02115 | val-benign mse 0.02144
+   epoch 13 | train mse 0.02052 | val-benign mse 0.01998
+   epoch 14 | train mse 0.01991 | val-benign mse 0.01956
+   epoch 15 | train mse 0.01937 | val-benign mse 0.01891
+   epoch  1 | train mse 0.25502 | val-benign mse 0.07614
+   epoch  2 | train mse 0.05354 | val-benign mse 0.04063
+   epoch  3 | train mse 0.03446 | val-benign mse 0.02982
+   epoch  4 | train mse 0.02613 | val-benign mse 0.02434
+   epoch  5 | train mse 0.02135 | val-benign mse 0.01985
+   epoch  6 | train mse 0.01844 | val-benign mse 0.01754
+   epoch  7 | train mse 0.01652 | val-benign mse 0.01594
+   epoch  8 | train mse 0.01515 | val-benign mse 0.01464
+   epoch  9 | train mse 0.01400 | val-benign mse 0.01363
+   epoch 10 | train mse 0.01304 | val-benign mse 0.01260
+   epoch 11 | train mse 0.01224 | val-benign mse 0.01201
+   epoch 12 | train mse 0.01156 | val-benign mse 0.01133
+   epoch 13 | train mse 0.01096 | val-benign mse 0.01066
+   epoch 14 | train mse 0.01040 | val-benign mse 0.01028
+   epoch 15 | train mse 0.01002 | val-benign mse 0.01017
+[control] seed 2024 done
+
+[control] 2018, label-free systems, recall@1% (mean over seeds)
+category                   Bot  BruteForce    DoS   Scan    Web  macro  fpr@1%
+system                                                                        
+ae_2017_as_evaluated     0.000       0.000  0.001  0.399  0.007  0.081    0.01
+ae_retrained_2018        0.196       1.000  0.996  0.965  0.859  0.803    0.01
+ae_scaler_refit_2018     0.000       0.000  0.003  0.278  0.000  0.056    0.01
+rules_v1c_grounded_2017  0.000       0.032  0.035  0.000  0.000  0.013    0.01
+rules_v2_grounded_2017   0.000       0.032  0.035  0.000  0.000  0.013    0.01
+
+[control] reproduction of transfer2018 ae_flow+window: max |diff| recall@1% = 0.000000  (OK)
+
+[control] PRE-REGISTERED: scenario-B macro  rules_v1c 0.480 | rules_v2 0.487 (post-hoc) | ae_scaler_refit_2018 0.056 | ae_retrained_2018 0.803
+[control] 'rules transfer better' -> NOT supported
+[control] interpretation: rules_v1c grounded on 2017 benign = 0.013 vs grounded on 2018 = 0.480 (how much of the rules' transfer comes from local grounding)
+
+saved -> /kaggle/working/nsids/results/transfer2018_control.csv

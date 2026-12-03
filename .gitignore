@@ -1,0 +1,18 @@
+# datasets and intermediate outputs (download separately, see README)
+data/
+work/
+*.parquet
+*.npy
+*.npz
+nsids_*_outputs.zip
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

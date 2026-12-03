@@ -1,0 +1,210 @@
+[tier5] device cuda | 2017 eligible 1,705,735 | 2018 benign calib 1,184,870 (grounding 592,435 / thresholds 592,435) / test 1,183,963 | categories ['Bot', 'BruteForce', 'DoS', 'Scan', 'Web'] | systems ['ref', 'ltn_w1', 'ltn_w5', 'aug_w1', 'ltn_w1_local', 'aug_w1_local', 'rules_2018']
+seed   42 | 2018 Bot         | ref           recall@1% 0.000 fpr@1% 0.0099
+seed   42 | 2018 Bot         | ltn_w1        recall@1% 0.000 fpr@1% 0.0100
+seed   42 | 2018 Bot         | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed   42 | 2018 Bot         | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed   42 | 2018 Bot         | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0097
+seed   42 | 2018 Bot         | aug_w1_local  recall@1% 0.000 fpr@1% 0.0077
+seed   42 | 2018 Bot         | rules_2018    recall@1% 0.356 fpr@1% 0.0100
+   seed 42 Bot: 102s
+seed   42 | 2018 BruteForce  | ref           recall@1% 0.000 fpr@1% 0.0098
+seed   42 | 2018 BruteForce  | ltn_w1        recall@1% 0.000 fpr@1% 0.0000
+seed   42 | 2018 BruteForce  | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed   42 | 2018 BruteForce  | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed   42 | 2018 BruteForce  | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed   42 | 2018 BruteForce  | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed   42 | 2018 BruteForce  | rules_2018    recall@1% 0.998 fpr@1% 0.0100
+   seed 42 BruteForce: 109s
+seed   42 | 2018 DoS         | ref           recall@1% 0.000 fpr@1% 0.0098
+seed   42 | 2018 DoS         | ltn_w1        recall@1% 0.871 fpr@1% 0.0097
+seed   42 | 2018 DoS         | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed   42 | 2018 DoS         | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed   42 | 2018 DoS         | ltn_w1_local  recall@1% 0.574 fpr@1% 0.0098
+seed   42 | 2018 DoS         | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed   42 | 2018 DoS         | rules_2018    recall@1% 0.994 fpr@1% 0.0100
+   seed 42 DoS: 88s
+seed   42 | 2018 Scan        | ref           recall@1% 0.000 fpr@1% 0.0102
+seed   42 | 2018 Scan        | ltn_w1        recall@1% 0.000 fpr@1% 0.0000
+seed   42 | 2018 Scan        | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed   42 | 2018 Scan        | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed   42 | 2018 Scan        | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0098
+seed   42 | 2018 Scan        | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed   42 | 2018 Scan        | rules_2018    recall@1% 0.053 fpr@1% 0.0100
+   seed 42 Scan: 112s
+seed   42 | 2018 Web         | ref           recall@1% 0.000 fpr@1% 0.0098
+seed   42 | 2018 Web         | ltn_w1        recall@1% 0.000 fpr@1% 0.0098
+seed   42 | 2018 Web         | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed   42 | 2018 Web         | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed   42 | 2018 Web         | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0096
+seed   42 | 2018 Web         | aug_w1_local  recall@1% 0.000 fpr@1% 0.0095
+seed   42 | 2018 Web         | rules_2018    recall@1% 0.000 fpr@1% 0.0100
+   seed 42 Web: 99s
+seed    7 | 2018 Bot         | ref           recall@1% 0.000 fpr@1% 0.0098
+seed    7 | 2018 Bot         | ltn_w1        recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 Bot         | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 Bot         | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 Bot         | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0096
+seed    7 | 2018 Bot         | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 Bot         | rules_2018    recall@1% 0.356 fpr@1% 0.0100
+   seed 7 Bot: 147s
+seed    7 | 2018 BruteForce  | ref           recall@1% 0.000 fpr@1% 0.0098
+seed    7 | 2018 BruteForce  | ltn_w1        recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 BruteForce  | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 BruteForce  | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 BruteForce  | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 BruteForce  | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 BruteForce  | rules_2018    recall@1% 0.998 fpr@1% 0.0100
+   seed 7 BruteForce: 135s
+seed    7 | 2018 DoS         | ref           recall@1% 0.000 fpr@1% 0.0098
+seed    7 | 2018 DoS         | ltn_w1        recall@1% 0.936 fpr@1% 0.0098
+seed    7 | 2018 DoS         | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 DoS         | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 DoS         | ltn_w1_local  recall@1% 0.512 fpr@1% 0.0098
+seed    7 | 2018 DoS         | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 DoS         | rules_2018    recall@1% 0.994 fpr@1% 0.0100
+   seed 7 DoS: 89s
+seed    7 | 2018 Scan        | ref           recall@1% 0.000 fpr@1% 0.0101
+seed    7 | 2018 Scan        | ltn_w1        recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 Scan        | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 Scan        | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 Scan        | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 Scan        | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 Scan        | rules_2018    recall@1% 0.053 fpr@1% 0.0100
+   seed 7 Scan: 141s
+seed    7 | 2018 Web         | ref           recall@1% 0.000 fpr@1% 0.0098
+seed    7 | 2018 Web         | ltn_w1        recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 Web         | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 Web         | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 Web         | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0095
+seed    7 | 2018 Web         | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 Web         | rules_2018    recall@1% 0.000 fpr@1% 0.0100
+   seed 7 Web: 137s
+seed   13 | 2018 Bot         | ref           recall@1% 0.000 fpr@1% 0.0098
+seed   13 | 2018 Bot         | ltn_w1        recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 Bot         | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 Bot         | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 Bot         | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 Bot         | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 Bot         | rules_2018    recall@1% 0.356 fpr@1% 0.0100
+   seed 13 Bot: 143s
+seed   13 | 2018 BruteForce  | ref           recall@1% 0.994 fpr@1% 0.0099
+seed   13 | 2018 BruteForce  | ltn_w1        recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 BruteForce  | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 BruteForce  | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 BruteForce  | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0094
+seed   13 | 2018 BruteForce  | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 BruteForce  | rules_2018    recall@1% 0.998 fpr@1% 0.0100
+   seed 13 BruteForce: 134s
+seed   13 | 2018 DoS         | ref           recall@1% 0.007 fpr@1% 0.0100
+seed   13 | 2018 DoS         | ltn_w1        recall@1% 0.941 fpr@1% 0.0098
+seed   13 | 2018 DoS         | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 DoS         | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 DoS         | ltn_w1_local  recall@1% 0.943 fpr@1% 0.0099
+seed   13 | 2018 DoS         | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 DoS         | rules_2018    recall@1% 0.994 fpr@1% 0.0100
+   seed 13 DoS: 95s
+seed   13 | 2018 Scan        | ref           recall@1% 0.000 fpr@1% 0.0102
+seed   13 | 2018 Scan        | ltn_w1        recall@1% 0.000 fpr@1% 0.0094
+seed   13 | 2018 Scan        | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 Scan        | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 Scan        | ltn_w1_local  recall@1% 0.017 fpr@1% 0.0096
+seed   13 | 2018 Scan        | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 Scan        | rules_2018    recall@1% 0.053 fpr@1% 0.0100
+   seed 13 Scan: 121s
+seed   13 | 2018 Web         | ref           recall@1% 0.000 fpr@1% 0.0097
+seed   13 | 2018 Web         | ltn_w1        recall@1% 0.000 fpr@1% 0.0089
+seed   13 | 2018 Web         | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 Web         | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 Web         | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 Web         | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed   13 | 2018 Web         | rules_2018    recall@1% 0.000 fpr@1% 0.0100
+   seed 13 Web: 115s
+seed  101 | 2018 Bot         | ref           recall@1% 0.000 fpr@1% 0.0097
+seed  101 | 2018 Bot         | ltn_w1        recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 Bot         | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 Bot         | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 Bot         | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 Bot         | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 Bot         | rules_2018    recall@1% 0.356 fpr@1% 0.0100
+   seed 101 Bot: 133s
+seed  101 | 2018 BruteForce  | ref           recall@1% 0.000 fpr@1% 0.0099
+seed  101 | 2018 BruteForce  | ltn_w1        recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 BruteForce  | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 BruteForce  | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 BruteForce  | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 BruteForce  | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 BruteForce  | rules_2018    recall@1% 0.998 fpr@1% 0.0100
+   seed 101 BruteForce: 131s
+seed  101 | 2018 DoS         | ref           recall@1% 0.319 fpr@1% 0.0101
+seed  101 | 2018 DoS         | ltn_w1        recall@1% 0.796 fpr@1% 0.0059
+seed  101 | 2018 DoS         | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 DoS         | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 DoS         | ltn_w1_local  recall@1% 0.100 fpr@1% 0.0097
+seed  101 | 2018 DoS         | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 DoS         | rules_2018    recall@1% 0.994 fpr@1% 0.0100
+   seed 101 DoS: 88s
+seed  101 | 2018 Scan        | ref           recall@1% 0.000 fpr@1% 0.0102
+seed  101 | 2018 Scan        | ltn_w1        recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 Scan        | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 Scan        | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 Scan        | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 Scan        | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 Scan        | rules_2018    recall@1% 0.053 fpr@1% 0.0100
+   seed 101 Scan: 127s
+seed  101 | 2018 Web         | ref           recall@1% 0.000 fpr@1% 0.0099
+seed  101 | 2018 Web         | ltn_w1        recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 Web         | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 Web         | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 Web         | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 Web         | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 Web         | rules_2018    recall@1% 0.000 fpr@1% 0.0100
+   seed 101 Web: 120s
+seed 2024 | 2018 Bot         | ref           recall@1% 0.000 fpr@1% 0.0097
+seed 2024 | 2018 Bot         | ltn_w1        recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 Bot         | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 Bot         | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 Bot         | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0096
+seed 2024 | 2018 Bot         | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 Bot         | rules_2018    recall@1% 0.356 fpr@1% 0.0100
+   seed 2024 Bot: 115s
+seed 2024 | 2018 BruteForce  | ref           recall@1% 0.002 fpr@1% 0.0097
+seed 2024 | 2018 BruteForce  | ltn_w1        recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 BruteForce  | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 BruteForce  | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 BruteForce  | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 BruteForce  | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 BruteForce  | rules_2018    recall@1% 0.998 fpr@1% 0.0100
+   seed 2024 BruteForce: 146s
+seed 2024 | 2018 DoS         | ref           recall@1% 0.000 fpr@1% 0.0098
+seed 2024 | 2018 DoS         | ltn_w1        recall@1% 0.816 fpr@1% 0.0098
+seed 2024 | 2018 DoS         | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 DoS         | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 DoS         | ltn_w1_local  recall@1% 0.398 fpr@1% 0.0099
+seed 2024 | 2018 DoS         | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 DoS         | rules_2018    recall@1% 0.994 fpr@1% 0.0100
+   seed 2024 DoS: 99s
+seed 2024 | 2018 Scan        | ref           recall@1% 0.000 fpr@1% 0.0102
+seed 2024 | 2018 Scan        | ltn_w1        recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 Scan        | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 Scan        | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 Scan        | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 Scan        | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 Scan        | rules_2018    recall@1% 0.053 fpr@1% 0.0100
+   seed 2024 Scan: 132s
+seed 2024 | 2018 Web         | ref           recall@1% 0.000 fpr@1% 0.0098
+seed 2024 | 2018 Web         | ltn_w1        recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 Web         | ltn_w5        recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 Web         | aug_w1        recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 Web         | ltn_w1_local  recall@1% 0.000 fpr@1% 0.0095
+seed 2024 | 2018 Web         | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+seed 2024 | 2018 Web         | rules_2018    recall@1% 0.000 fpr@1% 0.0100
+   seed 2024 Web: 127s
+category        Bot  BruteForce    DoS   Scan  Web  macro    fpr
+system                                                          
+aug_w1        0.000       0.000  0.000  0.000  0.0  0.000  0.000
+aug_w1_local  0.000       0.000  0.000  0.000  0.0  0.000  0.001
+ltn_w1        0.000       0.000  0.872  0.000  0.0  0.174  0.003
+ltn_w1_local  0.000       0.000  0.506  0.003  0.0  0.102  0.005
+ltn_w5        0.000       0.000  0.000  0.000  0.0  0.000  0.000
+ref           0.000       0.199  0.065  0.000  0.0  0.053  0.010
+rules_2018    0.356       0.998  0.994  0.053  0.0  0.480  0.010

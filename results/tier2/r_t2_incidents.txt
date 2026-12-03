@@ -1,0 +1,98 @@
+[incident] recall @ 1% FPR by INCIDENT (source host x attack label); CI resamples incidents
+                    system    heldout  flow_recall  incident_recall ci95_over_incidents  n_incidents  n_hosts    source_types  min_incident_recall  max_incident_recall
+       mlp_ref_category_hd        Bot       0.0193           0.0192      [0.017, 0.023]            5        5           mixed               0.0165               0.0259
+       mlp_ref_category_hd BruteForce       0.0009           0.0009      [0.001, 0.001]            2        1       dedicated               0.0008               0.0011
+       mlp_ref_category_hd        DoS       0.0000           0.0000      [0.000, 0.000]            5        1       dedicated               0.0000               0.0001
+       mlp_ref_category_hd       Scan       0.0000           0.0000      [0.000, 0.000]            3        2 dedicated/mixed               0.0000               0.0000
+       mlp_ref_category_hd        Web       0.0000           0.0000      [0.000, 0.000]            3        1       dedicated               0.0000               0.0000
+ mlp_ltnlabels_category_hd        Bot       0.0073           0.0072      [0.004, 0.010]            5        5           mixed               0.0018               0.0115
+ mlp_ltnlabels_category_hd BruteForce       0.0002           0.0002      [0.000, 0.000]            2        1       dedicated               0.0000               0.0003
+ mlp_ltnlabels_category_hd        DoS       0.0000           0.0000      [0.000, 0.000]            5        1       dedicated               0.0000               0.0000
+ mlp_ltnlabels_category_hd       Scan       0.0088           0.0043      [0.000, 0.011]            3        2 dedicated/mixed               0.0000               0.0106
+ mlp_ltnlabels_category_hd        Web       0.0000           0.0000      [0.000, 0.000]            3        1       dedicated               0.0000               0.0000
+  mlp_ltnrules_category_hd        Bot       0.0106           0.0114      [0.007, 0.016]            5        5           mixed               0.0043               0.0188
+  mlp_ltnrules_category_hd BruteForce       0.5184           0.5734      [0.196, 0.950]            2        1       dedicated               0.1964               0.9504
+  mlp_ltnrules_category_hd        DoS       0.8482           0.5799      [0.272, 0.857]            5        1       dedicated               0.0479               0.9891
+  mlp_ltnrules_category_hd       Scan       0.6470           0.5956      [0.317, 0.738]            3        2 dedicated/mixed               0.3170               0.7383
+  mlp_ltnrules_category_hd        Web       0.0058           0.0027      [0.000, 0.008]            3        1       dedicated               0.0000               0.0082
+          mlp_ref_category        Bot       0.0340           0.0334      [0.026, 0.039]            5        5           mixed               0.0188               0.0404
+          mlp_ref_category BruteForce       0.8507           0.8270      [0.665, 0.989]            2        1       dedicated               0.6645               0.9894
+          mlp_ref_category        DoS       0.5273           0.4241      [0.185, 0.733]            5        1       dedicated               0.0396               0.9432
+          mlp_ref_category       Scan       0.0130           0.0083      [0.000, 0.014]            3        2 dedicated/mixed               0.0000               0.0136
+          mlp_ref_category        Web       0.6212           0.6415      [0.289, 1.000]            3        1       dedicated               0.2889               1.0000
+    mlp_ltnlabels_category        Bot       0.0163           0.0160      [0.013, 0.020]            5        5           mixed               0.0103               0.0225
+    mlp_ltnlabels_category BruteForce       0.9936           0.9938      [0.992, 0.996]            2        1       dedicated               0.9921               0.9955
+    mlp_ltnlabels_category        DoS       0.5475           0.5050      [0.290, 0.777]            5        1       dedicated               0.2845               0.9752
+    mlp_ltnlabels_category       Scan       0.0222           0.0147      [0.000, 0.023]            3        2 dedicated/mixed               0.0000               0.0228
+    mlp_ltnlabels_category        Web       0.7058           0.6745      [0.378, 0.892]            3        1       dedicated               0.3778               0.8923
+     mlp_ltnrules_category        Bot       0.0223           0.0230      [0.010, 0.038]            5        5           mixed               0.0086               0.0477
+     mlp_ltnrules_category BruteForce       0.4045           0.4638      [0.057, 0.871]            2        1       dedicated               0.0568               0.8709
+     mlp_ltnrules_category        DoS       0.9281           0.7914      [0.633, 0.932]            5        1       dedicated               0.5179               0.9964
+     mlp_ltnrules_category       Scan       0.6286           0.7145      [0.617, 0.866]            3        2 dedicated/mixed               0.6165               0.8660
+     mlp_ltnrules_category        Web       0.1712           0.1134      [0.015, 0.214]            3        1       dedicated               0.0154               0.2137
+          iforest_category        Bot       0.0391           0.0403      [0.031, 0.049]            5        5           mixed               0.0256               0.0550
+          iforest_category BruteForce       0.0001           0.0002      [0.000, 0.000]            2        1       dedicated               0.0000               0.0003
+          iforest_category        DoS       0.6770           0.6349      [0.452, 0.752]            5        1       dedicated               0.2699               0.7705
+          iforest_category       Scan       0.0306           0.0265      [0.011, 0.040]            3        2 dedicated/mixed               0.0106               0.0405
+          iforest_category        Web       0.8577           0.6584      [0.000, 1.000]            3        1       dedicated               0.0000               1.0000
+            ocsvm_category        Bot       0.0595           0.0615      [0.052, 0.071]            5        5           mixed               0.0445               0.0734
+            ocsvm_category BruteForce       0.9861           0.9839      [0.968, 0.999]            2        1       dedicated               0.9685               0.9992
+            ocsvm_category        DoS       0.9983           0.9879      [0.964, 1.000]            5        1       dedicated               0.9394               1.0000
+            ocsvm_category       Scan       0.9674           0.9861      [0.958, 1.000]            3        2 dedicated/mixed               0.9583               1.0000
+            ocsvm_category        Web       1.0000           1.0000      [1.000, 1.000]            3        1       dedicated               1.0000               1.0000
+         hindy_ae_category        Bot       0.0590           0.0611      [0.050, 0.071]            5        5           mixed               0.0427               0.0734
+         hindy_ae_category BruteForce       0.0002           0.0003      [0.000, 0.001]            2        1       dedicated               0.0000               0.0005
+         hindy_ae_category        DoS       0.9529           0.4977      [0.146, 0.864]            5        1       dedicated               0.0359               0.9915
+         hindy_ae_category       Scan       0.3277           0.6442      [0.185, 0.909]            3        2 dedicated/mixed               0.1853               0.9085
+         hindy_ae_category        Web       0.8558           0.6575      [0.000, 1.000]            3        1       dedicated               0.0000               1.0000
+   ae_flow+window_category        Bot       0.0476           0.0492      [0.035, 0.063]            5        5           mixed               0.0256               0.0734
+   ae_flow+window_category BruteForce       1.0000           1.0000      [1.000, 1.000]            2        1       dedicated               1.0000               1.0000
+   ae_flow+window_category        DoS       0.9996           0.9973      [0.992, 1.000]            5        1       dedicated               0.9876               1.0000
+   ae_flow+window_category       Scan       0.9575           0.9806      [0.947, 1.000]            3        2 dedicated/mixed               0.9472               1.0000
+   ae_flow+window_category        Web       0.9904           0.9954      [0.986, 1.000]            3        1       dedicated               0.9863               1.0000
+       iforest_category_hd        Bot       0.0397           0.0411      [0.025, 0.055]            5        5           mixed               0.0154               0.0624
+       iforest_category_hd BruteForce       0.0002           0.0002      [0.000, 0.000]            2        1       dedicated               0.0000               0.0004
+       iforest_category_hd        DoS       0.6041           0.6198      [0.447, 0.754]            5        1       dedicated               0.3002               0.7798
+       iforest_category_hd       Scan       0.0269           0.0218      [0.004, 0.037]            3        2 dedicated/mixed               0.0043               0.0365
+       iforest_category_hd        Web       0.7288           0.5973      [0.000, 1.000]            3        1       dedicated               0.0000               1.0000
+         ocsvm_category_hd        Bot       0.0598           0.0617      [0.052, 0.071]            5        5           mixed               0.0455               0.0734
+         ocsvm_category_hd BruteForce       0.9919           0.9906      [0.982, 0.999]            2        1       dedicated               0.9818               0.9994
+         ocsvm_category_hd        DoS       0.9985           0.9898      [0.969, 1.000]            5        1       dedicated               0.9488               1.0000
+         ocsvm_category_hd       Scan       1.0000           1.0000      [1.000, 1.000]            3        2 dedicated/mixed               1.0000               1.0000
+         ocsvm_category_hd        Web       1.0000           1.0000      [1.000, 1.000]            3        1       dedicated               1.0000               1.0000
+      hindy_ae_category_hd        Bot       0.0598           0.0617      [0.052, 0.071]            5        5           mixed               0.0455               0.0734
+      hindy_ae_category_hd BruteForce       0.0002           0.0003      [0.000, 0.001]            2        1       dedicated               0.0000               0.0005
+      hindy_ae_category_hd        DoS       0.9530           0.4951      [0.124, 0.866]            5        1       dedicated               0.0330               0.9917
+      hindy_ae_category_hd       Scan       0.9844           0.9754      [0.927, 1.000]            3        2 dedicated/mixed               0.9272               1.0000
+      hindy_ae_category_hd        Web       0.8558           0.6575      [0.000, 1.000]            3        1       dedicated               0.0000               1.0000
+ae_flow+window_category_hd        Bot       0.0522           0.0539      [0.041, 0.067]            5        5           mixed               0.0342               0.0734
+ae_flow+window_category_hd BruteForce       1.0000           1.0000      [1.000, 1.000]            2        1       dedicated               1.0000               1.0000
+ae_flow+window_category_hd        DoS       0.9985           0.9935      [0.981, 1.000]            5        1       dedicated               0.9687               1.0000
+ae_flow+window_category_hd       Scan       1.0000           1.0000      [1.000, 1.000]            3        2 dedicated/mixed               1.0000               1.0000
+ae_flow+window_category_hd        Web       0.9846           0.9871      [0.978, 1.000]            3        1       dedicated               0.9778               1.0000
+
+[incident] per system: macro over units (flow- and incident-level) and flow-weighted recall
+                    system  macro_flow_recall  macro_incident_recall  flow_weighted_recall  total_incidents  total_hosts
+       mlp_ref_category_hd             0.0040                 0.0040                0.0001               18            6
+ mlp_ltnlabels_category_hd             0.0033                 0.0023                0.0003               18            6
+  mlp_ltnrules_category_hd             0.4060                 0.3526                0.8321               18            6
+          mlp_ref_category             0.4092                 0.3869                0.5199               18            6
+    mlp_ltnlabels_category             0.4571                 0.4408                0.5428               18            6
+     mlp_ltnrules_category             0.4309                 0.4212                0.9044               18            6
+          iforest_category             0.3209                 0.2721                0.6412               18            6
+            ocsvm_category             0.8023                 0.8039                0.9947               18            6
+         hindy_ae_category             0.4391                 0.3722                0.9100               18            6
+   ae_flow+window_category             0.7990                 0.8045                0.9960               18            6
+       iforest_category_hd             0.2799                 0.2560                0.5721               18            6
+         ocsvm_category_hd             0.8100                 0.8084                0.9960               18            6
+      hindy_ae_category_hd             0.5706                 0.4380                0.9281               18            6
+ae_flow+window_category_hd             0.8071                 0.8069                0.9961               18            6
+
+[incident] independent events per held-out unit:
+            incidents  hosts
+heldout                     
+Bot                 5      5
+BruteForce          2      1
+DoS                 5      1
+Scan                3      2
+Web                 3      1

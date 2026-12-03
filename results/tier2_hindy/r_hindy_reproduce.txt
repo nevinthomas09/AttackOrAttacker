@@ -1,0 +1,53 @@
+[hindy A] features after correlation filter: 18 (published 18) | dropped 13
+[hindy A] benign train 186,455 / validation 62,152 | attack files 15
+      epoch  1 loss 0.66718
+      epoch 11 loss 0.20674
+      epoch 21 loss 0.16394
+      epoch 31 loss 0.16232
+      epoch 41 loss 0.16154
+      epoch 50 loss 0.16200
+[hindy A] seed 42 done | 1%-FPR threshold = 0.4987
+      epoch  1 loss 0.62947
+      epoch 11 loss 0.19990
+      epoch 21 loss 0.16789
+      epoch 31 loss 0.16217
+      epoch 41 loss 0.16214
+      epoch 50 loss 0.16196
+[hindy A] seed 7 done | 1%-FPR threshold = 0.5119
+      epoch  1 loss 0.63293
+      epoch 11 loss 0.20306
+      epoch 21 loss 0.16173
+      epoch 31 loss 0.16195
+      epoch 41 loss 0.16155
+      epoch 50 loss 0.16187
+[hindy A] seed 13 done | 1%-FPR threshold = 0.5054
+
+[hindy A] committed reproduction check (DECISIONS_TIER2.md, H3):
+                 published value  paper  ours (mean of seeds)  abs diff  within 5 pts
+       benign specificity @ 0.15  95.19                 95.17      0.02          True
+        benign specificity @ 0.1  90.47                 90.57      0.10          True
+       benign specificity @ 0.05  81.13                 81.39      0.26          True
+GoldenEye best of 0.05/0.10/0.15  90.01                 90.01      0.00          True
+     Hulk best of 0.05/0.10/0.15  98.43                 98.43      0.00          True
+ PortScan best of 0.05/0.10/0.15  98.47                 98.48      0.01          True
+     DDoS best of 0.05/0.10/0.15  99.67                 99.66      0.01          True
+[hindy A] features 18 vs 18; 7/7 values within 5 points -> REPRODUCTION SUCCEEDS
+
+[hindy A/A2] detection (%) at the published thresholds vs at 1% FPR (mean of seeds):
+                file  A @ 0.15 (FPR 4.8%)  A @ 0.1 (FPR 9.4%)  A @ 0.05 (FPR 18.6%)  A2 @ 1% FPR
+BENIGN (specificity)                95.17               90.57                 81.39        99.00
+              Botnet                17.95               37.43                 66.88         6.48
+            CoolDisk                53.21               88.46                 94.23         5.77
+                DDoS                92.35               97.49                 99.66        60.77
+            Dropbox1                54.90               94.12                 94.12         5.88
+            Dropbox2                85.71              100.00                100.00        47.62
+                 FTP                 5.34                6.78                 82.86         2.15
+           GoldenEye                85.69               87.93                 90.01        37.66
+          Heartbleed                29.48               40.46                 43.64         8.19
+                Hulk                98.24               98.35                 98.43        97.90
+            PortScan                29.35               75.52                 98.48         9.19
+                 SSH                 8.48               78.29                 80.53         2.07
+        Slowhttptest                24.40               28.57                 39.22        18.50
+              Web_BF                 9.97               82.16                 85.51         5.47
+             Wev_XSS                11.36               96.06                 99.46         2.86
+           slowloris                71.90               78.23                 80.85        62.81

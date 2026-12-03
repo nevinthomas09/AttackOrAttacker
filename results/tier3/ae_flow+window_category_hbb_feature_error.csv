@@ -1,0 +1,321 @@
+seed,category,rank,feature,mean_sq_error
+42,BENIGN,1,Fwd IAT Min,0.1628
+42,BENIGN,2,src_rst_600,0.1179
+42,BENIGN,3,Bwd IAT Min,0.1104
+42,BENIGN,4,src_lbytes_mean_60,0.0933
+42,BENIGN,5,pair_iat_cv_600,0.0801
+42,BENIGN,6,src_uports_60,0.0731
+42,BENIGN,7,src_n_600,0.0728
+42,BENIGN,8,Fwd Packet/Bulk Avg,0.0663
+42,Bot,1,Bwd IAT Min,0.2746
+42,Bot,2,src_lbytes_std_60,0.1793
+42,Bot,3,dst_usrc_60,0.172
+42,Bot,4,src_uports_600,0.1616
+42,Bot,5,src_lbytes_mean_60,0.1541
+42,Bot,6,Down/Up Ratio,0.1468
+42,Bot,7,Bwd RST Flags,0.1359
+42,Bot,8,src_n_60,0.1322
+42,BruteForce,1,src_rst_600,2.9757
+42,BruteForce,2,src_lbytes_std_600,1.6965
+42,BruteForce,3,src_uhosts_600,1.3499
+42,BruteForce,4,src_lbytes_mean_60,1.278
+42,BruteForce,5,src_lbytes_mean_600,1.2372
+42,BruteForce,6,src_lbytes_std_60,0.9101
+42,BruteForce,7,pair_frac_600,0.7669
+42,BruteForce,8,Bwd PSH Flags,0.6381
+42,DoS,1,src_n_600,4.5112
+42,DoS,2,src_n_60,4.4818
+42,DoS,3,src_rst_600,4.3647
+42,DoS,4,src_uhosts_600,3.2968
+42,DoS,5,pair_iat_cv_600,3.25
+42,DoS,6,src_lbytes_mean_60,3.093
+42,DoS,7,src_uports_600,2.7986
+42,DoS,8,src_fail_600,2.6774
+42,Heartbleed,1,Bwd Header Length,8.1155
+42,Heartbleed,2,Bwd Packet/Bulk Avg,2.7791
+42,Heartbleed,3,src_rst_600,1.5949
+42,Heartbleed,4,Bwd Bulk Rate Avg,1.4625
+42,Heartbleed,5,Total Bwd packets,1.2563
+42,Heartbleed,6,SYN Flag Count,1.1377
+42,Heartbleed,7,FIN Flag Count,1.0997
+42,Heartbleed,8,src_rst_60,1.0872
+42,Infiltration,1,src_lbytes_mean_60,5.0765
+42,Infiltration,2,Fwd Bulk Rate Avg,4.8306
+42,Infiltration,3,Fwd Header Length,4.3516
+42,Infiltration,4,Fwd PSH Flags,3.7695
+42,Infiltration,5,Bwd Header Length,3.6386
+42,Infiltration,6,src_uports_60,3.5281
+42,Infiltration,7,Bwd PSH Flags,3.3166
+42,Infiltration,8,Total Bwd packets,2.5337
+42,Scan,1,Flow Bytes/s,1.8637
+42,Scan,2,src_uports_60,1.7968
+42,Scan,3,src_rst_600,1.4362
+42,Scan,4,src_lbytes_mean_60,1.3836
+42,Scan,5,URG Flag Count,1.2168
+42,Scan,6,Down/Up Ratio,0.9784
+42,Scan,7,src_fail_60,0.8845
+42,Scan,8,src_lbytes_std_60,0.8134
+42,Web,1,src_lbytes_mean_60,5.8685
+42,Web,2,src_lbytes_mean_600,2.0767
+42,Web,3,src_uports_60,1.577
+42,Web,4,pair_iat_cv_600,1.3057
+42,Web,5,pair_frac_600,1.1874
+42,Web,6,src_uhosts_600,0.943
+42,Web,7,pair_n_600,0.8809
+42,Web,8,Down/Up Ratio,0.871
+7,BENIGN,1,src_lbytes_mean_600,0.1861
+7,BENIGN,2,src_uports_600,0.1604
+7,BENIGN,3,src_lbytes_mean_60,0.1412
+7,BENIGN,4,Fwd IAT Min,0.1106
+7,BENIGN,5,src_rst_600,0.1074
+7,BENIGN,6,src_uports_60,0.0894
+7,BENIGN,7,src_rst_60,0.0694
+7,BENIGN,8,Bwd IAT Min,0.0686
+7,Bot,1,dst_usrc_60,0.2024
+7,Bot,2,src_lbytes_std_60,0.1801
+7,Bot,3,Bwd IAT Min,0.1197
+7,Bot,4,Fwd PSH Flags,0.1077
+7,Bot,5,Subflow Bwd Bytes,0.1074
+7,Bot,6,Fwd Packet/Bulk Avg,0.0979
+7,Bot,7,src_rst_600,0.0972
+7,Bot,8,dst_n_60,0.0815
+7,BruteForce,1,src_rst_600,1.8146
+7,BruteForce,2,src_lbytes_std_600,1.2459
+7,BruteForce,3,src_uhosts_600,1.2253
+7,BruteForce,4,src_lbytes_mean_600,1.0158
+7,BruteForce,5,src_lbytes_std_60,0.9039
+7,BruteForce,6,src_lbytes_mean_60,0.7556
+7,BruteForce,7,pair_frac_600,0.6472
+7,BruteForce,8,src_rst_60,0.482
+7,DoS,1,src_uhosts_600,3.1937
+7,DoS,2,src_rst_600,2.3922
+7,DoS,3,src_n_600,1.8113
+7,DoS,4,src_n_60,1.755
+7,DoS,5,src_lbytes_mean_600,1.739
+7,DoS,6,src_uports_600,1.6773
+7,DoS,7,src_uhosts_60,1.3774
+7,DoS,8,Fwd RST Flags,1.2075
+7,Heartbleed,1,Bwd Header Length,8.7694
+7,Heartbleed,2,Bwd Packet/Bulk Avg,2.5274
+7,Heartbleed,3,Bwd Bulk Rate Avg,1.9739
+7,Heartbleed,4,src_rst_600,1.2964
+7,Heartbleed,5,Total Fwd Packet,1.1
+7,Heartbleed,6,SYN Flag Count,0.9717
+7,Heartbleed,7,Total Bwd packets,0.9327
+7,Heartbleed,8,FIN Flag Count,0.8535
+7,Infiltration,1,src_uports_600,10.8008
+7,Infiltration,2,src_lbytes_mean_600,8.7432
+7,Infiltration,3,Fwd Bulk Rate Avg,8.3699
+7,Infiltration,4,src_uports_60,7.8656
+7,Infiltration,5,Fwd PSH Flags,7.6186
+7,Infiltration,6,src_lbytes_mean_60,5.8158
+7,Infiltration,7,Fwd Header Length,4.8005
+7,Infiltration,8,src_rst_60,4.776
+7,Scan,1,src_lbytes_mean_600,18.6087
+7,Scan,2,src_lbytes_mean_60,11.7924
+7,Scan,3,src_uports_60,7.3585
+7,Scan,4,src_fail_60,5.1455
+7,Scan,5,src_lbytes_std_60,4.9222
+7,Scan,6,src_uports_600,4.5967
+7,Scan,7,src_lbytes_std_600,3.9543
+7,Scan,8,pair_iat_cv_600,2.3295
+7,Web,1,src_lbytes_mean_60,3.8754
+7,Web,2,src_lbytes_mean_600,3.8721
+7,Web,3,src_uports_60,3.2124
+7,Web,4,Bwd IAT Min,1.1332
+7,Web,5,Bwd PSH Flags,1.0649
+7,Web,6,pair_frac_600,0.8627
+7,Web,7,Bwd IAT Std,0.8469
+7,Web,8,src_uhosts_600,0.7071
+13,BENIGN,1,src_lbytes_mean_60,0.1791
+13,BENIGN,2,src_rst_600,0.1741
+13,BENIGN,3,Fwd IAT Min,0.1388
+13,BENIGN,4,src_lbytes_mean_600,0.1236
+13,BENIGN,5,src_rst_60,0.112
+13,BENIGN,6,Bwd IAT Min,0.1057
+13,BENIGN,7,pair_iat_cv_600,0.0863
+13,BENIGN,8,FIN Flag Count,0.0688
+13,Bot,1,SYN Flag Count,0.1825
+13,Bot,2,src_lbytes_mean_60,0.18
+13,Bot,3,src_lbytes_std_60,0.1668
+13,Bot,4,Fwd PSH Flags,0.1612
+13,Bot,5,dst_usrc_60,0.1435
+13,Bot,6,Down/Up Ratio,0.1368
+13,Bot,7,Fwd Packet/Bulk Avg,0.1198
+13,Bot,8,src_rst_600,0.1196
+13,BruteForce,1,src_rst_600,2.4692
+13,BruteForce,2,src_uports_600,2.2608
+13,BruteForce,3,src_uhosts_600,1.8014
+13,BruteForce,4,src_lbytes_std_600,1.5157
+13,BruteForce,5,src_lbytes_mean_600,1.4199
+13,BruteForce,6,src_lbytes_std_60,1.2308
+13,BruteForce,7,src_lbytes_mean_60,1.1608
+13,BruteForce,8,pair_frac_600,0.8206
+13,DoS,1,src_rst_600,3.5803
+13,DoS,2,src_uhosts_600,3.2729
+13,DoS,3,src_uports_600,2.825
+13,DoS,4,src_lbytes_mean_600,2.6178
+13,DoS,5,src_uports_60,2.2968
+13,DoS,6,src_n_60,2.2022
+13,DoS,7,pair_iat_cv_600,2.1483
+13,DoS,8,Fwd IAT Min,1.7604
+13,Heartbleed,1,Bwd Header Length,8.463
+13,Heartbleed,2,src_uports_600,3.1218
+13,Heartbleed,3,src_rst_600,2.6219
+13,Heartbleed,4,Bwd Packet/Bulk Avg,2.0341
+13,Heartbleed,5,src_lbytes_mean_60,2.0138
+13,Heartbleed,6,SYN Flag Count,1.9982
+13,Heartbleed,7,FIN Flag Count,1.9386
+13,Heartbleed,8,Total Bwd packets,1.9372
+13,Infiltration,1,Bwd PSH Flags,6.4782
+13,Infiltration,2,Fwd Header Length,5.8148
+13,Infiltration,3,Fwd Packet/Bulk Avg,4.5271
+13,Infiltration,4,src_lbytes_mean_60,4.3753
+13,Infiltration,5,Bwd Header Length,4.1635
+13,Infiltration,6,Fwd PSH Flags,3.9863
+13,Infiltration,7,src_uports_60,3.2912
+13,Infiltration,8,Fwd Bulk Rate Avg,3.1448
+13,Scan,1,src_lbytes_mean_60,5.4448
+13,Scan,2,Flow Bytes/s,4.6907
+13,Scan,3,src_fail_600,3.1556
+13,Scan,4,src_uports_60,2.9697
+13,Scan,5,src_lbytes_mean_600,2.6231
+13,Scan,6,src_uports_600,2.0943
+13,Scan,7,src_lbytes_std_60,1.8178
+13,Scan,8,ICMP Code,1.2527
+13,Web,1,src_uports_600,8.3547
+13,Web,2,src_lbytes_mean_600,3.9242
+13,Web,3,src_uports_60,3.8781
+13,Web,4,src_fail_600,3.5438
+13,Web,5,pair_iat_cv_600,3.301
+13,Web,6,src_lbytes_mean_60,3.0698
+13,Web,7,pair_frac_600,1.7331
+13,Web,8,src_uhosts_600,1.6884
+101,BENIGN,1,Fwd IAT Min,0.1811
+101,BENIGN,2,src_uports_600,0.0977
+101,BENIGN,3,src_n_600,0.0912
+101,BENIGN,4,src_rst_600,0.084
+101,BENIGN,5,Bwd IAT Min,0.0712
+101,BENIGN,6,src_rst_60,0.0587
+101,BENIGN,7,src_lbytes_mean_60,0.0575
+101,BENIGN,8,FIN Flag Count,0.0571
+101,Bot,1,Fwd Packet/Bulk Avg,0.1937
+101,Bot,2,Fwd IAT Min,0.1909
+101,Bot,3,src_n_60,0.1751
+101,Bot,4,dst_usrc_60,0.1692
+101,Bot,5,src_lbytes_std_60,0.146
+101,Bot,6,src_uports_600,0.1262
+101,Bot,7,src_uports_60,0.1189
+101,Bot,8,src_n_600,0.1152
+101,BruteForce,1,src_uports_600,3.1575
+101,BruteForce,2,src_rst_600,2.8262
+101,BruteForce,3,src_uhosts_600,2.1877
+101,BruteForce,4,src_lbytes_std_600,1.7356
+101,BruteForce,5,src_lbytes_std_60,1.4752
+101,BruteForce,6,pair_frac_600,0.9028
+101,BruteForce,7,src_lbytes_mean_60,0.8691
+101,BruteForce,8,src_lbytes_mean_600,0.8562
+101,DoS,1,src_uports_600,5.0857
+101,DoS,2,src_rst_600,3.2428
+101,DoS,3,src_uhosts_600,3.2109
+101,DoS,4,src_n_600,3.0772
+101,DoS,5,pair_iat_cv_600,2.854
+101,DoS,6,src_uports_60,2.1407
+101,DoS,7,src_lbytes_mean_600,2.0998
+101,DoS,8,src_uhosts_60,1.95
+101,Heartbleed,1,Bwd Header Length,7.6994
+101,Heartbleed,2,Bwd Packet/Bulk Avg,4.7369
+101,Heartbleed,3,src_uports_600,1.924
+101,Heartbleed,4,FIN Flag Count,1.8523
+101,Heartbleed,5,Fwd IAT Min,1.7419
+101,Heartbleed,6,Total Bwd packets,1.7179
+101,Heartbleed,7,Total Fwd Packet,1.5421
+101,Heartbleed,8,pair_iat_cv_600,1.5323
+101,Infiltration,1,src_uports_600,12.6604
+101,Infiltration,2,src_uports_60,10.6141
+101,Infiltration,3,Fwd RST Flags,8.7668
+101,Infiltration,4,Fwd Bulk Rate Avg,6.9786
+101,Infiltration,5,src_n_600,6.588
+101,Infiltration,6,src_rst_60,6.5321
+101,Infiltration,7,RST Flag Count,6.5297
+101,Infiltration,8,Fwd Header Length,4.585
+101,Scan,1,Flow Bytes/s,3.6057
+101,Scan,2,src_uports_60,2.6349
+101,Scan,3,src_rst_600,2.1127
+101,Scan,4,src_uports_600,1.5733
+101,Scan,5,src_lbytes_mean_60,1.3429
+101,Scan,6,src_fail_600,1.0234
+101,Scan,7,src_lbytes_mean_600,0.8024
+101,Scan,8,src_n_600,0.7832
+101,Web,1,src_uports_600,4.0613
+101,Web,2,Bwd IAT Min,2.3267
+101,Web,3,Fwd Act Data Pkts,2.0086
+101,Web,4,Bwd PSH Flags,1.8634
+101,Web,5,Fwd IAT Min,1.6998
+101,Web,6,src_lbytes_mean_600,1.5675
+101,Web,7,pair_frac_600,1.1908
+101,Web,8,src_lbytes_mean_60,1.1214
+2024,BENIGN,1,src_uports_60,0.3103
+2024,BENIGN,2,src_uports_600,0.3086
+2024,BENIGN,3,src_lbytes_mean_600,0.1714
+2024,BENIGN,4,src_rst_600,0.157
+2024,BENIGN,5,src_lbytes_mean_60,0.1411
+2024,BENIGN,6,Fwd IAT Min,0.1337
+2024,BENIGN,7,Bwd IAT Min,0.1189
+2024,BENIGN,8,pair_iat_cv_600,0.1007
+2024,Bot,1,src_uports_60,0.379
+2024,Bot,2,Fwd IAT Min,0.1518
+2024,Bot,3,src_lbytes_std_60,0.1463
+2024,Bot,4,dst_usrc_60,0.1409
+2024,Bot,5,src_uports_600,0.1365
+2024,Bot,6,src_lbytes_mean_60,0.1344
+2024,Bot,7,src_rst_600,0.1256
+2024,Bot,8,Fwd Act Data Pkts,0.105
+2024,BruteForce,1,src_uports_600,3.3312
+2024,BruteForce,2,src_rst_600,2.4486
+2024,BruteForce,3,Down/Up Ratio,1.832
+2024,BruteForce,4,src_uhosts_600,1.7221
+2024,BruteForce,5,src_lbytes_std_600,1.3378
+2024,BruteForce,6,src_lbytes_mean_600,1.0423
+2024,BruteForce,7,Bwd PSH Flags,0.86
+2024,BruteForce,8,src_lbytes_mean_60,0.8025
+2024,DoS,1,src_uhosts_600,3.6602
+2024,DoS,2,src_uports_600,2.9335
+2024,DoS,3,src_rst_600,2.2298
+2024,DoS,4,src_n_60,2.2049
+2024,DoS,5,src_lbytes_mean_600,2.1875
+2024,DoS,6,src_lbytes_mean_60,2.124
+2024,DoS,7,Bwd Packet/Bulk Avg,1.2685
+2024,DoS,8,src_n_600,1.1275
+2024,Heartbleed,1,Bwd Header Length,14.8769
+2024,Heartbleed,2,Bwd Packet/Bulk Avg,3.7755
+2024,Heartbleed,3,Bwd Bulk Rate Avg,2.6025
+2024,Heartbleed,4,Fwd IAT Min,1.8226
+2024,Heartbleed,5,src_rst_600,1.7377
+2024,Heartbleed,6,SYN Flag Count,1.7042
+2024,Heartbleed,7,src_uports_600,1.6643
+2024,Heartbleed,8,FIN Flag Count,1.4558
+2024,Infiltration,1,src_uports_60,21.5393
+2024,Infiltration,2,src_uports_600,19.4027
+2024,Infiltration,3,Fwd Header Length,8.0711
+2024,Infiltration,4,Fwd Bulk Rate Avg,7.7831
+2024,Infiltration,5,src_lbytes_mean_600,7.5735
+2024,Infiltration,6,Bwd Header Length,7.0437
+2024,Infiltration,7,src_lbytes_mean_60,5.7743
+2024,Infiltration,8,RST Flag Count,5.099
+2024,Scan,1,src_uports_60,30.9301
+2024,Scan,2,src_uports_600,12.8759
+2024,Scan,3,src_lbytes_mean_600,11.9492
+2024,Scan,4,Bwd IAT Min,7.1291
+2024,Scan,5,src_fail_60,6.4574
+2024,Scan,6,pair_iat_cv_600,5.9748
+2024,Scan,7,src_lbytes_mean_60,5.9403
+2024,Scan,8,Flow Bytes/s,5.8162
+2024,Web,1,src_lbytes_mean_60,5.957
+2024,Web,2,src_uports_600,5.8733
+2024,Web,3,src_lbytes_mean_600,5.1502
+2024,Web,4,src_uports_60,3.5596
+2024,Web,5,src_uhosts_600,2.7236
+2024,Web,6,src_n_600,2.6972
+2024,Web,7,Fwd IAT Min,2.1935
+2024,Web,8,src_rst_60,2.0147

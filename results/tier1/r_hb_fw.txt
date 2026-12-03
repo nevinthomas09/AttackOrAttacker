@@ -1,0 +1,44 @@
+[gbm_flow+window_category_hb] level=category views=['flow', 'window'] balance=False seeds=[42, 7, 13, 101, 2024] split=hostbenign host_disjoint=False
+[gbm_flow+window_category_hb] 101 features | dropped groups ['fingerprint']: ['FWD Init Win Bytes', 'Bwd Init Win Bytes', 'Fwd Seg Size Min']
+seed  42 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.010/0.057 | fpr@1% 0.0474 | PR-AUC 0.003 (chance 0.0020) | 51.3s | top: src_uhosts_600 81%, pair_frac_600 10%, src_uports_600 6%
+seed  42 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.997/1.000/1.000 | fpr@1% 0.0269 | PR-AUC 0.597 (chance 0.0186) | 40.9s | top: src_uhosts_600 81%, pair_frac_600 10%, src_uports_600 6%
+seed  42 | held out DoS                n=266,778 | recall@0.1/1/5% 0.406/1.000/1.000 | fpr@1% 0.0225 | PR-AUC 0.953 (chance 0.4216) | 15.5s | top: src_uhosts_600 29%, src_rst_600 26%, src_uports_60 22%
+seed  42 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.963/0.991/0.999 | fpr@1% 0.0597 | PR-AUC 0.865 (chance 0.0206) | 27.3s | top: src_uhosts_600 82%, pair_frac_600 15%, src_uports_600 2%
+seed  42 | held out Web                n=    104 | recall@0.1/1/5% 0.981/1.000/1.000 | fpr@1% 0.0312 | PR-AUC 0.023 (chance 0.0003) | 35.3s | top: src_uhosts_600 81%, pair_frac_600 10%, src_uports_600 6%
+seed   7 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.060/0.060 | fpr@1% 0.0080 | PR-AUC 0.007 (chance 0.0038) | 23.8s | top: src_uhosts_600 78%, pair_frac_600 16%, src_uports_60 2%
+seed   7 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 1.000/1.000/1.000 | fpr@1% 0.0083 | PR-AUC 1.000 (chance 0.0351) | 23.0s | top: src_uhosts_600 77%, pair_frac_600 16%, src_uports_60 2%
+seed   7 | held out DoS                n=266,778 | recall@0.1/1/5% 1.000/1.000/1.000 | fpr@1% 0.0005 | PR-AUC 1.000 (chance 0.5830) | 15.8s | top: src_rst_60 40%, src_uhosts_600 16%, src_uports_60 8%
+seed   7 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.725/0.819/0.926 | fpr@1% 0.0024 | PR-AUC 0.896 (chance 0.0388) | 22.5s | top: src_uhosts_600 65%, pair_frac_600 29%, src_uports_600 3%
+seed   7 | held out Web                n=    104 | recall@0.1/1/5% 1.000/1.000/1.000 | fpr@1% 0.0062 | PR-AUC 1.000 (chance 0.0005) | 23.4s | top: src_uhosts_600 78%, pair_frac_600 16%, src_uports_600 2%
+seed  13 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.012/0.039 | fpr@1% 0.0011 | PR-AUC 0.014 (chance 0.0077) | 26.1s | top: src_uhosts_600 83%, pair_frac_600 12%, src_uports_60 3%
+seed  13 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.999/1.000/1.000 | fpr@1% 0.0027 | PR-AUC 1.000 (chance 0.0679) | 26.5s | top: src_uhosts_600 82%, pair_frac_600 12%, src_uports_60 3%
+seed  13 | held out DoS                n=266,778 | recall@0.1/1/5% 0.384/0.399/1.000 | fpr@1% 0.0002 | PR-AUC 0.999 (chance 0.7370) | 15.7s | top: src_rst_60 36%, src_rst_600 14%, src_uhosts_600 10%
+seed  13 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.059/0.145/0.887 | fpr@1% 0.0021 | PR-AUC 0.825 (chance 0.0748) | 54.7s | top: src_uhosts_600 82%, pair_frac_600 15%, src_uports_600 2%
+seed  13 | held out Web                n=    104 | recall@0.1/1/5% 1.000/1.000/1.000 | fpr@1% 0.0020 | PR-AUC 1.000 (chance 0.0011) | 25.8s | top: src_uhosts_600 82%, pair_frac_600 12%, src_uports_60 3%
+seed 101 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.050/0.083 | fpr@1% 1.0000 | PR-AUC 0.328 (chance 0.3774) | 27.3s | top: src_uhosts_600 80%, pair_frac_600 13%, src_uports_60 3%
+seed 101 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.998/1.000/1.000 | fpr@1% 0.9761 | PR-AUC 1.000 (chance 0.8510) | 32.2s | top: src_uhosts_600 79%, pair_frac_600 13%, src_uports_60 3%
+seed 101 | held out DoS                n=266,778 | recall@0.1/1/5% 0.996/1.000/1.000 | fpr@1% 1.0000 | PR-AUC 1.000 (chance 0.9955) | 15.7s | top: src_uhosts_600 31%, src_rst_600 19%, src_uports_60 18%
+seed 101 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.016/0.162/0.962 | fpr@1% 0.9918 | PR-AUC 0.710 (chance 0.8637) | 34.5s | top: src_uhosts_600 73%, pair_frac_600 20%, src_uports_600 5%
+seed 101 | held out Web                n=    104 | recall@0.1/1/5% 1.000/1.000/1.000 | fpr@1% 1.0000 | PR-AUC 1.000 (chance 0.0789) | 26.2s | top: src_uhosts_600 79%, pair_frac_600 13%, src_uports_60 3%
+seed 2024 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.000/0.000 | fpr@1% 0.0001 | PR-AUC 0.004 (chance 0.0023) | 31.1s | top: src_uhosts_600 77%, pair_frac_600 17%, src_uports_60 2%
+seed 2024 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 1.000/1.000/1.000 | fpr@1% 0.0002 | PR-AUC 1.000 (chance 0.0208) | 37.6s | top: src_uhosts_600 67%, pair_frac_600 26%, src_uports_60 3%
+seed 2024 | held out DoS                n=266,778 | recall@0.1/1/5% 1.000/1.000/1.000 | fpr@1% 0.0000 | PR-AUC 1.000 (chance 0.4499) | 47.0s | top: src_lbytes_std_600 49%, src_lbytes_mean_600 11%, src_uports_60 8%
+seed 2024 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.048/0.075/0.107 | fpr@1% 0.0005 | PR-AUC 0.445 (chance 0.0230) | 36.1s | top: src_uhosts_600 80%, pair_frac_600 18%, src_uhosts_60 1%
+seed 2024 | held out Web                n=    104 | recall@0.1/1/5% 1.000/1.000/1.000 | fpr@1% 0.0001 | PR-AUC 0.999 (chance 0.0003) | 39.4s | top: src_uhosts_600 67%, pair_frac_600 26%, src_uports_60 2%
+
+Per held-out unit (mean over seeds): recall at each FPR budget, PR-AUC vs chance, achieved FPR
+                                        recall@0.1%  recall@1%  recall@5%  pr_auc  pr_chance  fpr@1%
+model                       heldout                                                                 
+gbm_flow+window_category_hb Bot              0.0000     0.0264     0.0478  0.0712     0.0786  0.2113
+                            BruteForce       0.9989     1.0000     1.0000  0.9194     0.1987  0.2028
+                            DoS              0.7572     0.8798     0.9999  0.9904     0.6374  0.2047
+                            Scan             0.3620     0.4385     0.7762  0.7484     0.2042  0.2113
+                            Web              0.9962     1.0000     1.0000  0.8044     0.0162  0.2079
+
+Macro recall@1% across held-out units (mean ± std over seeds):
+                               mean     std
+model                                      
+gbm_flow+window_category_hb  0.6689  0.1194
+
+saved -> /kaggle/working/nsids/results/gbm_flow+window_category_hb.csv
+         /kaggle/working/nsids/results/gbm_flow+window_category_hb_importance.csv

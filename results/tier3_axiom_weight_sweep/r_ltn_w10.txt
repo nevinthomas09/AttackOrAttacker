@@ -1,0 +1,40 @@
+[tier2] mlp_ltnrules_category_hd_w10 | device cuda | 101 features | seeds [42, 7, 13, 101, 2024]
+seed   42 | held out Bot         recall@1% 0.035 | fpr@1% 0.0226 | epochs 9 | 29.9s
+seed   42 | held out BruteForce  recall@1% 0.891 | fpr@1% 0.0097 | epochs 13 | 28.6s
+seed   42 | held out DoS         recall@1% 0.975 | fpr@1% 0.0105 | epochs 15 | 32.1s
+seed   42 | held out Scan        recall@1% 0.865 | fpr@1% 0.0131 | epochs 10 | 23.8s
+seed   42 | held out Web         recall@1% 0.000 | fpr@1% 0.0092 | epochs 15 | 31.6s
+seed    7 | held out Bot         recall@1% 0.060 | fpr@1% 0.0154 | epochs 9 | 27.8s
+seed    7 | held out BruteForce  recall@1% 0.407 | fpr@1% 0.0105 | epochs 15 | 31.6s
+seed    7 | held out DoS         recall@1% 0.973 | fpr@1% 0.0103 | epochs 11 | 25.6s
+seed    7 | held out Scan        recall@1% 0.854 | fpr@1% 0.0133 | epochs 10 | 23.5s
+seed    7 | held out Web         recall@1% 0.000 | fpr@1% 0.0110 | epochs 15 | 31.3s
+seed   13 | held out Bot         recall@1% 0.042 | fpr@1% 0.0098 | epochs 10 | 29.6s
+seed   13 | held out BruteForce  recall@1% 0.692 | fpr@1% 0.0101 | epochs 15 | 31.5s
+seed   13 | held out DoS         recall@1% 0.973 | fpr@1% 0.0097 | epochs 15 | 32.0s
+seed   13 | held out Scan        recall@1% 0.223 | fpr@1% 0.0127 | epochs 15 | 31.1s
+seed   13 | held out Web         recall@1% 0.163 | fpr@1% 0.0091 | epochs 12 | 26.8s
+seed  101 | held out Bot         recall@1% 0.058 | fpr@1% 0.0136 | epochs 10 | 29.7s
+seed  101 | held out BruteForce  recall@1% 0.870 | fpr@1% 0.0103 | epochs 15 | 31.9s
+seed  101 | held out DoS         recall@1% 0.986 | fpr@1% 0.0102 | epochs 14 | 30.6s
+seed  101 | held out Scan        recall@1% 0.648 | fpr@1% 0.0127 | epochs 14 | 30.1s
+seed  101 | held out Web         recall@1% 0.000 | fpr@1% 0.0101 | epochs 11 | 25.4s
+seed 2024 | held out Bot         recall@1% 0.052 | fpr@1% 0.0136 | epochs 15 | 40.5s
+seed 2024 | held out BruteForce  recall@1% 0.408 | fpr@1% 0.0101 | epochs 15 | 31.4s
+seed 2024 | held out DoS         recall@1% 0.978 | fpr@1% 0.0094 | epochs 15 | 32.2s
+seed 2024 | held out Scan        recall@1% 0.907 | fpr@1% 0.0128 | epochs 15 | 31.5s
+seed 2024 | held out Web         recall@1% 0.077 | fpr@1% 0.0089 | epochs 10 | 23.8s
+
+Per held-out unit (mean over seeds): recall at each FPR budget, PR-AUC vs chance, achieved FPR
+                                         recall@0.1%  recall@1%  recall@5%  pr_auc  pr_chance  fpr@1%
+model                        heldout                                                                 
+mlp_ltnrules_category_hd_w10 Bot              0.0079     0.0495     0.1764  0.0083     0.0034  0.0150
+                             BruteForce       0.5103     0.6537     0.7554  0.7027     0.0312  0.0101
+                             DoS              0.9688     0.9770     0.9822  0.9954     0.5537  0.0100
+                             Scan             0.5856     0.6994     0.7734  0.6670     0.0346  0.0129
+                             Web              0.0000     0.0481     0.2000  0.0022     0.0005  0.0097
+
+Macro recall@1% across held-out units (mean ± std over seeds):
+                                mean     std
+model                                       
+mlp_ltnrules_category_hd_w10  0.4855  0.0512

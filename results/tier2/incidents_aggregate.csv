@@ -1,0 +1,15 @@
+system,macro_flow_recall,macro_incident_recall,flow_weighted_recall,total_incidents,total_hosts
+mlp_ref_category_hd,0.004,0.004,0.0001,18,6
+mlp_ltnlabels_category_hd,0.0033,0.0023,0.0003,18,6
+mlp_ltnrules_category_hd,0.406,0.3526,0.8321,18,6
+mlp_ref_category,0.4092,0.3869,0.5199,18,6
+mlp_ltnlabels_category,0.4571,0.4408,0.5428,18,6
+mlp_ltnrules_category,0.4309,0.4212,0.9044,18,6
+iforest_category,0.3209,0.2721,0.6412,18,6
+ocsvm_category,0.8023,0.8039,0.9947,18,6
+hindy_ae_category,0.4391,0.3722,0.91,18,6
+ae_flow+window_category,0.799,0.8045,0.996,18,6
+iforest_category_hd,0.2799,0.256,0.5721,18,6
+ocsvm_category_hd,0.81,0.8084,0.996,18,6
+hindy_ae_category_hd,0.5706,0.438,0.9281,18,6
+ae_flow+window_category_hd,0.8071,0.8069,0.9961,18,6

@@ -1,0 +1,59 @@
+[tier3] gbm_flow_category_bal_matched | seeds [42, 7, 13, 101, 2024] | units ['Bot', 'BruteForce', 'DoS', 'Scan', 'Web']
+seed   42 | held out Bot         recall@1% 0.035 | fpr 0.0092 | train attacks: standard 197,847 -> matched 193,586 (host-disjoint 193,586) | 14s
+seed   42 | held out BruteForce  recall@1% 0.002 | fpr 0.0100 | train attacks: standard 193,499 -> matched 4,775 (host-disjoint 4,775) | 10s
+seed   42 | held out DoS         recall@1% 0.886 | fpr 0.0096 | train attacks: standard 10,871 -> matched 4,775 (host-disjoint 4,775) | 11s
+seed   42 | held out Scan        recall@1% 0.061 | fpr 0.0104 | train attacks: standard 192,973 -> matched 436 (host-disjoint 436) | 10s
+seed   42 | held out Web         recall@1% 0.029 | fpr 0.0090 | train attacks: standard 198,290 -> matched 4,775 (host-disjoint 4,775) | 10s
+seed    7 | held out Bot         recall@1% 0.000 | fpr 0.0163 | train attacks: standard 198,251 -> matched 194,032 (host-disjoint 194,032) | 13s
+seed    7 | held out BruteForce  recall@1% 0.001 | fpr 0.0160 | train attacks: standard 193,895 -> matched 4,734 (host-disjoint 4,734) | 10s
+seed    7 | held out DoS         recall@1% 0.879 | fpr 0.0134 | train attacks: standard 10,826 -> matched 4,734 (host-disjoint 4,734) | 13s
+seed    7 | held out Scan        recall@1% 0.661 | fpr 0.0135 | train attacks: standard 193,415 -> matched 435 (host-disjoint 435) | 8s
+seed    7 | held out Web         recall@1% 0.096 | fpr 0.0162 | train attacks: standard 198,690 -> matched 4,734 (host-disjoint 4,734) | 11s
+seed   13 | held out Bot         recall@1% 0.370 | fpr 0.0167 | train attacks: standard 197,718 -> matched 193,463 (host-disjoint 193,463) | 17s
+seed   13 | held out BruteForce  recall@1% 0.000 | fpr 0.0190 | train attacks: standard 193,416 -> matched 4,776 (host-disjoint 4,776) | 16s
+seed   13 | held out DoS         recall@1% 0.955 | fpr 0.0163 | train attacks: standard 10,845 -> matched 4,776 (host-disjoint 4,776) | 22s
+seed   13 | held out Scan        recall@1% 0.069 | fpr 0.0142 | train attacks: standard 192,843 -> matched 443 (host-disjoint 443) | 27s
+seed   13 | held out Web         recall@1% 0.029 | fpr 0.0160 | train attacks: standard 198,165 -> matched 4,776 (host-disjoint 4,776) | 13s
+seed  101 | held out Bot         recall@1% 0.507 | fpr 0.0086 | train attacks: standard 196,954 -> matched 192,693 (host-disjoint 192,693) | 17s
+seed  101 | held out BruteForce  recall@1% 0.002 | fpr 0.0081 | train attacks: standard 192,610 -> matched 4,789 (host-disjoint 4,789) | 19s
+seed  101 | held out DoS         recall@1% 0.909 | fpr 0.0098 | train attacks: standard 10,890 -> matched 4,789 (host-disjoint 4,789) | 12s
+seed  101 | held out Scan        recall@1% 0.188 | fpr 0.0078 | train attacks: standard 192,092 -> matched 442 (host-disjoint 442) | 15s
+seed  101 | held out Web         recall@1% 0.952 | fpr 0.0082 | train attacks: standard 197,407 -> matched 4,789 (host-disjoint 4,789) | 15s
+seed 2024 | held out Bot         recall@1% 0.658 | fpr 0.0105 | train attacks: standard 198,061 -> matched 193,858 (host-disjoint 193,858) | 25s
+seed 2024 | held out BruteForce  recall@1% 0.000 | fpr 0.0103 | train attacks: standard 193,725 -> matched 4,718 (host-disjoint 4,718) | 15s
+seed 2024 | held out DoS         recall@1% 0.989 | fpr 0.0098 | train attacks: standard 10,840 -> matched 4,718 (host-disjoint 4,718) | 41s
+seed 2024 | held out Scan        recall@1% 0.066 | fpr 0.0100 | train attacks: standard 193,190 -> matched 436 (host-disjoint 436) | 27s
+seed 2024 | held out Web         recall@1% 0.058 | fpr 0.0097 | train attacks: standard 198,506 -> matched 4,718 (host-disjoint 4,718) | 13s
+
+[tier3] training attack flows per fold (mean over seeds):
+                          train_attack_flows     n_DoS  n_Scan  n_BruteForce  n_Web  n_Infiltration  n_Heartbleed  n_Bot
+heldout    setting                                                                                                      
+Bot        host_disjoint            193526.0  187429.0  1161.0        4854.0   72.0             2.0           9.0    0.0
+           matched                  193526.0  183409.0  5271.0        4745.0   70.0            22.0           9.0    0.0
+           standard                 197766.0  187429.0  5381.0        4854.0   72.0            22.0           9.0    0.0
+BruteForce host_disjoint              4758.0       0.0  4219.0           0.0    0.0            22.0           0.0  517.0
+           matched                    4758.0    4614.0   130.0           0.0    2.0             1.0           0.0   12.0
+           standard                 193429.0  187429.0  5381.0           0.0   72.0            22.0           9.0  517.0
+DoS        host_disjoint              4758.0       0.0  4219.0           0.0    0.0            22.0           0.0  517.0
+           matched                    4758.0       0.0  2373.0        2125.0   27.0            10.0           4.0  220.0
+           standard                  10854.0       0.0  5381.0        4854.0   72.0            22.0           9.0  517.0
+Scan       host_disjoint               438.0       0.0     0.0           0.0    0.0             2.0           0.0  437.0
+           matched                     438.0     426.0     0.0          10.0    0.0             0.0           0.0    2.0
+           standard                 192903.0  187429.0     0.0        4854.0   72.0            22.0           9.0  517.0
+Web        host_disjoint              4758.0       0.0  4219.0           0.0    0.0            22.0           0.0  517.0
+           matched                    4758.0    4502.0   126.0         113.0    0.0             1.0           0.0   16.0
+           standard                 198212.0  187429.0  5381.0        4854.0    0.0            22.0           9.0  517.0
+
+Per held-out unit (mean over seeds): recall at each FPR budget, PR-AUC vs chance, achieved FPR
+                                          recall@0.1%  recall@1%  recall@5%  pr_auc  pr_chance  fpr@1%
+model                         heldout                                                                 
+gbm_flow_category_bal_matched Bot              0.0000     0.3139     0.8967  0.1059     0.0034  0.0123
+                              BruteForce       0.0003     0.0011     0.4511  0.1443     0.0312  0.0127
+                              DoS              0.6296     0.9235     0.9958  0.9949     0.5537  0.0118
+                              Scan             0.1717     0.2089     0.3731  0.2629     0.0346  0.0112
+                              Web              0.0173     0.2327     0.4385  0.0150     0.0005  0.0118
+
+Macro recall@1% across held-out units (mean ± std over seeds):
+                                mean     std
+model                                       
+gbm_flow_category_bal_matched  0.336  0.1137

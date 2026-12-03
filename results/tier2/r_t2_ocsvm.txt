@@ -1,0 +1,40 @@
+[tier2] ocsvm_category | 101 features | seeds [42, 7, 13, 101, 2024]
+seed   42 | held out Bot         recall@1% 0.058 | fpr@1% 0.0092 | 28s
+seed   42 | held out BruteForce  recall@1% 0.978 | fpr@1% 0.0092 | 2s
+seed   42 | held out DoS         recall@1% 0.998 | fpr@1% 0.0092 | 2s
+seed   42 | held out Scan        recall@1% 0.966 | fpr@1% 0.0092 | 2s
+seed   42 | held out Web         recall@1% 1.000 | fpr@1% 0.0092 | 2s
+seed    7 | held out Bot         recall@1% 0.060 | fpr@1% 0.0163 | 29s
+seed    7 | held out BruteForce  recall@1% 0.988 | fpr@1% 0.0163 | 2s
+seed    7 | held out DoS         recall@1% 0.998 | fpr@1% 0.0163 | 2s
+seed    7 | held out Scan        recall@1% 0.966 | fpr@1% 0.0163 | 2s
+seed    7 | held out Web         recall@1% 1.000 | fpr@1% 0.0163 | 2s
+seed   13 | held out Bot         recall@1% 0.060 | fpr@1% 0.0174 | 29s
+seed   13 | held out BruteForce  recall@1% 0.977 | fpr@1% 0.0174 | 2s
+seed   13 | held out DoS         recall@1% 0.999 | fpr@1% 0.0174 | 2s
+seed   13 | held out Scan        recall@1% 0.972 | fpr@1% 0.0174 | 2s
+seed   13 | held out Web         recall@1% 1.000 | fpr@1% 0.0174 | 2s
+seed  101 | held out Bot         recall@1% 0.060 | fpr@1% 0.0093 | 29s
+seed  101 | held out BruteForce  recall@1% 0.994 | fpr@1% 0.0093 | 2s
+seed  101 | held out DoS         recall@1% 0.998 | fpr@1% 0.0093 | 2s
+seed  101 | held out Scan        recall@1% 0.967 | fpr@1% 0.0093 | 2s
+seed  101 | held out Web         recall@1% 1.000 | fpr@1% 0.0093 | 2s
+seed 2024 | held out Bot         recall@1% 0.060 | fpr@1% 0.0102 | 29s
+seed 2024 | held out BruteForce  recall@1% 0.993 | fpr@1% 0.0102 | 2s
+seed 2024 | held out DoS         recall@1% 0.999 | fpr@1% 0.0102 | 2s
+seed 2024 | held out Scan        recall@1% 0.966 | fpr@1% 0.0102 | 2s
+seed 2024 | held out Web         recall@1% 1.000 | fpr@1% 0.0102 | 2s
+
+Per held-out unit (mean over seeds): recall at each FPR budget, PR-AUC vs chance, achieved FPR
+                           recall@0.1%  recall@1%  recall@5%  pr_auc  pr_chance  fpr@1%
+model          heldout                                                                 
+ocsvm_category Bot              0.0220     0.0595     0.0598  0.0047     0.0034  0.0125
+               BruteForce       0.5615     0.9861     0.9992  0.8234     0.0312  0.0125
+               DoS              0.9318     0.9983     1.0000  0.9947     0.5537  0.0125
+               Scan             0.9106     0.9674     0.9883  0.9651     0.0346  0.0125
+               Web              0.9558     1.0000     1.0000  0.4712     0.0005  0.0125
+
+Macro recall@1% across held-out units (mean ± std over seeds):
+                  mean     std
+model                         
+ocsvm_category  0.8022  0.0015

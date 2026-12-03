@@ -1,0 +1,187 @@
+{
+  "raw_dir": "/kaggle/input/datasets/nevinthomas05/cicids2017-improved",
+  "attempted_policy": "exclude",
+  "files": {
+    "friday.csv": 547557,
+    "monday.csv": 371624,
+    "thursday.csv": 362076,
+    "tuesday.csv": 322078,
+    "wednesday.csv": 496641
+  },
+  "rows_total": 2099971,
+  "rows_dropped_nan_inf": 5,
+  "attempted_flows": 11979,
+  "duplicates": 382229,
+  "conflicts": 2678,
+  "eligible": 1705735,
+  "n_features": 82,
+  "features_dropped": [
+    "Dst Port"
+  ],
+  "labels_all": {
+    "BENIGN": 1582561,
+    "Portscan": 159066,
+    "DoS Hulk": 159049,
+    "DDoS": 95144,
+    "Infiltration - Portscan": 71767,
+    "DoS GoldenEye": 7647,
+    "DoS Slowloris": 5706,
+    "DoS Slowhttptest": 5108,
+    "Botnet": 4803,
+    "FTP-Patator": 3984,
+    "SSH-Patator": 2988,
+    "Web Attack - Brute Force": 1365,
+    "Web Attack - XSS": 673,
+    "Infiltration": 81,
+    "Web Attack - SQL Injection": 18,
+    "Heartbleed": 11
+  },
+  "families_eligible": {
+    "BENIGN": 1423442,
+    "DoS Hulk": 158468,
+    "DDoS": 95144,
+    "PortScan": 7695,
+    "DoS GoldenEye": 7567,
+    "FTP-Patator": 3972,
+    "DoS slowloris": 3859,
+    "SSH-Patator": 2961,
+    "DoS Slowhttptest": 1740,
+    "Bot": 736,
+    "Web": 104,
+    "Infiltration": 36,
+    "Heartbleed": 11
+  },
+  "lofo_families": [
+    "Bot",
+    "DDoS",
+    "DoS GoldenEye",
+    "DoS Hulk",
+    "DoS Slowhttptest",
+    "DoS slowloris",
+    "FTP-Patator",
+    "PortScan",
+    "SSH-Patator",
+    "Web"
+  ],
+  "rare_families_train_only": [
+    "Heartbleed",
+    "Infiltration"
+  ],
+  "categories_eligible": {
+    "BENIGN": 1423442,
+    "DoS": 266778,
+    "Scan": 7695,
+    "BruteForce": 6933,
+    "Bot": 736,
+    "Web": 104,
+    "Infiltration": 36,
+    "Heartbleed": 11
+  },
+  "lofo_categories": [
+    "Bot",
+    "BruteForce",
+    "DoS",
+    "Scan",
+    "Web"
+  ],
+  "raw_label_to_family": {
+    "BENIGN": "BENIGN",
+    "FTP-Patator": "FTP-Patator",
+    "SSH-Patator": "SSH-Patator",
+    "DoS Slowloris": "DoS slowloris",
+    "DoS Slowhttptest": "DoS Slowhttptest",
+    "DoS Hulk": "DoS Hulk",
+    "DoS GoldenEye": "DoS GoldenEye",
+    "Heartbleed": "Heartbleed",
+    "Web Attack - Brute Force": "Web",
+    "Web Attack - XSS": "Web",
+    "Web Attack - SQL Injection": "Web",
+    "Infiltration - Portscan": "PortScan",
+    "Infiltration": "Infiltration",
+    "Botnet": "Bot",
+    "Portscan": "PortScan",
+    "DDoS": "DDoS"
+  },
+  "family_time_range": {
+    "BENIGN": {
+      "min": "2017-07-03 11:55:58.598308",
+      "max": "2017-07-07 20:02:40.977798"
+    },
+    "Bot": {
+      "min": "2017-07-07 13:04:13.990571",
+      "max": "2017-07-07 20:01:12.727507"
+    },
+    "DDoS": {
+      "min": "2017-07-07 18:56:31.796937",
+      "max": "2017-07-07 19:16:10.645771"
+    },
+    "DoS GoldenEye": {
+      "min": "2017-07-05 14:10:03.231753",
+      "max": "2017-07-05 14:19:49.515445"
+    },
+    "DoS Hulk": {
+      "min": "2017-07-05 13:43:23.194704",
+      "max": "2017-07-05 14:07:21.326171"
+    },
+    "DoS Slowhttptest": {
+      "min": "2017-07-05 13:15:37.936810",
+      "max": "2017-07-05 13:37:49.330190"
+    },
+    "DoS slowloris": {
+      "min": "2017-07-05 12:48:46.211817",
+      "max": "2017-07-05 13:10:34.560235"
+    },
+    "FTP-Patator": {
+      "min": "2017-07-04 12:17:52.838272",
+      "max": "2017-07-04 13:20:13.627945"
+    },
+    "Heartbleed": {
+      "min": "2017-07-05 18:12:15.650811",
+      "max": "2017-07-05 18:32:18.242051"
+    },
+    "Infiltration": {
+      "min": "2017-07-06 17:13:48.830533",
+      "max": "2017-07-06 20:02:18.410785"
+    },
+    "PortScan": {
+      "min": "2017-07-06 17:00:31.706755",
+      "max": "2017-07-07 18:23:53.256235"
+    },
+    "SSH-Patator": {
+      "min": "2017-07-04 17:09:01.049616",
+      "max": "2017-07-04 19:04:15.353690"
+    },
+    "Web": {
+      "min": "2017-07-06 12:15:54.880049",
+      "max": "2017-07-06 13:42:50.310628"
+    }
+  },
+  "test_groups_seen_in_train": {
+    "42": 0.0,
+    "7": 0.0,
+    "13": 0.0,
+    "101": 0.0,
+    "2024": 0.0
+  },
+  "hostbenign_test_hosts_seen_in_train_or_val": {
+    "42": 0.0,
+    "7": 0.0,
+    "13": 0.0,
+    "101": 0.0,
+    "2024": 0.0
+  },
+  "hostbalanced_test_benign_share": {
+    "42": 0.1442,
+    "7": 0.1511,
+    "13": 0.1606,
+    "101": 0.1658,
+    "2024": 0.1492
+  },
+  "benign_source_hosts": 174,
+  "split_sizes_seed42": {
+    "0": 1192651,
+    "1": 257083,
+    "2": 256001
+  },
+  "runtime_s": 80.4
+}

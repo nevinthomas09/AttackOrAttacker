@@ -1,0 +1,43 @@
+[fusion] labelfree_v2
+[fusion] level=category | inputs: ['ae_flow+window_category', 'rules_v2_category']
+seed 101 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.023/0.086 | fpr@1% 0.0098 | fired by -> ae_flow+window: 0.02 | rules_v2: 0.00
+seed  13 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.016/0.061 | fpr@1% 0.0180 | fired by -> ae_flow+window: 0.02 | rules_v2: 0.00
+seed 2024 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.031/0.076 | fpr@1% 0.0115 | fired by -> ae_flow+window: 0.03 | rules_v2: 0.00
+seed  42 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.035/0.061 | fpr@1% 0.0086 | fired by -> ae_flow+window: 0.04 | rules_v2: 0.00
+seed   7 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.042/0.060 | fpr@1% 0.0167 | fired by -> ae_flow+window: 0.04 | rules_v2: 0.00
+seed 101 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.991/1.000 | fpr@1% 0.0098 | fired by -> ae_flow+window: 0.99 | rules_v2: 0.00
+seed  13 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.002/0.992/1.000 | fpr@1% 0.0180 | fired by -> ae_flow+window: 0.99 | rules_v2: 0.00
+seed 2024 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.999/1.000 | fpr@1% 0.0115 | fired by -> ae_flow+window: 1.00 | rules_v2: 0.00
+seed  42 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.914/1.000 | fpr@1% 0.0086 | fired by -> ae_flow+window: 0.91 | rules_v2: 0.00
+seed   7 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/1.000/1.000 | fpr@1% 0.0167 | fired by -> ae_flow+window: 1.00 | rules_v2: 0.00
+seed 101 | held out DoS                n=266,778 | recall@0.1/1/5% 0.977/1.000/1.000 | fpr@1% 0.0098 | fired by -> ae_flow+window: 1.00 | rules_v2: 0.97
+seed  13 | held out DoS                n=266,778 | recall@0.1/1/5% 0.982/1.000/1.000 | fpr@1% 0.0180 | fired by -> ae_flow+window: 0.99 | rules_v2: 0.98
+seed 2024 | held out DoS                n=266,778 | recall@0.1/1/5% 0.980/1.000/1.000 | fpr@1% 0.0115 | fired by -> ae_flow+window: 1.00 | rules_v2: 0.97
+seed  42 | held out DoS                n=266,778 | recall@0.1/1/5% 0.971/0.999/1.000 | fpr@1% 0.0086 | fired by -> ae_flow+window: 0.95 | rules_v2: 0.97
+seed   7 | held out DoS                n=266,778 | recall@0.1/1/5% 0.972/1.000/1.000 | fpr@1% 0.0167 | fired by -> ae_flow+window: 1.00 | rules_v2: 0.97
+seed 101 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.258/0.925/1.000 | fpr@1% 0.0098 | fired by -> ae_flow+window: 0.64 | rules_v2: 0.58
+seed  13 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.358/0.983/1.000 | fpr@1% 0.0180 | fired by -> ae_flow+window: 0.95 | rules_v2: 0.58
+seed 2024 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.210/0.990/1.000 | fpr@1% 0.0115 | fired by -> ae_flow+window: 0.98 | rules_v2: 0.57
+seed  42 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.419/0.944/1.000 | fpr@1% 0.0086 | fired by -> ae_flow+window: 0.89 | rules_v2: 0.57
+seed   7 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.210/0.971/1.000 | fpr@1% 0.0167 | fired by -> ae_flow+window: 0.94 | rules_v2: 0.58
+seed 101 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.990/0.990 | fpr@1% 0.0098 | fired by -> ae_flow+window: 0.99 | rules_v2: 0.00
+seed  13 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.615/0.990 | fpr@1% 0.0180 | fired by -> ae_flow+window: 0.62 | rules_v2: 0.00
+seed 2024 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.971/1.000 | fpr@1% 0.0115 | fired by -> ae_flow+window: 0.97 | rules_v2: 0.00
+seed  42 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.990/1.000 | fpr@1% 0.0086 | fired by -> ae_flow+window: 0.99 | rules_v2: 0.00
+seed   7 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.990/1.000 | fpr@1% 0.0167 | fired by -> ae_flow+window: 0.99 | rules_v2: 0.00
+
+Per held-out unit (mean over seeds): recall at each FPR budget, PR-AUC vs chance, achieved FPR
+                         recall@0.1%  recall@1%  recall@5%  pr_auc  pr_chance  fpr@1%
+model        heldout                                                                 
+labelfree_v2 Bot              0.0000     0.0296     0.0688  0.0057     0.0034  0.0129
+             BruteForce       0.0003     0.9789     1.0000  0.7377     0.0312  0.0129
+             DoS              0.9765     0.9997     1.0000  0.9999     0.5537  0.0129
+             Scan             0.2910     0.9624     1.0000  0.8078     0.0346  0.0129
+             Web              0.0000     0.9115     0.9962  0.0550     0.0005  0.0129
+
+Macro recall@1% across held-out units (mean ± std over seeds):
+                mean     std
+model                       
+labelfree_v2  0.7764  0.0324
+
+saved -> /kaggle/working/nsids/results/labelfree_v2.csv

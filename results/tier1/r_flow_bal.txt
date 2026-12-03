@@ -1,0 +1,44 @@
+[gbm_flow_category_bal] level=category views=['flow'] balance=True seeds=[42, 7, 13, 101, 2024] split=tuple host_disjoint=False
+[gbm_flow_category_bal] 79 features | dropped groups ['fingerprint']: ['FWD Init Win Bytes', 'Bwd Init Win Bytes', 'Fwd Seg Size Min']
+seed  42 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.636/0.939 | fpr@1% 0.0093 | PR-AUC 0.146 (chance 0.0034) | 12.1s | top: Fwd PSH Flags 31%, RST Flag Count 13%, Bwd Packet Length Min 12%
+seed  42 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.573/0.618 | fpr@1% 0.0099 | PR-AUC 0.616 (chance 0.0314) | 11.7s | top: Bwd Packet Length Min 23%, Fwd PSH Flags 18%, Bwd Packet Length Std 7%
+seed  42 | held out DoS                n=266,778 | recall@0.1/1/5% 0.899/0.992/0.999 | fpr@1% 0.0098 | PR-AUC 0.999 (chance 0.5546) | 9.9s | top: Fwd PSH Flags 35%, Bwd Packet Length Mean 7%, Bwd PSH Flags 7%
+seed  42 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.048/0.076/0.131 | fpr@1% 0.0099 | PR-AUC 0.112 (chance 0.0347) | 11.8s | top: PSH Flag Count 28%, Fwd PSH Flags 20%, Packet Length Std 7%
+seed  42 | held out Web                n=    104 | recall@0.1/1/5% 0.038/0.913/0.971 | fpr@1% 0.0093 | PR-AUC 0.059 (chance 0.0005) | 11.7s | top: Bwd Packet Length Min 27%, Bwd IAT Mean 11%, Fwd Packet/Bulk Avg 9%
+seed   7 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.000/0.962 | fpr@1% 0.0168 | PR-AUC 0.073 (chance 0.0034) | 11.5s | top: Bwd Packet Length Min 24%, Bwd IAT Mean 13%, RST Flag Count 7%
+seed   7 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.571/0.573/0.583 | fpr@1% 0.0163 | PR-AUC 0.587 (chance 0.0315) | 11.5s | top: Bwd Packet Length Min 28%, Bwd IAT Mean 14%, Bwd Packet Length Std 7%
+seed   7 | held out DoS                n=266,778 | recall@0.1/1/5% 0.496/0.913/0.998 | fpr@1% 0.0161 | PR-AUC 0.992 (chance 0.5561) | 10.1s | top: Fwd PSH Flags 25%, Subflow Bwd Bytes 9%, Bwd Packets/s 8%
+seed   7 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.023/0.073/0.116 | fpr@1% 0.0108 | PR-AUC 0.063 (chance 0.0349) | 11.2s | top: Fwd PSH Flags 25%, PSH Flag Count 22%, Bwd IAT Std 13%
+seed   7 | held out Web                n=    104 | recall@0.1/1/5% 0.096/0.240/0.904 | fpr@1% 0.0168 | PR-AUC 0.014 (chance 0.0005) | 13.0s | top: Subflow Bwd Bytes 18%, Bwd Packet Length Std 18%, Bwd Packet Length Min 14%
+seed  13 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.516/0.932 | fpr@1% 0.0168 | PR-AUC 0.071 (chance 0.0034) | 19.0s | top: Fwd PSH Flags 25%, RST Flag Count 15%, Bwd Packet Length Min 13%
+seed  13 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.001/0.573/0.574 | fpr@1% 0.0170 | PR-AUC 0.415 (chance 0.0315) | 17.8s | top: Bwd Packet Length Min 26%, Fwd PSH Flags 11%, Bwd Packet Length Std 5%
+seed  13 | held out DoS                n=266,778 | recall@0.1/1/5% 0.909/0.977/0.999 | fpr@1% 0.0168 | PR-AUC 0.995 (chance 0.5560) | 13.8s | top: Fwd PSH Flags 32%, Subflow Bwd Bytes 7%, Packet Length Std 6%
+seed  13 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.049/0.067/0.107 | fpr@1% 0.0106 | PR-AUC 0.114 (chance 0.0349) | 14.8s | top: Fwd PSH Flags 31%, PSH Flag Count 19%, Bwd IAT Std 7%
+seed  13 | held out Web                n=    104 | recall@0.1/1/5% 0.192/0.971/1.000 | fpr@1% 0.0168 | PR-AUC 0.031 (chance 0.0005) | 28.2s | top: Bwd Packet Length Min 25%, Bwd IAT Mean 11%, Packet Length Min 8%
+seed 101 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.505/0.944 | fpr@1% 0.0087 | PR-AUC 0.137 (chance 0.0034) | 16.3s | top: Fwd PSH Flags 27%, RST Flag Count 14%, Bwd Packet Length Min 10%
+seed 101 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.573/0.614 | fpr@1% 0.0090 | PR-AUC 0.649 (chance 0.0311) | 14.6s | top: Bwd Packet Length Min 20%, Fwd PSH Flags 12%, Bwd Packet Length Std 7%
+seed 101 | held out DoS                n=266,778 | recall@0.1/1/5% 0.483/0.975/0.999 | fpr@1% 0.0092 | PR-AUC 0.999 (chance 0.5529) | 12.7s | top: Fwd PSH Flags 32%, Subflow Bwd Bytes 10%, Total Length of Bwd Packet 8%
+seed 101 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.050/0.068/0.097 | fpr@1% 0.0097 | PR-AUC 0.116 (chance 0.0344) | 14.0s | top: Fwd PSH Flags 36%, PSH Flag Count 14%, Packet Length Std 7%
+seed 101 | held out Web                n=    104 | recall@0.1/1/5% 0.048/0.962/0.990 | fpr@1% 0.0088 | PR-AUC 0.179 (chance 0.0005) | 14.4s | top: Bwd Packet Length Min 18%, Packet Length Min 12%, Bwd IAT Mean 9%
+seed 2024 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.092/0.938 | fpr@1% 0.0096 | PR-AUC 0.071 (chance 0.0033) | 24.5s | top: Fwd PSH Flags 25%, RST Flag Count 12%, Bwd Packet Length Min 6%
+seed 2024 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.006/0.577 | fpr@1% 0.0094 | PR-AUC 0.320 (chance 0.0307) | 24.1s | top: Bwd Packet Length Min 17%, Fwd PSH Flags 10%, Bwd IAT Mean 8%
+seed 2024 | held out DoS                n=266,778 | recall@0.1/1/5% 0.951/0.988/0.999 | fpr@1% 0.0097 | PR-AUC 0.999 (chance 0.5491) | 19.3s | top: Fwd PSH Flags 31%, Subflow Bwd Bytes 11%, Bwd Packets/s 6%
+seed 2024 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.053/0.065/0.333 | fpr@1% 0.0113 | PR-AUC 0.283 (chance 0.0339) | 50.6s | top: PSH Flag Count 27%, Fwd PSH Flags 20%, Bwd IAT Std 11%
+seed 2024 | held out Web                n=    104 | recall@0.1/1/5% 0.087/0.971/0.981 | fpr@1% 0.0100 | PR-AUC 0.123 (chance 0.0005) | 24.6s | top: Bwd IAT Mean 20%, Bwd Packet Length Min 18%, Fwd Packet Length Min 16%
+
+Per held-out unit (mean over seeds): recall at each FPR budget, PR-AUC vs chance, achieved FPR
+                                  recall@0.1%  recall@1%  recall@5%  pr_auc  pr_chance  fpr@1%
+model                 heldout                                                                 
+gbm_flow_category_bal Bot              0.0000     0.3500     0.9429  0.0997     0.0034  0.0122
+                      BruteForce       0.1144     0.4596     0.5931  0.5175     0.0312  0.0123
+                      DoS              0.7476     0.9690     0.9988  0.9969     0.5537  0.0123
+                      Scan             0.0446     0.0699     0.1567  0.1374     0.0346  0.0105
+                      Web              0.0923     0.8115     0.9692  0.0814     0.0005  0.0123
+
+Macro recall@1% across held-out units (mean ± std over seeds):
+                        mean     std
+model                               
+gbm_flow_category_bal  0.532  0.1298
+
+saved -> /kaggle/working/nsids/results/gbm_flow_category_bal.csv
+         /kaggle/working/nsids/results/gbm_flow_category_bal_importance.csv

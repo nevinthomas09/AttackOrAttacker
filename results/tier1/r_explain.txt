@@ -1,0 +1,58 @@
+[stage5] seed 42 done
+[stage5] seed 7 done
+[stage5] seed 13 done
+[stage5] seed 101 done
+[stage5] seed 2024 done
+
+[stage5] fuse_all alerts explained by rules v1c (reason given when a rule's evidence is rarer than 99% of normal traffic)
+              alerts  coverage  correct_of_explained  as_Scan  as_BruteForce  as_Beacon  as_Flood  as_FanIn  as_novel
+heldout                                                                                                              
+BENIGN        2725.8    0.2801                   NaN      NaN            NaN        NaN       NaN       NaN       NaN
+Bot             47.4    0.0156                1.0000   0.0000           0.00     0.0156    0.0000       0.0    0.9844
+BruteForce    6933.0    0.0000                   NaN   0.0000           0.00     0.0000    0.0000       0.0    1.0000
+DoS         266777.4    0.9778                0.6421   0.0000           0.35     0.0000    0.6278       0.0    0.0222
+Scan          7463.6    0.8547                0.9895   0.8457           0.00     0.0090    0.0000       0.0    0.1453
+Web            104.0    0.0000                   NaN   0.0000           0.00     0.0000    0.0000       0.0    1.0000
+
+[stage5] benign false alarms: reason and service
+reason  dst_port  proto
+novel   443       6        3999
+Beacon  0         0        2319
+novel   80        6        1496
+        137       17        715
+        53        17        616
+Scan    443       6         513
+        53        17        339
+novel   0         1         274
+        138       17        270
+        5353      17        218
+        445       6         179
+        139       6         159
+
+[stage5] example explanations (2 per group):
+  [BENIGN | BENIGN | 192.168.10.50 -> 192.168.10.25:49289]
+     novel behaviour, no known pattern | most unusual: Flow Duration=31 (below 99.94% of normal); Flow IAT Max=31 (below 99.91% of normal); Fwd Packets/s=6.45e+04 (above 99.91% of normal)
+  [BENIGN | BENIGN | 192.168.10.8 -> 172.217.9.238:80]
+     Scan: host probed many distinct ports, mostly without a reply | src_uports_60=16 (higher than 99.7% of normal); src_portratio_60=0.222 (higher than 90.9% of normal); src_fail_60=0.792 (higher than 99.5% of normal)
+  [Bot | Botnet | 192.168.10.14 -> 205.174.165.73:8080]
+     novel behaviour, no known pattern | most unusual: Fwd Packet Length Mean=3.83e+03 (above 100.00% of normal); Fwd Segment Size Avg=3.83e+03 (above 100.00% of normal); Fwd Bytes/Bulk Avg=1.11e+05 (above 100.00% of normal)
+  [Bot | Botnet | 192.168.10.5 -> 205.174.165.73:8080]
+     novel behaviour, no known pattern | most unusual: Average Packet Size=36 (below 91.44% of normal); Packet Length Mean=36 (below 91.44% of normal); Subflow Bwd Bytes=14 (below 90.27% of normal)
+  [BruteForce | FTP-Patator | 172.16.0.1 -> 192.168.10.50:21]
+     novel behaviour, no known pattern | most unusual: src_rst_600=1 (above 100.00% of normal); src_rst_60=1 (above 99.98% of normal); pair_frac_600=1 (above 99.92% of normal)
+  [BruteForce | SSH-Patator | 172.16.0.1 -> 192.168.10.50:22]
+     novel behaviour, no known pattern | most unusual: src_lbytes_mean_600=7.63 (above 99.97% of normal); pair_frac_600=1 (above 99.92% of normal); src_uhosts_600=1 (below 99.92% of normal)
+  [DoS | DoS Hulk | 172.16.0.1 -> 192.168.10.50:80]
+     Flood: host opened flows at an extreme rate, concentrated on one target | src_n_60=8.44e+03 (higher than 100.0% of normal); pair_frac_600=1 (higher than 99.9% of normal)
+  [DoS | DoS GoldenEye | 172.16.0.1 -> 192.168.10.50:80]
+     Flood: host opened flows at an extreme rate, concentrated on one target | src_n_60=1.36e+03 (higher than 99.1% of normal); pair_frac_600=1 (higher than 99.9% of normal)
+  [Scan | Infiltration - Portscan | 192.168.10.8 -> 192.168.10.25:3283]
+     Scan: host probed many distinct ports, mostly without a reply | src_uports_60=978 (higher than 99.9% of normal); src_portratio_60=0.536 (higher than 97.4% of normal); src_fail_60=0.991 (higher than 99.8% of normal)
+  [Scan | Infiltration - Portscan | 192.168.10.8 -> 192.168.10.50:80]
+     Scan: host probed many distinct ports, mostly without a reply | src_uports_60=1.01e+03 (higher than 100.0% of normal); src_portratio_60=0.319 (higher than 94.0% of normal); src_fail_60=0.99 (higher than 99.8% of normal)
+  [Web | Web Attack - Brute Force | 172.16.0.1 -> 192.168.10.50:80]
+     novel behaviour, no known pattern | most unusual: Fwd PSH Flags=101 (above 99.97% of normal); Fwd Act Data Pkts=101 (above 99.96% of normal); PSH Flag Count=202 (above 99.94% of normal)
+  [Web | Web Attack - Brute Force | 172.16.0.1 -> 192.168.10.50:80]
+     novel behaviour, no known pattern | most unusual: Fwd PSH Flags=101 (above 99.97% of normal); Fwd Act Data Pkts=101 (above 99.96% of normal); PSH Flag Count=202 (above 99.94% of normal)
+
+saved -> /kaggle/working/nsids/results/explain_fuse_all_v1c_coverage.csv

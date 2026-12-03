@@ -1,0 +1,321 @@
+seed,category,rank,feature,mean_sq_error
+42,BENIGN,1,FIN Flag Count,0.032
+42,BENIGN,2,Fwd Bulk Rate Avg,0.0235
+42,BENIGN,3,Bwd Header Length,0.0229
+42,BENIGN,4,Bwd PSH Flags,0.0218
+42,BENIGN,5,Active Std,0.018
+42,BENIGN,6,Flow IAT Min,0.0179
+42,BENIGN,7,SYN Flag Count,0.0172
+42,BENIGN,8,Fwd Act Data Pkts,0.0162
+42,Bot,1,Fwd Packet/Bulk Avg,0.1144
+42,Bot,2,Bwd PSH Flags,0.0964
+42,Bot,3,Subflow Bwd Bytes,0.0816
+42,Bot,4,FIN Flag Count,0.0619
+42,Bot,5,Flow IAT Min,0.0574
+42,Bot,6,Bwd Packet Length Max,0.0539
+42,Bot,7,Flow IAT Max,0.0507
+42,Bot,8,Bwd IAT Min,0.0371
+42,BruteForce,1,SYN Flag Count,0.1507
+42,BruteForce,2,Flow IAT Min,0.0939
+42,BruteForce,3,Fwd RST Flags,0.0596
+42,BruteForce,4,Fwd Act Data Pkts,0.0563
+42,BruteForce,5,Bwd IAT Std,0.0545
+42,BruteForce,6,Idle Std,0.046
+42,BruteForce,7,Fwd PSH Flags,0.0457
+42,BruteForce,8,Total TCP Flow Time,0.0418
+42,DoS,1,Bwd Bulk Rate Avg,0.1837
+42,DoS,2,Bwd Packet/Bulk Avg,0.1693
+42,DoS,3,FIN Flag Count,0.1206
+42,DoS,4,Flow IAT Min,0.1146
+42,DoS,5,Subflow Fwd Bytes,0.0958
+42,DoS,6,Bwd IAT Min,0.0607
+42,DoS,7,Fwd Segment Size Avg,0.0567
+42,DoS,8,Packet Length Mean,0.0529
+42,Heartbleed,1,Bwd Header Length,10.9944
+42,Heartbleed,2,Bwd Bulk Rate Avg,1.559
+42,Heartbleed,3,Bwd Packet/Bulk Avg,1.3731
+42,Heartbleed,4,SYN Flag Count,1.1248
+42,Heartbleed,5,Total Bwd packets,1.0141
+42,Heartbleed,6,FIN Flag Count,0.8911
+42,Heartbleed,7,Total Fwd Packet,0.7502
+42,Heartbleed,8,Bwd Bytes/Bulk Avg,0.2523
+42,Infiltration,1,Fwd Header Length,6.5227
+42,Infiltration,2,Bwd Header Length,5.5757
+42,Infiltration,3,Fwd Packet/Bulk Avg,5.0795
+42,Infiltration,4,Fwd Bulk Rate Avg,4.796
+42,Infiltration,5,Bwd PSH Flags,2.9922
+42,Infiltration,6,Fwd PSH Flags,2.2747
+42,Infiltration,7,Total Bwd packets,1.5916
+42,Infiltration,8,Idle Std,1.43
+42,Scan,1,Flow Bytes/s,2.5487
+42,Scan,2,URG Flag Count,1.1854
+42,Scan,3,SYN Flag Count,0.404
+42,Scan,4,Bwd RST Flags,0.2579
+42,Scan,5,Active Std,0.2578
+42,Scan,6,Idle Std,0.2041
+42,Scan,7,Flow Packets/s,0.1923
+42,Scan,8,Down/Up Ratio,0.1867
+42,Web,1,Active Std,0.2008
+42,Web,2,Bwd Header Length,0.1273
+42,Web,3,Flow IAT Min,0.1163
+42,Web,4,Total Fwd Packet,0.1002
+42,Web,5,Fwd Header Length,0.0991
+42,Web,6,Total Bwd packets,0.0854
+42,Web,7,FIN Flag Count,0.0647
+42,Web,8,Fwd Packet Length Max,0.0598
+7,BENIGN,1,Active Std,0.0469
+7,BENIGN,2,Flow IAT Min,0.0277
+7,BENIGN,3,FIN Flag Count,0.0275
+7,BENIGN,4,Bwd Header Length,0.0217
+7,BENIGN,5,Total Fwd Packet,0.0209
+7,BENIGN,6,Fwd Header Length,0.0209
+7,BENIGN,7,Idle Std,0.019
+7,BENIGN,8,Fwd Act Data Pkts,0.0174
+7,Bot,1,Flow IAT Min,0.074
+7,Bot,2,SYN Flag Count,0.0668
+7,Bot,3,Bwd Packet Length Max,0.0629
+7,Bot,4,Fwd Packet/Bulk Avg,0.0559
+7,Bot,5,Down/Up Ratio,0.0476
+7,Bot,6,Total Length of Bwd Packet,0.0428
+7,Bot,7,Subflow Bwd Bytes,0.0388
+7,Bot,8,Fwd Bulk Rate Avg,0.0299
+7,BruteForce,1,SYN Flag Count,0.0903
+7,BruteForce,2,RST Flag Count,0.0613
+7,BruteForce,3,Active Std,0.059
+7,BruteForce,4,Fwd Header Length,0.0475
+7,BruteForce,5,Fwd PSH Flags,0.0465
+7,BruteForce,6,Fwd RST Flags,0.0441
+7,BruteForce,7,Bwd Header Length,0.0428
+7,BruteForce,8,Idle Std,0.0377
+7,DoS,1,Bwd Bulk Rate Avg,0.3713
+7,DoS,2,Bwd Packet/Bulk Avg,0.307
+7,DoS,3,Bwd IAT Min,0.1575
+7,DoS,4,Subflow Fwd Bytes,0.1563
+7,DoS,5,Average Packet Size,0.1394
+7,DoS,6,Packet Length Mean,0.1153
+7,DoS,7,Fwd Segment Size Avg,0.1124
+7,DoS,8,Fwd Packet Length Mean,0.1074
+7,Heartbleed,1,Bwd Header Length,10.0606
+7,Heartbleed,2,Bwd Packet/Bulk Avg,2.6826
+7,Heartbleed,3,Bwd Bulk Rate Avg,1.3629
+7,Heartbleed,4,Total Bwd packets,1.1058
+7,Heartbleed,5,Total Fwd Packet,0.9842
+7,Heartbleed,6,SYN Flag Count,0.7056
+7,Heartbleed,7,Fwd Header Length,0.307
+7,Heartbleed,8,Packet Length Max,0.2285
+7,Infiltration,1,Fwd Header Length,7.8909
+7,Infiltration,2,Bwd Header Length,6.0535
+7,Infiltration,3,Fwd Bulk Rate Avg,3.8009
+7,Infiltration,4,Fwd Packet/Bulk Avg,2.4012
+7,Infiltration,5,Bwd PSH Flags,2.166
+7,Infiltration,6,Fwd PSH Flags,2.1338
+7,Infiltration,7,Total Bwd packets,1.981
+7,Infiltration,8,PSH Flag Count,1.341
+7,Scan,1,Flow Bytes/s,3.8169
+7,Scan,2,URG Flag Count,1.2
+7,Scan,3,SYN Flag Count,0.586
+7,Scan,4,Bwd RST Flags,0.4953
+7,Scan,5,Subflow Fwd Packets,0.3839
+7,Scan,6,Bwd IAT Min,0.3482
+7,Scan,7,Total TCP Flow Time,0.3374
+7,Scan,8,Active Std,0.3259
+7,Web,1,Total Fwd Packet,0.1442
+7,Web,2,Packet Length Max,0.1337
+7,Web,3,Bwd Header Length,0.1325
+7,Web,4,Fwd Header Length,0.1235
+7,Web,5,FIN Flag Count,0.1203
+7,Web,6,Total Bwd packets,0.1174
+7,Web,7,Bwd Packet Length Max,0.1161
+7,Web,8,Active Std,0.0938
+13,BENIGN,1,Active Std,0.04
+13,BENIGN,2,FIN Flag Count,0.0331
+13,BENIGN,3,Flow IAT Min,0.0275
+13,BENIGN,4,Fwd Header Length,0.0262
+13,BENIGN,5,Bwd PSH Flags,0.0251
+13,BENIGN,6,Fwd Bulk Rate Avg,0.0239
+13,BENIGN,7,Fwd Act Data Pkts,0.0237
+13,BENIGN,8,Bwd Header Length,0.0227
+13,Bot,1,Bwd PSH Flags,0.1311
+13,Bot,2,Fwd Packet/Bulk Avg,0.0865
+13,Bot,3,Flow IAT Min,0.0755
+13,Bot,4,Fwd IAT Min,0.068
+13,Bot,5,Bwd Packet Length Max,0.0656
+13,Bot,6,Fwd Act Data Pkts,0.0647
+13,Bot,7,FIN Flag Count,0.0569
+13,Bot,8,Fwd Bulk Rate Avg,0.0453
+13,BruteForce,1,SYN Flag Count,0.1475
+13,BruteForce,2,RST Flag Count,0.0785
+13,BruteForce,3,Flow IAT Min,0.0785
+13,BruteForce,4,Bwd IAT Min,0.0652
+13,BruteForce,5,Subflow Fwd Bytes,0.0596
+13,BruteForce,6,Fwd PSH Flags,0.0582
+13,BruteForce,7,Bwd PSH Flags,0.0479
+13,BruteForce,8,Bwd Packet/Bulk Avg,0.0428
+13,DoS,1,Bwd Packet/Bulk Avg,0.8832
+13,DoS,2,Bwd Bulk Rate Avg,0.2519
+13,DoS,3,Packet Length Mean,0.2085
+13,DoS,4,Average Packet Size,0.187
+13,DoS,5,Bwd IAT Min,0.1708
+13,DoS,6,Fwd RST Flags,0.1333
+13,DoS,7,Total Bwd packets,0.1296
+13,DoS,8,Fwd IAT Min,0.1264
+13,Heartbleed,1,Bwd Header Length,10.7114
+13,Heartbleed,2,Bwd Packet/Bulk Avg,4.5917
+13,Heartbleed,3,Bwd Bulk Rate Avg,1.865
+13,Heartbleed,4,Total Bwd packets,0.966
+13,Heartbleed,5,SYN Flag Count,0.7507
+13,Heartbleed,6,Total Fwd Packet,0.6515
+13,Heartbleed,7,Packet Length Max,0.4145
+13,Heartbleed,8,Bwd Packet Length Max,0.3795
+13,Infiltration,1,Fwd Header Length,6.9101
+13,Infiltration,2,Bwd Header Length,5.7997
+13,Infiltration,3,Fwd Bulk Rate Avg,4.62
+13,Infiltration,4,Bwd PSH Flags,3.0249
+13,Infiltration,5,Fwd Packet/Bulk Avg,2.405
+13,Infiltration,6,Fwd PSH Flags,2.2114
+13,Infiltration,7,Total Bwd packets,1.4081
+13,Infiltration,8,PSH Flag Count,1.1579
+13,Scan,1,Flow Bytes/s,1.8118
+13,Scan,2,URG Flag Count,1.1996
+13,Scan,3,Flow IAT Min,0.5218
+13,Scan,4,Down/Up Ratio,0.3806
+13,Scan,5,Fwd Act Data Pkts,0.3369
+13,Scan,6,Bwd IAT Min,0.3212
+13,Scan,7,Total TCP Flow Time,0.2994
+13,Scan,8,FIN Flag Count,0.2594
+13,Web,1,Active Std,0.2215
+13,Web,2,Total Bwd packets,0.1268
+13,Web,3,Fwd IAT Min,0.0984
+13,Web,4,Flow IAT Min,0.0942
+13,Web,5,Total Fwd Packet,0.0849
+13,Web,6,Bwd Header Length,0.0763
+13,Web,7,Bwd Packet Length Max,0.0669
+13,Web,8,Bwd PSH Flags,0.0625
+101,BENIGN,1,FIN Flag Count,0.0248
+101,BENIGN,2,Idle Std,0.0205
+101,BENIGN,3,Active Std,0.0186
+101,BENIGN,4,Bwd Header Length,0.0181
+101,BENIGN,5,SYN Flag Count,0.0155
+101,BENIGN,6,Bwd PSH Flags,0.0153
+101,BENIGN,7,Fwd Act Data Pkts,0.0149
+101,BENIGN,8,Fwd Header Length,0.0149
+101,Bot,1,Fwd Packet/Bulk Avg,0.2102
+101,Bot,2,SYN Flag Count,0.0757
+101,Bot,3,Bwd Packet Length Max,0.0664
+101,Bot,4,Down/Up Ratio,0.0659
+101,Bot,5,Bwd PSH Flags,0.0434
+101,Bot,6,Total Length of Bwd Packet,0.0335
+101,Bot,7,Fwd PSH Flags,0.0325
+101,Bot,8,Flow IAT Min,0.0277
+101,BruteForce,1,SYN Flag Count,0.1118
+101,BruteForce,2,Fwd RST Flags,0.0752
+101,BruteForce,3,Bwd PSH Flags,0.0718
+101,BruteForce,4,FIN Flag Count,0.0539
+101,BruteForce,5,PSH Flag Count,0.0529
+101,BruteForce,6,Bwd Packet/Bulk Avg,0.0473
+101,BruteForce,7,RST Flag Count,0.0447
+101,BruteForce,8,Active Std,0.0431
+101,DoS,1,Average Packet Size,0.1924
+101,DoS,2,Bwd Bulk Rate Avg,0.1821
+101,DoS,3,Bwd Packet/Bulk Avg,0.1746
+101,DoS,4,Packet Length Mean,0.1697
+101,DoS,5,FIN Flag Count,0.1599
+101,DoS,6,Subflow Fwd Bytes,0.1267
+101,DoS,7,Bwd RST Flags,0.0631
+101,DoS,8,Fwd Packet Length Mean,0.0604
+101,Heartbleed,1,Bwd Header Length,10.6064
+101,Heartbleed,2,Bwd Packet/Bulk Avg,2.0553
+101,Heartbleed,3,Bwd Bulk Rate Avg,1.5281
+101,Heartbleed,4,SYN Flag Count,0.8705
+101,Heartbleed,5,Total Bwd packets,0.6304
+101,Heartbleed,6,Bwd IAT Min,0.4076
+101,Heartbleed,7,FIN Flag Count,0.3584
+101,Heartbleed,8,Total Fwd Packet,0.3251
+101,Infiltration,1,Fwd Header Length,6.3782
+101,Infiltration,2,Bwd Header Length,5.9342
+101,Infiltration,3,Fwd Packet/Bulk Avg,5.7979
+101,Infiltration,4,Fwd Bulk Rate Avg,3.1426
+101,Infiltration,5,Bwd PSH Flags,3.0319
+101,Infiltration,6,Fwd PSH Flags,1.9655
+101,Infiltration,7,Total Bwd packets,1.5615
+101,Infiltration,8,Fwd Bytes/Bulk Avg,1.3341
+101,Scan,1,Flow Bytes/s,1.9443
+101,Scan,2,URG Flag Count,1.1921
+101,Scan,3,Down/Up Ratio,0.3221
+101,Scan,4,Flow IAT Min,0.2852
+101,Scan,5,SYN Flag Count,0.2796
+101,Scan,6,Bwd Packets/s,0.1896
+101,Scan,7,Total TCP Flow Time,0.1835
+101,Scan,8,Active Std,0.1606
+101,Web,1,Active Std,0.1245
+101,Web,2,Bwd Packet Length Max,0.1012
+101,Web,3,Fwd IAT Min,0.1011
+101,Web,4,FIN Flag Count,0.0951
+101,Web,5,Fwd Header Length,0.0933
+101,Web,6,Bwd Header Length,0.0891
+101,Web,7,Fwd Packet Length Max,0.076
+101,Web,8,Bwd IAT Min,0.0631
+2024,BENIGN,1,FIN Flag Count,0.0296
+2024,BENIGN,2,Flow IAT Min,0.0253
+2024,BENIGN,3,Bwd Header Length,0.0213
+2024,BENIGN,4,Bwd IAT Min,0.0201
+2024,BENIGN,5,Active Std,0.0198
+2024,BENIGN,6,Bwd PSH Flags,0.0187
+2024,BENIGN,7,SYN Flag Count,0.0158
+2024,BENIGN,8,Idle Std,0.0153
+2024,Bot,1,Fwd Packet/Bulk Avg,0.1847
+2024,Bot,2,Down/Up Ratio,0.1182
+2024,Bot,3,Flow IAT Min,0.0841
+2024,Bot,4,Bwd PSH Flags,0.0587
+2024,Bot,5,Bwd Packet Length Max,0.0531
+2024,Bot,6,Fwd PSH Flags,0.0482
+2024,Bot,7,Bwd Packets/s,0.0407
+2024,Bot,8,Fwd Act Data Pkts,0.0297
+2024,BruteForce,1,Flow Bytes/s,0.0725
+2024,BruteForce,2,SYN Flag Count,0.064
+2024,BruteForce,3,Fwd RST Flags,0.0588
+2024,BruteForce,4,Fwd Packets/s,0.0518
+2024,BruteForce,5,Flow Packets/s,0.047
+2024,BruteForce,6,Fwd PSH Flags,0.0446
+2024,BruteForce,7,Idle Std,0.043
+2024,BruteForce,8,Bwd RST Flags,0.0423
+2024,DoS,1,Bwd Packet/Bulk Avg,0.4541
+2024,DoS,2,Bwd Bulk Rate Avg,0.3209
+2024,DoS,3,Bwd IAT Min,0.1871
+2024,DoS,4,Bwd PSH Flags,0.1648
+2024,DoS,5,FIN Flag Count,0.0933
+2024,DoS,6,Fwd Act Data Pkts,0.0908
+2024,DoS,7,Fwd IAT Min,0.0882
+2024,DoS,8,Flow IAT Min,0.0785
+2024,Heartbleed,1,Bwd Header Length,9.8282
+2024,Heartbleed,2,Bwd Packet/Bulk Avg,3.2322
+2024,Heartbleed,3,Bwd Bulk Rate Avg,1.3822
+2024,Heartbleed,4,Total Bwd packets,1.1566
+2024,Heartbleed,5,SYN Flag Count,0.8541
+2024,Heartbleed,6,Total Fwd Packet,0.7297
+2024,Heartbleed,7,FIN Flag Count,0.5322
+2024,Heartbleed,8,Fwd IAT Min,0.5047
+2024,Infiltration,1,Fwd Header Length,5.8483
+2024,Infiltration,2,Bwd Header Length,5.13
+2024,Infiltration,3,Fwd Bulk Rate Avg,4.7342
+2024,Infiltration,4,Fwd Packet/Bulk Avg,4.0963
+2024,Infiltration,5,Bwd PSH Flags,3.355
+2024,Infiltration,6,Fwd PSH Flags,1.8714
+2024,Infiltration,7,Total Bwd packets,1.8461
+2024,Infiltration,8,Down/Up Ratio,1.3919
+2024,Scan,1,Flow Bytes/s,2.1487
+2024,Scan,2,URG Flag Count,1.1975
+2024,Scan,3,Down/Up Ratio,0.6719
+2024,Scan,4,Flow IAT Min,0.6475
+2024,Scan,5,SYN Flag Count,0.3716
+2024,Scan,6,Bwd RST Flags,0.267
+2024,Scan,7,Active Std,0.2599
+2024,Scan,8,Bwd IAT Min,0.2529
+2024,Web,1,Bwd Header Length,0.145
+2024,Web,2,Total Bwd packets,0.1304
+2024,Web,3,Fwd Header Length,0.1225
+2024,Web,4,Total Fwd Packet,0.1084
+2024,Web,5,Fwd IAT Min,0.0704
+2024,Web,6,Active Std,0.0699
+2024,Web,7,Bwd Packet Length Max,0.0664
+2024,Web,8,Protocol,0.0614

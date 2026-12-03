@@ -1,0 +1,91 @@
+heldout,label,source_type,src_ip,flows,recall_at_1pct,src_benign_share
+Bot,Botnet,mixed,192.168.10.15,220,0.0045,0.9894
+Bot,Botnet,mixed,192.168.10.15,220,0.0045,0.9894
+Bot,Botnet,mixed,192.168.10.15,220,0.0318,0.9894
+Bot,Botnet,mixed,192.168.10.15,220,0.0227,0.9894
+Bot,Botnet,mixed,192.168.10.15,220,0.0318,0.9894
+Bot,Botnet,mixed,192.168.10.9,151,0.0199,0.9946
+Bot,Botnet,mixed,192.168.10.9,151,0.0066,0.9946
+Bot,Botnet,mixed,192.168.10.9,151,0.053,0.9946
+Bot,Botnet,mixed,192.168.10.9,151,0.0397,0.9946
+Bot,Botnet,mixed,192.168.10.9,151,0.053,0.9946
+Bot,Botnet,mixed,192.168.10.14,139,0.0072,0.9942
+Bot,Botnet,mixed,192.168.10.14,139,0.0,0.9942
+Bot,Botnet,mixed,192.168.10.14,139,0.0576,0.9942
+Bot,Botnet,mixed,192.168.10.14,139,0.0,0.9942
+Bot,Botnet,mixed,192.168.10.14,139,0.0432,0.9942
+Bot,Botnet,mixed,192.168.10.8,117,0.0,0.6473
+Bot,Botnet,mixed,192.168.10.8,117,0.0,0.6473
+Bot,Botnet,mixed,192.168.10.8,117,0.0256,0.6473
+Bot,Botnet,mixed,192.168.10.8,117,0.0,0.6473
+Bot,Botnet,mixed,192.168.10.8,117,0.0085,0.6473
+Bot,Botnet,mixed,192.168.10.5,109,0.0183,0.9954
+Bot,Botnet,mixed,192.168.10.5,109,0.0,0.9954
+Bot,Botnet,mixed,192.168.10.5,109,0.0642,0.9954
+Bot,Botnet,mixed,192.168.10.5,109,0.0183,0.9954
+Bot,Botnet,mixed,192.168.10.5,109,0.0734,0.9954
+BruteForce,FTP-Patator,dedicated,172.16.0.1,3972,1.0,0.0006
+BruteForce,FTP-Patator,dedicated,172.16.0.1,3972,1.0,0.0006
+BruteForce,FTP-Patator,dedicated,172.16.0.1,3972,1.0,0.0006
+BruteForce,FTP-Patator,dedicated,172.16.0.1,3972,1.0,0.0006
+BruteForce,FTP-Patator,dedicated,172.16.0.1,3972,1.0,0.0006
+BruteForce,SSH-Patator,dedicated,172.16.0.1,2961,1.0,0.0006
+BruteForce,SSH-Patator,dedicated,172.16.0.1,2961,1.0,0.0006
+BruteForce,SSH-Patator,dedicated,172.16.0.1,2961,1.0,0.0006
+BruteForce,SSH-Patator,dedicated,172.16.0.1,2961,1.0,0.0006
+BruteForce,SSH-Patator,dedicated,172.16.0.1,2961,1.0,0.0006
+DoS,DoS Hulk,dedicated,172.16.0.1,158468,1.0,0.0006
+DoS,DoS Hulk,dedicated,172.16.0.1,158468,1.0,0.0006
+DoS,DoS Hulk,dedicated,172.16.0.1,158468,1.0,0.0006
+DoS,DoS Hulk,dedicated,172.16.0.1,158468,1.0,0.0006
+DoS,DoS Hulk,dedicated,172.16.0.1,158468,1.0,0.0006
+DoS,DDoS,dedicated,172.16.0.1,95144,1.0,0.0006
+DoS,DDoS,dedicated,172.16.0.1,95144,1.0,0.0006
+DoS,DDoS,dedicated,172.16.0.1,95144,1.0,0.0006
+DoS,DDoS,dedicated,172.16.0.1,95144,1.0,0.0006
+DoS,DDoS,dedicated,172.16.0.1,95144,1.0,0.0006
+DoS,DoS GoldenEye,dedicated,172.16.0.1,7567,0.9993,0.0006
+DoS,DoS GoldenEye,dedicated,172.16.0.1,7567,1.0,0.0006
+DoS,DoS GoldenEye,dedicated,172.16.0.1,7567,1.0,0.0006
+DoS,DoS GoldenEye,dedicated,172.16.0.1,7567,1.0,0.0006
+DoS,DoS GoldenEye,dedicated,172.16.0.1,7567,1.0,0.0006
+DoS,DoS Slowloris,dedicated,172.16.0.1,3859,1.0,0.0006
+DoS,DoS Slowloris,dedicated,172.16.0.1,3859,1.0,0.0006
+DoS,DoS Slowloris,dedicated,172.16.0.1,3859,1.0,0.0006
+DoS,DoS Slowloris,dedicated,172.16.0.1,3859,1.0,0.0006
+DoS,DoS Slowloris,dedicated,172.16.0.1,3859,1.0,0.0006
+DoS,DoS Slowhttptest,dedicated,172.16.0.1,1740,1.0,0.0006
+DoS,DoS Slowhttptest,dedicated,172.16.0.1,1740,1.0,0.0006
+DoS,DoS Slowhttptest,dedicated,172.16.0.1,1740,1.0,0.0006
+DoS,DoS Slowhttptest,dedicated,172.16.0.1,1740,1.0,0.0006
+DoS,DoS Slowhttptest,dedicated,172.16.0.1,1740,1.0,0.0006
+Scan,Infiltration - Portscan,mixed,192.168.10.8,6029,0.964,0.6473
+Scan,Infiltration - Portscan,mixed,192.168.10.8,6029,0.9725,0.6473
+Scan,Infiltration - Portscan,mixed,192.168.10.8,6029,0.9388,0.6473
+Scan,Infiltration - Portscan,mixed,192.168.10.8,6029,0.9701,0.6473
+Scan,Infiltration - Portscan,mixed,192.168.10.8,6029,0.9755,0.6473
+Scan,Portscan,dedicated,172.16.0.1,1572,0.9994,0.0006
+Scan,Portscan,dedicated,172.16.0.1,1572,0.9975,0.0006
+Scan,Portscan,dedicated,172.16.0.1,1572,1.0,0.0006
+Scan,Portscan,dedicated,172.16.0.1,1572,0.895,0.0006
+Scan,Portscan,dedicated,172.16.0.1,1572,0.9975,0.0006
+Scan,Infiltration - Portscan,dedicated,172.16.0.1,94,1.0,0.0006
+Scan,Infiltration - Portscan,dedicated,172.16.0.1,94,1.0,0.0006
+Scan,Infiltration - Portscan,dedicated,172.16.0.1,94,1.0,0.0006
+Scan,Infiltration - Portscan,dedicated,172.16.0.1,94,1.0,0.0006
+Scan,Infiltration - Portscan,dedicated,172.16.0.1,94,1.0,0.0006
+Web,Web Attack - Brute Force,dedicated,172.16.0.1,73,1.0,0.0006
+Web,Web Attack - Brute Force,dedicated,172.16.0.1,73,1.0,0.0006
+Web,Web Attack - Brute Force,dedicated,172.16.0.1,73,1.0,0.0006
+Web,Web Attack - Brute Force,dedicated,172.16.0.1,73,1.0,0.0006
+Web,Web Attack - Brute Force,dedicated,172.16.0.1,73,1.0,0.0006
+Web,Web Attack - XSS,dedicated,172.16.0.1,18,1.0,0.0006
+Web,Web Attack - XSS,dedicated,172.16.0.1,18,1.0,0.0006
+Web,Web Attack - XSS,dedicated,172.16.0.1,18,1.0,0.0006
+Web,Web Attack - XSS,dedicated,172.16.0.1,18,1.0,0.0006
+Web,Web Attack - XSS,dedicated,172.16.0.1,18,1.0,0.0006
+Web,Web Attack - SQL Injection,dedicated,172.16.0.1,13,1.0,0.0006
+Web,Web Attack - SQL Injection,dedicated,172.16.0.1,13,1.0,0.0006
+Web,Web Attack - SQL Injection,dedicated,172.16.0.1,13,1.0,0.0006
+Web,Web Attack - SQL Injection,dedicated,172.16.0.1,13,1.0,0.0006
+Web,Web Attack - SQL Injection,dedicated,172.16.0.1,13,1.0,0.0006

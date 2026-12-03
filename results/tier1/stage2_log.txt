@@ -1,0 +1,30 @@
+[stage2] 2,099,971 flows loaded in 0s
+[windows] source-host window 60s done (3s)
+[windows] source-host window 600s done (1s)
+[windows] conversation window done (1s)
+[windows] destination-host window done (1s)
+
+[stage2] median window features per category (sanity check):
+              src_n_60  src_uports_60  src_portratio_60  src_fail_60  pair_n_600  pair_iat_cv_600  dst_usrc_60
+category                                                                                                      
+BENIGN           145.0            4.0             0.023        0.027       163.0         3.600000          1.0
+Bot               17.0            4.0             0.200        0.000        40.0         1.346000          4.0
+BruteForce        63.0            1.0             0.016        0.000       518.0         1.262000          4.0
+DoS             7845.0            1.0             0.000        0.000     48927.0        42.771999          3.0
+Heartbleed         1.0            1.0             1.000        0.000         5.0         0.000000          1.0
+Infiltration     133.5            5.0             0.511        0.514         5.0         0.000000          1.0
+Scan            1657.0          974.0             0.492        0.988         2.0        -1.000000          1.0
+Web               35.0            1.0             0.029        0.886       347.0         0.354000          2.0
+
+[stage2] SPILLOVER CHECK (600 s source window; want other-attack share near 0):
+    category  flows  mean_other_attack_share  pct_flows_with_any_other_attack  mean_benign_share
+         Bot    736                   0.0000                             0.00             0.8630
+  BruteForce   6933                   0.0000                             0.00             0.0000
+         DoS 266778                   0.0000                             0.00             0.0000
+  Heartbleed     11                   0.0000                             0.00             0.3025
+Infiltration     36                   0.5474                            66.67             0.4467
+        Scan   7695                   0.0003                            78.35             0.0536
+         Web    104                   0.0000                             0.00             0.0000
+
+[stage2] 22 window features -> /kaggle/working/nsids/stage2/windows.parquet
+[stage2] done in 11s

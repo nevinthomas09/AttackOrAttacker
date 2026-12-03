@@ -1,0 +1,11 @@
+system,macro_flow_recall,macro_incident_recall,flow_weighted_recall,total_incidents,total_hosts
+fuse_all,0.8069,0.8103,0.9967,18,6
+gbm_flow_category_bal,0.532,0.4915,0.9303,18,6
+gbm_flow+window_category,0.7687,0.7479,0.9917,18,6
+ae_flow+window_category,0.799,0.8045,0.996,18,6
+rules_v1c_category,0.3305,0.2579,0.9409,18,6
+fuse_all_hd,0.7907,0.7941,0.9731,18,6
+gbm_flow_category_bal_hd,0.2767,0.269,0.1761,18,6
+gbm_flow+window_category_hd,0.1966,0.2232,0.0341,18,6
+ae_flow+window_category_hd,0.8071,0.8069,0.9961,18,6
+fuse_all_hb,0.7513,0.7758,0.9266,18,6

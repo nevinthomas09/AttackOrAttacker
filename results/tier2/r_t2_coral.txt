@@ -1,0 +1,54 @@
+seed   42 | 2018 Bot         | gbm_fw_ref    recall@1% 0.048 fpr@1% 0.0100
+seed   42 | 2018 Bot         | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0083
+seed   42 | 2018 BruteForce  | gbm_fw_ref    recall@1% 1.000 fpr@1% 0.0100
+seed   42 | 2018 BruteForce  | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0100
+seed   42 | 2018 DoS         | gbm_fw_ref    recall@1% 0.000 fpr@1% 0.0098
+seed   42 | 2018 DoS         | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0094
+seed   42 | 2018 Scan        | gbm_fw_ref    recall@1% 0.000 fpr@1% 0.0100
+seed   42 | 2018 Scan        | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0101
+seed   42 | 2018 Web         | gbm_fw_ref    recall@1% 0.000 fpr@1% 0.0100
+seed   42 | 2018 Web         | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0019
+seed    7 | 2018 Bot         | gbm_fw_ref    recall@1% 0.048 fpr@1% 0.0100
+seed    7 | 2018 Bot         | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0100
+seed    7 | 2018 BruteForce  | gbm_fw_ref    recall@1% 1.000 fpr@1% 0.0100
+seed    7 | 2018 BruteForce  | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0000
+seed    7 | 2018 DoS         | gbm_fw_ref    recall@1% 0.003 fpr@1% 0.0099
+seed    7 | 2018 DoS         | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0094
+seed    7 | 2018 Scan        | gbm_fw_ref    recall@1% 0.000 fpr@1% 0.0100
+seed    7 | 2018 Scan        | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0075
+seed    7 | 2018 Web         | gbm_fw_ref    recall@1% 0.000 fpr@1% 0.0100
+seed    7 | 2018 Web         | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0087
+seed   13 | 2018 Bot         | gbm_fw_ref    recall@1% 0.048 fpr@1% 0.0100
+seed   13 | 2018 Bot         | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0101
+seed   13 | 2018 BruteForce  | gbm_fw_ref    recall@1% 1.000 fpr@1% 0.0100
+seed   13 | 2018 BruteForce  | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0101
+seed   13 | 2018 DoS         | gbm_fw_ref    recall@1% 0.000 fpr@1% 0.0098
+seed   13 | 2018 DoS         | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0099
+seed   13 | 2018 Scan        | gbm_fw_ref    recall@1% 0.000 fpr@1% 0.0100
+seed   13 | 2018 Scan        | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0037
+seed   13 | 2018 Web         | gbm_fw_ref    recall@1% 0.000 fpr@1% 0.0100
+seed   13 | 2018 Web         | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0058
+seed  101 | 2018 Bot         | gbm_fw_ref    recall@1% 0.048 fpr@1% 0.0100
+seed  101 | 2018 Bot         | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0024
+seed  101 | 2018 BruteForce  | gbm_fw_ref    recall@1% 0.994 fpr@1% 0.0100
+seed  101 | 2018 BruteForce  | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0000
+seed  101 | 2018 DoS         | gbm_fw_ref    recall@1% 0.000 fpr@1% 0.0098
+seed  101 | 2018 DoS         | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0098
+seed  101 | 2018 Scan        | gbm_fw_ref    recall@1% 0.000 fpr@1% 0.0101
+seed  101 | 2018 Scan        | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0003
+seed  101 | 2018 Web         | gbm_fw_ref    recall@1% 0.000 fpr@1% 0.0100
+seed  101 | 2018 Web         | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0087
+seed 2024 | 2018 Bot         | gbm_fw_ref    recall@1% 0.048 fpr@1% 0.0100
+seed 2024 | 2018 Bot         | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0024
+seed 2024 | 2018 BruteForce  | gbm_fw_ref    recall@1% 1.000 fpr@1% 0.0100
+seed 2024 | 2018 BruteForce  | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0098
+seed 2024 | 2018 DoS         | gbm_fw_ref    recall@1% 0.000 fpr@1% 0.0098
+seed 2024 | 2018 DoS         | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0096
+seed 2024 | 2018 Scan        | gbm_fw_ref    recall@1% 0.000 fpr@1% 0.0100
+seed 2024 | 2018 Scan        | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0101
+seed 2024 | 2018 Web         | gbm_fw_ref    recall@1% 0.000 fpr@1% 0.0100
+seed 2024 | 2018 Web         | gbm_fw_coral  recall@1% 0.000 fpr@1% 0.0103
+category        Bot  BruteForce    DoS  Scan  Web
+system                                           
+gbm_fw_coral  0.000       0.000  0.000   0.0  0.0
+gbm_fw_ref    0.048       0.999  0.001   0.0  0.0

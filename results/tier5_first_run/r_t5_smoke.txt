@@ -1,0 +1,12 @@
+[tier5] device cuda | 2017 eligible 1,705,735 | 2018 benign calib 1,184,870 (grounding 592,435 / thresholds 592,435) / test 1,183,963 | categories ['DoS'] | systems ['rules_2018', 'ref', 'ltn_w1', 'aug_w1_local']
+seed   42 | 2018 DoS         | rules_2018    recall@1% 0.994 fpr@1% 0.0100
+seed   42 | 2018 DoS         | ref           recall@1% 0.000 fpr@1% 0.0098
+seed   42 | 2018 DoS         | ltn_w1        recall@1% 0.871 fpr@1% 0.0097
+seed   42 | 2018 DoS         | aug_w1_local  recall@1% 0.000 fpr@1% 0.0000
+   seed 42 DoS: 54s
+category        DoS  macro   fpr
+system                          
+aug_w1_local  0.000  0.000  0.00
+ltn_w1        0.871  0.871  0.01
+ref           0.000  0.000  0.01
+rules_2018    0.994  0.994  0.01

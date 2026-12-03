@@ -1,0 +1,49 @@
+[gbm_flow+window_category_hd] level=category views=['flow', 'window'] balance=False seeds=[42, 7, 13, 101, 2024] split=tuple host_disjoint=True
+[gbm_flow+window_category_hd] 101 features | dropped groups ['fingerprint']: ['FWD Init Win Bytes', 'Bwd Init Win Bytes', 'Fwd Seg Size Min']
+   held out Bot: training excludes all flows from 5 source host(s) ['192.168.10.14', '192.168.10.15', '192.168.10.5', '192.168.10.8', '192.168.10.9']
+seed  42 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.042/0.042 | fpr@1% 0.0118 | PR-AUC 0.005 (chance 0.0034) | 23.0s | top: src_uhosts_600 81%, pair_frac_600 15%, src_uports_600 2%
+   held out BruteForce: training excludes all flows from 1 source host(s) ['172.16.0.1']
+seed  42 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.571/0.573 | fpr@1% 0.0086 | PR-AUC 0.497 (chance 0.0314) | 13.5s | top: src_uports_60 61%, src_uports_600 12%, Packet Length Mean 8%
+   held out DoS: training excludes all flows from 1 source host(s) ['172.16.0.1']
+seed  42 | held out DoS                n=266,778 | recall@0.1/1/5% 0.001/0.016/0.025 | fpr@1% 0.0086 | PR-AUC 0.468 (chance 0.5546) | 14.2s | top: src_uports_60 61%, src_uports_600 12%, Packet Length Mean 8%
+   held out Scan: training excludes all flows from 2 source host(s) ['172.16.0.1', '192.168.10.8']
+seed  42 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.000/0.012/0.030 | fpr@1% 0.0108 | PR-AUC 0.024 (chance 0.0347) | 22.2s | top: Subflow Bwd Bytes 36%, Fwd Packet Length Mean 21%, Flow Packets/s 17%
+   held out Web: training excludes all flows from 1 source host(s) ['172.16.0.1']
+seed  42 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.769/0.846 | fpr@1% 0.0086 | PR-AUC 0.049 (chance 0.0005) | 13.8s | top: src_uports_60 61%, src_uports_600 12%, Packet Length Mean 8%
+seed   7 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.000/0.221 | fpr@1% 0.0163 | PR-AUC 0.015 (chance 0.0034) | 34.3s | top: src_uhosts_600 65%, pair_frac_600 28%, src_uports_600 3%
+seed   7 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.571/0.573 | fpr@1% 0.0165 | PR-AUC 0.378 (chance 0.0315) | 11.7s | top: src_uports_60 64%, Packet Length Mean 9%, src_uports_600 9%
+seed   7 | held out DoS                n=266,778 | recall@0.1/1/5% 0.001/0.015/0.370 | fpr@1% 0.0165 | PR-AUC 0.713 (chance 0.5561) | 12.5s | top: src_uports_60 64%, Packet Length Mean 9%, src_uports_600 9%
+seed   7 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.009/0.011/0.011 | fpr@1% 0.0082 | PR-AUC 0.038 (chance 0.0349) | 6.5s | top: Total TCP Flow Time 55%, Fwd Segment Size Avg 25%, Subflow Fwd Bytes 7%
+seed   7 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.856/0.971 | fpr@1% 0.0165 | PR-AUC 0.020 (chance 0.0005) | 11.5s | top: src_uports_60 64%, Packet Length Mean 9%, src_uports_600 9%
+seed  13 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.054/0.082 | fpr@1% 0.0229 | PR-AUC 0.003 (chance 0.0034) | 28.2s | top: src_uhosts_600 82%, pair_frac_600 15%, src_uports_600 2%
+seed  13 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.574/0.574 | fpr@1% 0.0168 | PR-AUC 0.352 (chance 0.0315) | 31.8s | top: src_uports_60 63%, src_uports_600 10%, Packet Length Mean 9%
+seed  13 | held out DoS                n=266,778 | recall@0.1/1/5% 0.008/0.019/0.722 | fpr@1% 0.0168 | PR-AUC 0.881 (chance 0.5560) | 32.6s | top: src_uports_60 63%, src_uports_600 10%, Packet Length Mean 9%
+seed  13 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.020/0.060/0.379 | fpr@1% 0.0110 | PR-AUC 0.170 (chance 0.0349) | 28.8s | top: Total TCP Flow Time 56%, Fwd Packet Length Mean 19%, Fwd Packet Length Max 10%
+seed  13 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.000/0.010 | fpr@1% 0.0168 | PR-AUC 0.002 (chance 0.0005) | 31.2s | top: src_uports_60 63%, src_uports_600 10%, Packet Length Mean 9%
+seed 101 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.060/0.064 | fpr@1% 0.0250 | PR-AUC 0.004 (chance 0.0034) | 32.0s | top: src_uhosts_600 73%, pair_frac_600 20%, src_uports_600 5%
+seed 101 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.564/0.574/0.574 | fpr@1% 0.0095 | PR-AUC 0.531 (chance 0.0311) | 16.4s | top: src_uports_60 63%, src_uports_600 9%, Average Packet Size 9%
+seed 101 | held out DoS                n=266,778 | recall@0.1/1/5% 0.001/0.032/0.045 | fpr@1% 0.0095 | PR-AUC 0.490 (chance 0.5529) | 16.5s | top: src_uports_60 63%, src_uports_600 9%, Average Packet Size 9%
+seed 101 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.001/0.005/0.008 | fpr@1% 0.0106 | PR-AUC 0.020 (chance 0.0344) | 13.4s | top: Total Bwd packets 57%, Packet Length Max 33%, Subflow Bwd Bytes 6%
+seed 101 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.000/0.875 | fpr@1% 0.0095 | PR-AUC 0.007 (chance 0.0005) | 15.8s | top: src_uports_60 63%, src_uports_600 9%, Average Packet Size 9%
+seed 2024 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.041/0.042 | fpr@1% 0.0146 | PR-AUC 0.004 (chance 0.0033) | 23.3s | top: src_uhosts_600 92%, pair_frac_600 6%, src_rst_600 0%
+seed 2024 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.046/0.573/0.573 | fpr@1% 0.0096 | PR-AUC 0.530 (chance 0.0307) | 33.8s | top: src_uports_60 60%, src_uports_600 13%, Packet Length Mean 9%
+seed 2024 | held out DoS                n=266,778 | recall@0.1/1/5% 0.009/0.019/0.958 | fpr@1% 0.0096 | PR-AUC 0.937 (chance 0.5491) | 34.7s | top: src_uports_60 60%, src_uports_600 13%, Packet Length Mean 9%
+seed 2024 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.008/0.042/0.107 | fpr@1% 0.0100 | PR-AUC 0.044 (chance 0.0339) | 26.7s | top: Total TCP Flow Time 43%, Fwd Packet Length Mean 16%, Bwd Packet Length Mean 9%
+seed 2024 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.000/0.240 | fpr@1% 0.0096 | PR-AUC 0.003 (chance 0.0005) | 35.0s | top: src_uports_60 60%, src_uports_600 13%, Packet Length Mean 9%
+
+Per held-out unit (mean over seeds): recall at each FPR budget, PR-AUC vs chance, achieved FPR
+                                        recall@0.1%  recall@1%  recall@5%  pr_auc  pr_chance  fpr@1%
+model                       heldout                                                                 
+gbm_flow+window_category_hd Bot              0.0000     0.0394     0.0902  0.0062     0.0034  0.0181
+                            BruteForce       0.1220     0.5726     0.5733  0.4578     0.0312  0.0122
+                            DoS              0.0040     0.0202     0.4239  0.6976     0.5537  0.0122
+                            Scan             0.0077     0.0260     0.1071  0.0591     0.0346  0.0101
+                            Web              0.0000     0.3250     0.5885  0.0162     0.0005  0.0122
+
+Macro recall@1% across held-out units (mean ± std over seeds):
+                               mean    std
+model                                     
+gbm_flow+window_category_hd  0.1966  0.082
+
+saved -> /kaggle/working/nsids/results/gbm_flow+window_category_hd.csv
+         /kaggle/working/nsids/results/gbm_flow+window_category_hd_importance.csv

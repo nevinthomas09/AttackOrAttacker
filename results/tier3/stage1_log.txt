@@ -1,0 +1,60 @@
+[stage1] RAW_DIR = /kaggle/input/datasets/nevinthomas05/cicids2017-improved
+[stage1] 5 CSV files | ATTEMPTED=exclude
+[stage1] non-feature columns dropped: ['id', 'Flow ID', 'Attempted Category']
+         friday.csv                                  547,557 rows
+         monday.csv                                  371,624 rows
+         thursday.csv                                362,076 rows
+         tuesday.csv                                 322,078 rows
+         wednesday.csv                               496,641 rows
+[stage1] dropped 5 rows with NaN/inf features
+[stage1] 82 model features (1 dropped: constant/port)
+[stage1] duplicates=382,229  conflicts=2,678  eligible=1,705,735/2,099,971
+
+================ STAGE 1 SUMMARY ================
+rows kept          : 2,099,971
+attempted flows    : 11,979  (policy: exclude)
+eligible rows      : 1,705,735
+model features     : 82
+eligible per family:
+   BENIGN              1,423,442
+   DoS Hulk              158,468  <- held out in LOFO
+   DDoS                   95,144  <- held out in LOFO
+   PortScan                7,695  <- held out in LOFO
+   DoS GoldenEye           7,567  <- held out in LOFO
+   FTP-Patator             3,972  <- held out in LOFO
+   DoS slowloris           3,859  <- held out in LOFO
+   SSH-Patator             2,961  <- held out in LOFO
+   DoS Slowhttptest        1,740  <- held out in LOFO
+   Bot                       736  <- held out in LOFO
+   Web                       104  <- held out in LOFO
+   Infiltration               36  (train only, too small)
+   Heartbleed                 11  (train only, too small)
+eligible per category (category-level LOFO = real zero-day test):
+   BENIGN              1,423,442
+   DoS                   266,778  <- held out
+   Scan                    7,695  <- held out
+   BruteForce              6,933  <- held out
+   Bot                       736  <- held out
+   Web                       104  <- held out
+   Infiltration               36  (train only)
+   Heartbleed                 11  (train only)
+family time ranges (check against the published schedule):
+   BENIGN             2017-07-03 11:55:58.598308  ->  2017-07-07 20:02:40.977798
+   Bot                2017-07-07 13:04:13.990571  ->  2017-07-07 20:01:12.727507
+   DDoS               2017-07-07 18:56:31.796937  ->  2017-07-07 19:16:10.645771
+   DoS GoldenEye      2017-07-05 14:10:03.231753  ->  2017-07-05 14:19:49.515445
+   DoS Hulk           2017-07-05 13:43:23.194704  ->  2017-07-05 14:07:21.326171
+   DoS Slowhttptest   2017-07-05 13:15:37.936810  ->  2017-07-05 13:37:49.330190
+   DoS slowloris      2017-07-05 12:48:46.211817  ->  2017-07-05 13:10:34.560235
+   FTP-Patator        2017-07-04 12:17:52.838272  ->  2017-07-04 13:20:13.627945
+   Heartbleed         2017-07-05 18:12:15.650811  ->  2017-07-05 18:32:18.242051
+   Infiltration       2017-07-06 17:13:48.830533  ->  2017-07-06 20:02:18.410785
+   PortScan           2017-07-06 17:00:31.706755  ->  2017-07-07 18:23:53.256235
+   SSH-Patator        2017-07-04 17:09:01.049616  ->  2017-07-04 19:04:15.353690
+   Web                2017-07-06 12:15:54.880049  ->  2017-07-06 13:42:50.310628
+test 5-tuples also in train (must be 0): {42: 0.0, 7: 0.0, 13: 0.0, 101: 0.0, 2024: 0.0}
+host-benign split: test benign hosts also in train/val (must be 0): {42: 0.0, 7: 0.0, 13: 0.0, 101: 0.0, 2024: 0.0}
+eligible benign source hosts: 174
+host-balanced split: test share of benign flows per seed (target 0.15): {42: 0.1442, 7: 0.1511, 13: 0.1606, 101: 0.1658, 2024: 0.1492}
+saved -> /kaggle/working/nsids/stage1/flows.parquet
+done in 80.4s

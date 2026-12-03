@@ -1,0 +1,14 @@
+system,macro_recall@1%,macro_recall@0.1%,achieved_fpr@0.1%_mean,achieved_fpr@0.1%_max
+mlp_ref_category_hd,0.004,0.001,0.0019,0.0082
+rules_v1c_category,0.331,0.25,0.001,0.0011
+gbm_flow_category_bal_hd,0.277,0.088,0.0018,0.0079
+gbm_flow+window_category_hd,0.197,0.027,0.0024,0.01
+gbm_flow+window_category_hd_rules,0.118,0.081,0.0015,0.003
+mlp_ltnrules_category_hd,0.406,0.361,0.0019,0.0065
+mlp_ltnrules_category_hd_w5,0.481,0.398,0.0024,0.0099
+mlp_ltnrules_category_hd_w10,0.486,0.415,0.0018,0.0039
+mlp_augment_category_hd,0.48,0.452,0.0024,0.01
+mlp_augment_category_hd_w5,0.428,0.372,0.002,0.0045
+mlp_augment_category_hd_w10,0.394,0.326,0.002,0.0066
+mlp_ltnrules_category_hd_nb,0.323,0.179,0.0029,0.0205
+mlp_augment_category_hd_nb,0.524,0.441,0.0036,0.0263

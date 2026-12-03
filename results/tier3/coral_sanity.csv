@@ -1,0 +1,4 @@
+check,category,max_feature_change,max_score_change,recall_ref,recall_identity,fpr_ref,fpr_identity,passes,distinct_scores_benign_cal,distinct_scores_heldout,share_benign_cal_at_threshold,share_heldout_at_threshold,heldout_score_median,benign_score_median
+(a) identity CORAL,Bot,4.76837158203125e-07,0.9334287929236664,0.04772566662701772,0.04772566662701772,0.010002846372732932,0.009963149186249909,True,,,,,,
+(b) diagnostics reference,Bot,,,,,,,,96398.0,118.0,8.43974444453822e-07,0.0,1.0981470083825709e-05,1.098491547899207e-05
+(b) diagnostics coral,Bot,,,,,,,,88970.0,139.0,4.219872222269109e-06,0.0,2.4038426870561464e-05,1.0590288266141597e-05

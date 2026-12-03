@@ -1,0 +1,376 @@
+heldout,seed,rank,feature,gain_share
+Bot,42,1,Fwd PSH Flags,0.2846
+Bot,42,2,Fwd Packet Length Min,0.1746
+Bot,42,3,RST Flag Count,0.1409
+Bot,42,4,Bwd Packet Length Min,0.0494
+Bot,42,5,PSH Flag Count,0.0373
+Bot,42,6,Bwd Packet Length Std,0.0292
+Bot,42,7,Bwd PSH Flags,0.0254
+Bot,42,8,Total Fwd Packet,0.0203
+Bot,42,9,SYN Flag Count,0.0183
+Bot,42,10,Fwd IAT Total,0.0139
+Bot,42,11,Bwd Packet Length Mean,0.0132
+Bot,42,12,Total Length of Bwd Packet,0.0128
+Bot,42,13,Fwd Act Data Pkts,0.0121
+Bot,42,14,Fwd IAT Min,0.011
+Bot,42,15,Total Length of Fwd Packet,0.0106
+BruteForce,42,1,Fwd Packet Length Min,0.2393
+BruteForce,42,2,Fwd PSH Flags,0.1627
+BruteForce,42,3,PSH Flag Count,0.0915
+BruteForce,42,4,Bwd Packet Length Min,0.0897
+BruteForce,42,5,Packet Length Min,0.0482
+BruteForce,42,6,Fwd IAT Min,0.0459
+BruteForce,42,7,Bwd Packet Length Std,0.0321
+BruteForce,42,8,Bwd PSH Flags,0.0306
+BruteForce,42,9,Total TCP Flow Time,0.0301
+BruteForce,42,10,Bwd Packet Length Mean,0.0202
+BruteForce,42,11,Bwd IAT Min,0.0159
+BruteForce,42,12,FIN Flag Count,0.0135
+BruteForce,42,13,Total Length of Bwd Packet,0.013
+BruteForce,42,14,Bwd Packet Length Max,0.0121
+BruteForce,42,15,Down/Up Ratio,0.0112
+DoS,42,1,Fwd PSH Flags,0.3263
+DoS,42,2,Subflow Bwd Bytes,0.0695
+DoS,42,3,Packet Length Std,0.0574
+DoS,42,4,Bwd Packet Length Mean,0.0542
+DoS,42,5,Total Length of Bwd Packet,0.0482
+DoS,42,6,Fwd Packet Length Min,0.0456
+DoS,42,7,Total Fwd Packet,0.045
+DoS,42,8,Down/Up Ratio,0.0416
+DoS,42,9,Bwd RST Flags,0.0409
+DoS,42,10,Bwd Packets/s,0.0247
+DoS,42,11,Total TCP Flow Time,0.0196
+DoS,42,12,Bwd Packet Length Max,0.0187
+DoS,42,13,SYN Flag Count,0.0181
+DoS,42,14,Bwd Packet Length Min,0.0168
+DoS,42,15,Fwd IAT Mean,0.0138
+Scan,42,1,ACK Flag Count,0.3491
+Scan,42,2,Fwd PSH Flags,0.1473
+Scan,42,3,Total Length of Fwd Packet,0.1094
+Scan,42,4,Packet Length Std,0.0514
+Scan,42,5,PSH Flag Count,0.0423
+Scan,42,6,Bwd IAT Std,0.0395
+Scan,42,7,Bwd PSH Flags,0.0308
+Scan,42,8,Total Fwd Packet,0.029
+Scan,42,9,Fwd Act Data Pkts,0.0219
+Scan,42,10,Total Length of Bwd Packet,0.0213
+Scan,42,11,Packet Length Mean,0.0157
+Scan,42,12,Bwd Packet Length Std,0.013
+Scan,42,13,Subflow Fwd Bytes,0.0119
+Scan,42,14,Bwd IAT Mean,0.0107
+Scan,42,15,FIN Flag Count,0.0105
+Web,42,1,Fwd Packet Length Min,0.2516
+Web,42,2,Bwd Packet Length Min,0.0826
+Web,42,3,Packet Length Min,0.0765
+Web,42,4,FIN Flag Count,0.0647
+Web,42,5,Bwd IAT Max,0.0645
+Web,42,6,Bwd Packet Length Mean,0.0521
+Web,42,7,Bwd IAT Mean,0.0509
+Web,42,8,Bwd Packet Length Std,0.0411
+Web,42,9,Packet Length Std,0.0291
+Web,42,10,Fwd Packet/Bulk Avg,0.0291
+Web,42,11,Down/Up Ratio,0.0222
+Web,42,12,Fwd Packet Length Max,0.0199
+Web,42,13,Total Length of Bwd Packet,0.0199
+Web,42,14,Fwd PSH Flags,0.0149
+Web,42,15,Bwd Segment Size Avg,0.0143
+Bot,7,1,Bwd Packet Length Min,0.2262
+Bot,7,2,Packet Length Min,0.1576
+Bot,7,3,Bwd IAT Mean,0.1429
+Bot,7,4,Total Length of Fwd Packet,0.0802
+Bot,7,5,Fwd Act Data Pkts,0.0461
+Bot,7,6,Bwd IAT Total,0.0366
+Bot,7,7,RST Flag Count,0.0333
+Bot,7,8,Bwd IAT Std,0.0291
+Bot,7,9,Total TCP Flow Time,0.0244
+Bot,7,10,Bwd Header Length,0.0229
+Bot,7,11,Bwd Packet/Bulk Avg,0.015
+Bot,7,12,Bwd Packet Length Std,0.0134
+Bot,7,13,Fwd Packet Length Min,0.0131
+Bot,7,14,Fwd IAT Min,0.0121
+Bot,7,15,Bwd Bulk Rate Avg,0.0119
+BruteForce,7,1,Bwd Packet Length Min,0.2143
+BruteForce,7,2,Bwd IAT Mean,0.1459
+BruteForce,7,3,Packet Length Min,0.1384
+BruteForce,7,4,Down/Up Ratio,0.0416
+BruteForce,7,5,Fwd Packet Length Min,0.0414
+BruteForce,7,6,Total Length of Bwd Packet,0.0364
+BruteForce,7,7,Bwd Packet Length Std,0.0328
+BruteForce,7,8,Fwd IAT Mean,0.0313
+BruteForce,7,9,Fwd Act Data Pkts,0.0268
+BruteForce,7,10,Bwd Header Length,0.0235
+BruteForce,7,11,Fwd IAT Min,0.0218
+BruteForce,7,12,Bwd IAT Min,0.0211
+BruteForce,7,13,Bwd Packet Length Mean,0.0135
+BruteForce,7,14,Flow IAT Max,0.0131
+BruteForce,7,15,FIN Flag Count,0.0128
+DoS,7,1,Fwd PSH Flags,0.2528
+DoS,7,2,Packet Length Std,0.0674
+DoS,7,3,Bwd Packet Length Mean,0.0666
+DoS,7,4,Bwd Packets/s,0.0662
+DoS,7,5,Subflow Bwd Bytes,0.0625
+DoS,7,6,Bwd IAT Std,0.0516
+DoS,7,7,Bwd RST Flags,0.0492
+DoS,7,8,Bwd Packet Length Min,0.0367
+DoS,7,9,Total Fwd Packet,0.0348
+DoS,7,10,Flow IAT Mean,0.0284
+DoS,7,11,Bwd Segment Size Avg,0.0252
+DoS,7,12,Bwd Packet Length Std,0.0221
+DoS,7,13,PSH Flag Count,0.021
+DoS,7,14,Fwd Packet Length Min,0.0165
+DoS,7,15,Subflow Fwd Bytes,0.0121
+Scan,7,1,Fwd PSH Flags,0.3641
+Scan,7,2,PSH Flag Count,0.1227
+Scan,7,3,Bwd IAT Mean,0.1096
+Scan,7,4,Bwd IAT Std,0.0751
+Scan,7,5,Bwd Packet Length Std,0.0348
+Scan,7,6,Bwd IAT Min,0.0275
+Scan,7,7,ACK Flag Count,0.0266
+Scan,7,8,Total TCP Flow Time,0.0252
+Scan,7,9,Bwd Packet/Bulk Avg,0.0222
+Scan,7,10,Total Length of Bwd Packet,0.0179
+Scan,7,11,Fwd IAT Min,0.0167
+Scan,7,12,Total Bwd packets,0.0155
+Scan,7,13,FIN Flag Count,0.0143
+Scan,7,14,Total Length of Fwd Packet,0.0123
+Scan,7,15,Flow IAT Max,0.0106
+Web,7,1,Bwd Packet Length Min,0.1576
+Web,7,2,Bwd Packet Length Std,0.1521
+Web,7,3,Bwd IAT Mean,0.0885
+Web,7,4,Bwd Packet Length Mean,0.081
+Web,7,5,Packet Length Min,0.0757
+Web,7,6,Bwd Segment Size Avg,0.0657
+Web,7,7,Subflow Bwd Bytes,0.052
+Web,7,8,Fwd PSH Flags,0.0327
+Web,7,9,Flow IAT Mean,0.0307
+Web,7,10,Bwd Packets/s,0.0252
+Web,7,11,Fwd Packet Length Min,0.022
+Web,7,12,Bwd IAT Std,0.0216
+Web,7,13,Packet Length Std,0.0208
+Web,7,14,Fwd IAT Min,0.0169
+Web,7,15,Total TCP Flow Time,0.0101
+Bot,13,1,Bwd Packet Length Min,0.1978
+Bot,13,2,Fwd PSH Flags,0.1814
+Bot,13,3,RST Flag Count,0.0947
+Bot,13,4,Bwd IAT Mean,0.0469
+Bot,13,5,Bwd PSH Flags,0.0402
+Bot,13,6,PSH Flag Count,0.0373
+Bot,13,7,Packet Length Min,0.0323
+Bot,13,8,Bwd Packet Length Std,0.0238
+Bot,13,9,Subflow Fwd Bytes,0.0219
+Bot,13,10,Fwd Bytes/Bulk Avg,0.0213
+Bot,13,11,Total Length of Fwd Packet,0.0192
+Bot,13,12,Fwd IAT Min,0.0187
+Bot,13,13,Fwd Packet/Bulk Avg,0.0167
+Bot,13,14,Total TCP Flow Time,0.0166
+Bot,13,15,Fwd IAT Total,0.0165
+BruteForce,13,1,Bwd Packet Length Min,0.3186
+BruteForce,13,2,Bwd IAT Mean,0.0624
+BruteForce,13,3,Fwd IAT Mean,0.0566
+BruteForce,13,4,Bwd Packet Length Std,0.0547
+BruteForce,13,5,Fwd PSH Flags,0.0445
+BruteForce,13,6,Fwd Bytes/Bulk Avg,0.0386
+BruteForce,13,7,Fwd Packet/Bulk Avg,0.0312
+BruteForce,13,8,Down/Up Ratio,0.0273
+BruteForce,13,9,PSH Flag Count,0.0271
+BruteForce,13,10,Packet Length Min,0.0257
+BruteForce,13,11,Subflow Bwd Bytes,0.0244
+BruteForce,13,12,Packet Length Std,0.0238
+BruteForce,13,13,Total TCP Flow Time,0.0219
+BruteForce,13,14,Fwd IAT Min,0.0205
+BruteForce,13,15,Bwd Packet Length Mean,0.0176
+DoS,13,1,Fwd PSH Flags,0.3063
+DoS,13,2,Bwd Packet Length Mean,0.0781
+DoS,13,3,Packet Length Std,0.0511
+DoS,13,4,Subflow Bwd Bytes,0.0485
+DoS,13,5,Bwd PSH Flags,0.0424
+DoS,13,6,Bwd RST Flags,0.0418
+DoS,13,7,Bwd Packet Length Min,0.0405
+DoS,13,8,Total Length of Bwd Packet,0.0395
+DoS,13,9,Bwd Packets/s,0.0333
+DoS,13,10,PSH Flag Count,0.0318
+DoS,13,11,SYN Flag Count,0.0265
+DoS,13,12,Flow IAT Std,0.0146
+DoS,13,13,Bwd Packet Length Std,0.0143
+DoS,13,14,Fwd Act Data Pkts,0.014
+DoS,13,15,Total TCP Flow Time,0.0134
+Scan,13,1,Fwd PSH Flags,0.3114
+Scan,13,2,PSH Flag Count,0.2052
+Scan,13,3,Bwd IAT Std,0.0892
+Scan,13,4,Packet Length Std,0.0428
+Scan,13,5,Fwd Bytes/Bulk Avg,0.0384
+Scan,13,6,Fwd Packet/Bulk Avg,0.0266
+Scan,13,7,Fwd IAT Total,0.0254
+Scan,13,8,Bwd IAT Mean,0.0212
+Scan,13,9,Bwd Packet Length Std,0.019
+Scan,13,10,Fwd IAT Min,0.0187
+Scan,13,11,Subflow Bwd Bytes,0.0177
+Scan,13,12,Total TCP Flow Time,0.0169
+Scan,13,13,Flow IAT Std,0.0132
+Scan,13,14,Bwd Packet Length Mean,0.0123
+Scan,13,15,Flow Bytes/s,0.0097
+Web,13,1,Bwd Packet Length Min,0.3464
+Web,13,2,Bwd IAT Mean,0.1402
+Web,13,3,Fwd Packet/Bulk Avg,0.0611
+Web,13,4,Packet Length Std,0.0564
+Web,13,5,Total TCP Flow Time,0.0408
+Web,13,6,Fwd Packet Length Mean,0.0336
+Web,13,7,Fwd Bytes/Bulk Avg,0.0329
+Web,13,8,Packet Length Min,0.0223
+Web,13,9,Fwd Packet Length Min,0.0197
+Web,13,10,Bwd IAT Std,0.0195
+Web,13,11,Bwd Packet Length Std,0.0191
+Web,13,12,Fwd IAT Min,0.0182
+Web,13,13,Bwd Packet Length Mean,0.0161
+Web,13,14,Bwd Packet/Bulk Avg,0.0151
+Web,13,15,Bwd IAT Max,0.0137
+Bot,101,1,Fwd PSH Flags,0.2503
+Bot,101,2,RST Flag Count,0.1463
+Bot,101,3,Packet Length Min,0.1109
+Bot,101,4,Bwd PSH Flags,0.0589
+Bot,101,5,PSH Flag Count,0.0467
+Bot,101,6,Bwd Packet Length Min,0.0454
+Bot,101,7,Fwd Packet Length Min,0.0311
+Bot,101,8,Fwd Act Data Pkts,0.0261
+Bot,101,9,Bwd Packet Length Std,0.02
+Bot,101,10,SYN Flag Count,0.0183
+Bot,101,11,Total Fwd Packet,0.0181
+Bot,101,12,Fwd IAT Min,0.018
+Bot,101,13,Protocol,0.0128
+Bot,101,14,FIN Flag Count,0.0094
+Bot,101,15,ACK Flag Count,0.0089
+BruteForce,101,1,Packet Length Min,0.1946
+BruteForce,101,2,Fwd PSH Flags,0.1262
+BruteForce,101,3,Bwd Packet Length Mean,0.0644
+BruteForce,101,4,Bwd Packet Length Min,0.0644
+BruteForce,101,5,Bwd Packet Length Std,0.063
+BruteForce,101,6,PSH Flag Count,0.0519
+BruteForce,101,7,Fwd Packet Length Min,0.0454
+BruteForce,101,8,Bwd PSH Flags,0.0413
+BruteForce,101,9,Fwd IAT Min,0.0393
+BruteForce,101,10,Bwd IAT Mean,0.0282
+BruteForce,101,11,Fwd Packet/Bulk Avg,0.023
+BruteForce,101,12,Down/Up Ratio,0.0207
+BruteForce,101,13,Total TCP Flow Time,0.0187
+BruteForce,101,14,Fwd IAT Mean,0.0184
+BruteForce,101,15,Total Length of Bwd Packet,0.0139
+DoS,101,1,Fwd PSH Flags,0.3108
+DoS,101,2,Bwd Packet Length Mean,0.0874
+DoS,101,3,Down/Up Ratio,0.0574
+DoS,101,4,Flow Bytes/s,0.0548
+DoS,101,5,Total Fwd Packet,0.0481
+DoS,101,6,Subflow Bwd Bytes,0.0412
+DoS,101,7,Bwd RST Flags,0.0378
+DoS,101,8,Bwd Packets/s,0.0272
+DoS,101,9,PSH Flag Count,0.0266
+DoS,101,10,Packet Length Min,0.0255
+DoS,101,11,Bwd Segment Size Avg,0.0217
+DoS,101,12,SYN Flag Count,0.0205
+DoS,101,13,Fwd IAT Mean,0.0195
+DoS,101,14,Bwd Packet Length Min,0.017
+DoS,101,15,Bwd Packet Length Max,0.0128
+Scan,101,1,Fwd PSH Flags,0.3767
+Scan,101,2,PSH Flag Count,0.1034
+Scan,101,3,Total Length of Fwd Packet,0.0816
+Scan,101,4,ACK Flag Count,0.0516
+Scan,101,5,Packet Length Std,0.0463
+Scan,101,6,Bwd IAT Std,0.0418
+Scan,101,7,Bwd Packet Length Max,0.0307
+Scan,101,8,Flow Bytes/s,0.0219
+Scan,101,9,Fwd Act Data Pkts,0.0201
+Scan,101,10,Total Fwd Packet,0.0191
+Scan,101,11,Bwd Packet Length Std,0.0176
+Scan,101,12,Total Length of Bwd Packet,0.0164
+Scan,101,13,Bwd Packet Length Mean,0.0146
+Scan,101,14,Bwd IAT Max,0.0134
+Scan,101,15,Packet Length Variance,0.0129
+Web,101,1,Packet Length Min,0.2453
+Web,101,2,Fwd Packet/Bulk Avg,0.0891
+Web,101,3,Bwd IAT Mean,0.0888
+Web,101,4,Bwd Packet Length Min,0.0747
+Web,101,5,Fwd Packet Length Min,0.0569
+Web,101,6,Bwd IAT Max,0.0384
+Web,101,7,Bwd Packet Length Mean,0.0384
+Web,101,8,Packet Length Std,0.0313
+Web,101,9,Bwd Packet Length Std,0.0285
+Web,101,10,Fwd Packet Length Max,0.0271
+Web,101,11,Fwd Bytes/Bulk Avg,0.0186
+Web,101,12,Total TCP Flow Time,0.0169
+Web,101,13,Protocol,0.0129
+Web,101,14,FIN Flag Count,0.0127
+Web,101,15,Fwd IAT Min,0.012
+Bot,2024,1,Fwd PSH Flags,0.3163
+Bot,2024,2,RST Flag Count,0.1261
+Bot,2024,3,PSH Flag Count,0.0705
+Bot,2024,4,Bwd Packet Length Std,0.0591
+Bot,2024,5,Bwd PSH Flags,0.049
+Bot,2024,6,Bwd RST Flags,0.0386
+Bot,2024,7,Packet Length Std,0.0267
+Bot,2024,8,Bwd IAT Mean,0.0226
+Bot,2024,9,Flow Duration,0.0208
+Bot,2024,10,Bwd IAT Std,0.02
+Bot,2024,11,SYN Flag Count,0.0162
+Bot,2024,12,Total Length of Fwd Packet,0.0157
+Bot,2024,13,Fwd Packet Length Max,0.0134
+Bot,2024,14,Bwd Packet Length Mean,0.0125
+Bot,2024,15,Idle Min,0.0108
+BruteForce,2024,1,Fwd PSH Flags,0.1331
+BruteForce,2024,2,Bwd Packet Length Std,0.1298
+BruteForce,2024,3,Bwd Packet Length Mean,0.123
+BruteForce,2024,4,Fwd Act Data Pkts,0.0916
+BruteForce,2024,5,Bwd IAT Mean,0.0625
+BruteForce,2024,6,Bwd Packet Length Min,0.048
+BruteForce,2024,7,Packet Length Std,0.042
+BruteForce,2024,8,Total Length of Fwd Packet,0.0414
+BruteForce,2024,9,Total Fwd Packet,0.0349
+BruteForce,2024,10,Packet Length Mean,0.033
+BruteForce,2024,11,SYN Flag Count,0.0293
+BruteForce,2024,12,Total TCP Flow Time,0.0257
+BruteForce,2024,13,Fwd IAT Mean,0.0216
+BruteForce,2024,14,Bwd IAT Std,0.0141
+BruteForce,2024,15,Fwd Packet Length Min,0.0103
+DoS,2024,1,Fwd PSH Flags,0.376
+DoS,2024,2,Bwd Packet Length Mean,0.1362
+DoS,2024,3,Packet Length Std,0.0626
+DoS,2024,4,Bwd PSH Flags,0.0324
+DoS,2024,5,Bwd Packets/s,0.0295
+DoS,2024,6,Bwd RST Flags,0.0291
+DoS,2024,7,SYN Flag Count,0.0286
+DoS,2024,8,ACK Flag Count,0.0281
+DoS,2024,9,Total TCP Flow Time,0.0245
+DoS,2024,10,Bwd IAT Mean,0.0222
+DoS,2024,11,Fwd Act Data Pkts,0.022
+DoS,2024,12,Packet Length Mean,0.0196
+DoS,2024,13,Fwd IAT Mean,0.0133
+DoS,2024,14,RST Flag Count,0.0123
+DoS,2024,15,PSH Flag Count,0.0108
+Scan,2024,1,Fwd PSH Flags,0.3013
+Scan,2024,2,Packet Length Std,0.1244
+Scan,2024,3,PSH Flag Count,0.0763
+Scan,2024,4,Bwd IAT Mean,0.0478
+Scan,2024,5,Subflow Bwd Bytes,0.0462
+Scan,2024,6,Bwd IAT Min,0.0441
+Scan,2024,7,Packet Length Mean,0.03
+Scan,2024,8,Bwd Packet Length Std,0.0282
+Scan,2024,9,Packet Length Variance,0.0243
+Scan,2024,10,Bwd IAT Std,0.0241
+Scan,2024,11,Fwd IAT Total,0.0231
+Scan,2024,12,Flow Bytes/s,0.0223
+Scan,2024,13,Fwd Segment Size Avg,0.0178
+Scan,2024,14,Total Length of Bwd Packet,0.0165
+Scan,2024,15,ACK Flag Count,0.0148
+Web,2024,1,Bwd Packet Length Std,0.1116
+Web,2024,2,Bwd IAT Mean,0.1022
+Web,2024,3,Bwd Packet Length Min,0.087
+Web,2024,4,Fwd PSH Flags,0.0867
+Web,2024,5,Subflow Bwd Bytes,0.0855
+Web,2024,6,Fwd Packet Length Min,0.0537
+Web,2024,7,Packet Length Std,0.0466
+Web,2024,8,Bwd Packet Length Mean,0.0372
+Web,2024,9,Bwd IAT Std,0.037
+Web,2024,10,Active Std,0.0264
+Web,2024,11,FIN Flag Count,0.0249
+Web,2024,12,Packet Length Min,0.0229
+Web,2024,13,PSH Flag Count,0.0219
+Web,2024,14,Total TCP Flow Time,0.0198
+Web,2024,15,Bwd Packets/s,0.0169

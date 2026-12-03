@@ -1,0 +1,43 @@
+[fusion] fuse_all_hbb
+[fusion] level=category | inputs: ['gbm_flow_category_bal_hbb', 'gbm_flow+window_category_hbb', 'ae_flow+window_category_hbb']
+seed 101 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.043/0.806 | fpr@1% 0.0149 | fired by -> gbm_flow: 0.00 | gbm_flow+window: 0.04 | ae_flow+window: 0.02
+seed  13 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.000/0.018 | fpr@1% 0.0025 | fired by -> gbm_flow: 0.00 | gbm_flow+window: 0.00 | ae_flow+window: 0.00
+seed 2024 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.000/0.060 | fpr@1% 0.0237 | fired by -> gbm_flow: 0.00 | gbm_flow+window: 0.00 | ae_flow+window: 0.00
+seed  42 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.050/0.080 | fpr@1% 0.0057 | fired by -> gbm_flow: 0.00 | gbm_flow+window: 0.04 | ae_flow+window: 0.04
+seed   7 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.029/0.057 | fpr@1% 0.0276 | fired by -> gbm_flow: 0.00 | gbm_flow+window: 0.00 | ae_flow+window: 0.03
+seed 101 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 1.000/1.000/1.000 | fpr@1% 0.0149 | fired by -> gbm_flow: 0.00 | gbm_flow+window: 1.00 | ae_flow+window: 0.77
+seed  13 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.988/1.000/1.000 | fpr@1% 0.0027 | fired by -> gbm_flow: 0.00 | gbm_flow+window: 1.00 | ae_flow+window: 0.00
+seed 2024 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.999/1.000/1.000 | fpr@1% 0.0219 | fired by -> gbm_flow: 0.00 | gbm_flow+window: 1.00 | ae_flow+window: 0.00
+seed  42 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.998/1.000/1.000 | fpr@1% 0.0069 | fired by -> gbm_flow: 0.00 | gbm_flow+window: 1.00 | ae_flow+window: 0.45
+seed   7 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.998/1.000/1.000 | fpr@1% 0.0271 | fired by -> gbm_flow: 0.57 | gbm_flow+window: 1.00 | ae_flow+window: 0.00
+seed 101 | held out DoS                n=266,778 | recall@0.1/1/5% 1.000/1.000/1.000 | fpr@1% 0.0158 | fired by -> gbm_flow: 0.93 | gbm_flow+window: 1.00 | ae_flow+window: 0.96
+seed  13 | held out DoS                n=266,778 | recall@0.1/1/5% 0.384/0.540/1.000 | fpr@1% 0.0024 | fired by -> gbm_flow: 0.42 | gbm_flow+window: 0.40 | ae_flow+window: 0.38
+seed 2024 | held out DoS                n=266,778 | recall@0.1/1/5% 0.392/0.955/1.000 | fpr@1% 0.0217 | fired by -> gbm_flow: 0.01 | gbm_flow+window: 0.96 | ae_flow+window: 0.16
+seed  42 | held out DoS                n=266,778 | recall@0.1/1/5% 0.411/1.000/1.000 | fpr@1% 0.0064 | fired by -> gbm_flow: 0.89 | gbm_flow+window: 1.00 | ae_flow+window: 0.97
+seed   7 | held out DoS                n=266,778 | recall@0.1/1/5% 0.403/1.000/1.000 | fpr@1% 0.0274 | fired by -> gbm_flow: 0.81 | gbm_flow+window: 1.00 | ae_flow+window: 0.98
+seed 101 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.121/0.892/0.994 | fpr@1% 0.0143 | fired by -> gbm_flow: 0.05 | gbm_flow+window: 0.55 | ae_flow+window: 0.73
+seed  13 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.051/0.674/0.972 | fpr@1% 0.0030 | fired by -> gbm_flow: 0.05 | gbm_flow+window: 0.08 | ae_flow+window: 0.62
+seed 2024 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.963/0.996/1.000 | fpr@1% 0.0220 | fired by -> gbm_flow: 0.03 | gbm_flow+window: 0.99 | ae_flow+window: 0.98
+seed  42 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.036/0.442/0.978 | fpr@1% 0.0050 | fired by -> gbm_flow: 0.07 | gbm_flow+window: 0.07 | ae_flow+window: 0.43
+seed   7 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.989/1.000/1.000 | fpr@1% 0.0284 | fired by -> gbm_flow: 0.04 | gbm_flow+window: 0.99 | ae_flow+window: 1.00
+seed 101 | held out Web                n=    104 | recall@0.1/1/5% 1.000/1.000/1.000 | fpr@1% 0.0142 | fired by -> gbm_flow: 0.84 | gbm_flow+window: 1.00 | ae_flow+window: 0.98
+seed  13 | held out Web                n=    104 | recall@0.1/1/5% 1.000/1.000/1.000 | fpr@1% 0.0026 | fired by -> gbm_flow: 0.07 | gbm_flow+window: 1.00 | ae_flow+window: 0.85
+seed 2024 | held out Web                n=    104 | recall@0.1/1/5% 1.000/1.000/1.000 | fpr@1% 0.0224 | fired by -> gbm_flow: 0.02 | gbm_flow+window: 1.00 | ae_flow+window: 0.22
+seed  42 | held out Web                n=    104 | recall@0.1/1/5% 1.000/1.000/1.000 | fpr@1% 0.0065 | fired by -> gbm_flow: 0.04 | gbm_flow+window: 1.00 | ae_flow+window: 0.93
+seed   7 | held out Web                n=    104 | recall@0.1/1/5% 1.000/1.000/1.000 | fpr@1% 0.0282 | fired by -> gbm_flow: 0.19 | gbm_flow+window: 1.00 | ae_flow+window: 0.92
+
+Per held-out unit (mean over seeds): recall at each FPR budget, PR-AUC vs chance, achieved FPR
+                         recall@0.1%  recall@1%  recall@5%  pr_auc  pr_chance  fpr@1%
+model        heldout                                                                 
+fuse_all_hbb Bot              0.0000     0.0245     0.2041  0.0314     0.0034  0.0149
+             BruteForce       0.9968     1.0000     1.0000  0.8550     0.0310  0.0147
+             DoS              0.5180     0.8990     1.0000  0.9870     0.5518  0.0148
+             Scan             0.4321     0.8010     0.9887  0.7278     0.0343  0.0145
+             Web              1.0000     1.0000     1.0000  0.4853     0.0005  0.0148
+
+Macro recall@1% across held-out units (mean ± std over seeds):
+                mean     std
+model                       
+fuse_all_hbb  0.7449  0.0709
+
+saved -> /kaggle/working/nsids/results/fuse_all_hbb.csv

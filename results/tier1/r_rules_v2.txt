@@ -1,0 +1,203 @@
+[stage4] rule set v2: ['Scan', 'BruteForce', 'Flood', 'FanIn', 'Beacon2'] | per-rule calibration ON   (Beacon2 is POST-HOC)
+[stage4] seed 42: truths on 2,099,971 flows (10s)
+seed  42 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.000/0.005 | fpr@1% 0.0097 | PR-AUC 0.002 (chance 0.0034)
+seed  42 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.000/0.000 | fpr@1% 0.0097 | PR-AUC 0.025 (chance 0.0314)
+seed  42 | held out DoS                n=266,778 | recall@0.1/1/5% 0.972/0.976/0.978 | fpr@1% 0.0097 | PR-AUC 0.995 (chance 0.5546)
+seed  42 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.272/0.687/0.851 | fpr@1% 0.0097 | PR-AUC 0.707 (chance 0.0347)
+seed  42 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.000/0.000 | fpr@1% 0.0097 | PR-AUC 0.000 (chance 0.0005)
+[stage4] seed 7: truths on 2,099,971 flows (10s)
+seed   7 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.000/0.005 | fpr@1% 0.0101 | PR-AUC 0.002 (chance 0.0034)
+seed   7 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.000/0.000 | fpr@1% 0.0101 | PR-AUC 0.026 (chance 0.0315)
+seed   7 | held out DoS                n=266,778 | recall@0.1/1/5% 0.972/0.976/0.978 | fpr@1% 0.0101 | PR-AUC 0.995 (chance 0.5561)
+seed   7 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.284/0.670/0.850 | fpr@1% 0.0101 | PR-AUC 0.695 (chance 0.0349)
+seed   7 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.000/0.000 | fpr@1% 0.0101 | PR-AUC 0.000 (chance 0.0005)
+[stage4] seed 13: truths on 2,099,971 flows (10s)
+seed  13 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.000/0.005 | fpr@1% 0.0103 | PR-AUC 0.002 (chance 0.0034)
+seed  13 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.000/0.000 | fpr@1% 0.0103 | PR-AUC 0.025 (chance 0.0315)
+seed  13 | held out DoS                n=266,778 | recall@0.1/1/5% 0.972/0.976/0.978 | fpr@1% 0.0103 | PR-AUC 0.995 (chance 0.5560)
+seed  13 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.283/0.687/0.845 | fpr@1% 0.0103 | PR-AUC 0.701 (chance 0.0349)
+seed  13 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.000/0.000 | fpr@1% 0.0103 | PR-AUC 0.000 (chance 0.0005)
+[stage4] seed 101: truths on 2,099,971 flows (10s)
+seed 101 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.000/0.005 | fpr@1% 0.0104 | PR-AUC 0.002 (chance 0.0034)
+seed 101 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.000/0.000 | fpr@1% 0.0104 | PR-AUC 0.025 (chance 0.0311)
+seed 101 | held out DoS                n=266,778 | recall@0.1/1/5% 0.972/0.976/0.978 | fpr@1% 0.0104 | PR-AUC 0.995 (chance 0.5529)
+seed 101 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.284/0.675/0.851 | fpr@1% 0.0104 | PR-AUC 0.707 (chance 0.0344)
+seed 101 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.000/0.000 | fpr@1% 0.0104 | PR-AUC 0.000 (chance 0.0005)
+[stage4] seed 2024: truths on 2,099,971 flows (10s)
+seed 2024 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.000/0.005 | fpr@1% 0.0105 | PR-AUC 0.002 (chance 0.0033)
+seed 2024 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.000/0.000 | fpr@1% 0.0105 | PR-AUC 0.025 (chance 0.0307)
+seed 2024 | held out DoS                n=266,778 | recall@0.1/1/5% 0.972/0.976/0.978 | fpr@1% 0.0105 | PR-AUC 0.995 (chance 0.5491)
+seed 2024 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.268/0.665/0.851 | fpr@1% 0.0105 | PR-AUC 0.692 (chance 0.0339)
+seed 2024 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.000/0.000 | fpr@1% 0.0105 | PR-AUC 0.000 (chance 0.0005)
+
+Per held-out unit (mean over seeds): recall at each FPR budget, PR-AUC vs chance, achieved FPR
+                              recall@0.1%  recall@1%  recall@5%  pr_auc  pr_chance  fpr@1%
+model             heldout                                                                 
+rules_v2_category Bot              0.0000     0.0000     0.0054  0.0023     0.0034  0.0102
+                  BruteForce       0.0000     0.0000     0.0000  0.0253     0.0312  0.0102
+                  DoS              0.9722     0.9759     0.9779  0.9951     0.5537  0.0102
+                  Scan             0.2781     0.6767     0.8494  0.7005     0.0346  0.0102
+                  Web              0.0000     0.0000     0.0000  0.0003     0.0005  0.0102
+
+Macro recall@1% across held-out units (mean ± std over seeds):
+                     mean    std
+model                           
+rules_v2_category  0.3305  0.002
+
+[stage4] which rule raised the alert, per true category (share of flows, 1% FPR):
+    category  flows  alert_rate@1%  fired_by_Scan  fired_by_BruteForce  fired_by_Flood  fired_by_FanIn  fired_by_Beacon2
+      BENIGN 214214         0.0097         0.0027               0.0028          0.0027          0.0015               0.0
+         Bot    736         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+  BruteForce   6933         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+         DoS 266778         0.9759         0.0000               0.3500          0.6259          0.0000               0.0
+  Heartbleed     11         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+Infiltration     36         0.3333         0.3333               0.0000          0.0000          0.0000               0.0
+        Scan   7695         0.6868         0.6868               0.0000          0.0000          0.0000               0.0
+         Web    104         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+      BENIGN 212968         0.0101         0.0028               0.0027          0.0028          0.0018               0.0
+         Bot    736         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+  BruteForce   6933         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+         DoS 266778         0.9759         0.0000               0.3500          0.6259          0.0000               0.0
+  Heartbleed     11         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+Infiltration     36         0.3333         0.3333               0.0000          0.0000          0.0000               0.0
+        Scan   7695         0.6703         0.6703               0.0000          0.0000          0.0000               0.0
+         Web    104         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+      BENIGN 213081         0.0103         0.0028               0.0027          0.0028          0.0019               0.0
+         Bot    736         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+  BruteForce   6933         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+         DoS 266778         0.9760         0.0000               0.3500          0.6260          0.0000               0.0
+  Heartbleed     11         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+Infiltration     36         0.3333         0.3333               0.0000          0.0000          0.0000               0.0
+        Scan   7695         0.6868         0.6868               0.0000          0.0000          0.0000               0.0
+         Web    104         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+      BENIGN 215694         0.0104         0.0028               0.0030          0.0030          0.0017               0.0
+         Bot    736         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+  BruteForce   6933         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+         DoS 266778         0.9759         0.0000               0.3500          0.6260          0.0000               0.0
+  Heartbleed     11         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+Infiltration     36         0.3333         0.3333               0.0000          0.0000          0.0000               0.0
+        Scan   7695         0.6749         0.6749               0.0000          0.0000          0.0000               0.0
+         Web    104         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+      BENIGN 219055         0.0105         0.0024               0.0031          0.0031          0.0019               0.0
+         Bot    736         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+  BruteForce   6933         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+         DoS 266778         0.9759         0.0000               0.3500          0.6259          0.0000               0.0
+  Heartbleed     11         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+Infiltration     36         0.3333         0.3333               0.0000          0.0000          0.0000               0.0
+        Scan   7695         0.6646         0.6646               0.0000          0.0000          0.0000               0.0
+         Web    104         0.0000         0.0000               0.0000          0.0000          0.0000               0.0
+
+[stage4] benign false alarms by rule and service (test benign, 1% FPR):
+      rule  dst_port  proto  benign_alerts
+BruteForce        53     17            599
+     Flood        53     17            582
+     FanIn        53     17            318
+      Scan        53     17            231
+      Scan       443      6            178
+      Scan        80      6             50
+      Scan       123     17             28
+      Scan        22      6              8
+      Scan       389      6              7
+      Scan       139      6              6
+      Scan      5353     17              5
+      Scan       138     17              5
+     Flood        53     17            597
+BruteForce        53     17            565
+     FanIn        53     17            386
+      Scan        53     17            233
+      Scan       443      6            190
+      Scan        80      6             50
+      Scan       123     17             29
+      Scan       139      6             10
+      Scan       389      6              8
+      Scan       137     17              7
+      Scan       138     17              6
+      Scan      5353     17              4
+     Flood        53     17            603
+BruteForce        53     17            583
+     FanIn        53     17            402
+      Scan        53     17            243
+      Scan       443      6            177
+      Scan        80      6             57
+      Scan       123     17             12
+      Scan       389     17              9
+      Scan       389      6              8
+      Scan      5353     17              7
+      Scan        88     17              6
+      Scan       137     17              6
+     Flood        53     17            645
+BruteForce        53     17            640
+     FanIn        53     17            368
+      Scan        53     17            232
+      Scan       443      6            197
+      Scan        80      6             46
+      Scan       123     17             21
+      Scan       389      6             10
+      Scan      5353     17              9
+      Scan        22      6              8
+      Scan       139      6              8
+      Scan       465      6              5
+     Flood        53     17            681
+BruteForce        53     17            679
+     FanIn        53     17            406
+      Scan        53     17            216
+      Scan       443      6            185
+      Scan        80      6             31
+      Scan       123     17             16
+      Scan       139      6              9
+      Scan       389      6              7
+      Scan       389     17              7
+      Scan       465      6              6
+      Scan        22      6              6
+
+[stage4] predicate evidence for ['Beacon2'] (share of flows with truth > 0.99):
+   rule     category  gate_ge:pair_n_600  low_valid:pair_iat_cv_600  low_valid:pair_lbytes_std_600  low:svc_usrc_24h
+Beacon2       BENIGN              0.7225                     0.0195                            0.0               0.0
+Beacon2          Bot              0.9728                     0.0149                            0.0               0.0
+Beacon2   BruteForce              0.9988                     0.0000                            0.0               0.0
+Beacon2          DoS              1.0000                     0.0000                            0.0               0.0
+Beacon2   Heartbleed              1.0000                     0.6364                            0.0               0.0
+Beacon2 Infiltration              0.5833                     0.3611                            0.0               0.0
+Beacon2         Scan              0.3579                     0.0101                            0.0               0.0
+Beacon2          Web              1.0000                     0.0000                            0.0               0.0
+Beacon2       BENIGN              0.7223                     0.0217                            0.0               0.0
+Beacon2          Bot              0.9728                     0.0149                            0.0               0.0
+Beacon2   BruteForce              0.9988                     0.0000                            0.0               0.0
+Beacon2          DoS              1.0000                     0.0000                            0.0               0.0
+Beacon2   Heartbleed              1.0000                     0.6364                            0.0               0.0
+Beacon2 Infiltration              0.5833                     0.3611                            0.0               0.0
+Beacon2         Scan              0.3579                     0.0101                            0.0               0.0
+Beacon2          Web              1.0000                     0.0000                            0.0               0.0
+Beacon2       BENIGN              0.7227                     0.0202                            0.0               0.0
+Beacon2          Bot              0.9728                     0.0149                            0.0               0.0
+Beacon2   BruteForce              0.9988                     0.0000                            0.0               0.0
+Beacon2          DoS              1.0000                     0.0000                            0.0               0.0
+Beacon2   Heartbleed              1.0000                     0.6364                            0.0               0.0
+Beacon2 Infiltration              0.5833                     0.3611                            0.0               0.0
+Beacon2         Scan              0.3579                     0.0101                            0.0               0.0
+Beacon2          Web              1.0000                     0.0000                            0.0               0.0
+Beacon2       BENIGN              0.7271                     0.0000                            0.0               0.0
+Beacon2          Bot              0.9728                     0.0000                            0.0               0.0
+Beacon2   BruteForce              0.9988                     0.0000                            0.0               0.0
+Beacon2          DoS              1.0000                     0.0000                            0.0               0.0
+Beacon2   Heartbleed              1.0000                     0.0000                            0.0               0.0
+Beacon2 Infiltration              0.5833                     0.0000                            0.0               0.0
+Beacon2         Scan              0.3579                     0.0000                            0.0               0.0
+Beacon2          Web              1.0000                     0.0000                            0.0               0.0
+Beacon2       BENIGN              0.7292                     0.0000                            0.0               0.0
+Beacon2          Bot              0.9728                     0.0000                            0.0               0.0
+Beacon2   BruteForce              0.9988                     0.0000                            0.0               0.0
+Beacon2          DoS              1.0000                     0.0000                            0.0               0.0
+Beacon2   Heartbleed              1.0000                     0.0000                            0.0               0.0
+Beacon2 Infiltration              0.5833                     0.0000                            0.0               0.0
+Beacon2         Scan              0.3579                     0.0000                            0.0               0.0
+Beacon2          Web              1.0000                     0.0000                            0.0               0.0
+
+[stage4] rule meanings:
+   Scan       host probed many distinct ports, mostly without a reply
+   BruteForce host repeated one conversation many times with near-identical sizes
+   Flood      host opened flows at an extreme rate, concentrated on one target
+   FanIn      many sources converged on one destination at a high rate
+   Beacon2    host contacts a rarely-used service at regular intervals with same-sized payloads
+
+saved -> /kaggle/working/nsids/results/rules_v2_category.csv

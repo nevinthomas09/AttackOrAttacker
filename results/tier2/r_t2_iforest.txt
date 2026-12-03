@@ -1,0 +1,40 @@
+[tier2] iforest_category | 101 features | seeds [42, 7, 13, 101, 2024]
+seed   42 | held out Bot         recall@1% 0.022 | fpr@1% 0.0102 | 6s
+seed   42 | held out BruteForce  recall@1% 0.000 | fpr@1% 0.0102 | 2s
+seed   42 | held out DoS         recall@1% 0.886 | fpr@1% 0.0102 | 2s
+seed   42 | held out Scan        recall@1% 0.055 | fpr@1% 0.0102 | 2s
+seed   42 | held out Web         recall@1% 0.856 | fpr@1% 0.0102 | 2s
+seed    7 | held out Bot         recall@1% 0.014 | fpr@1% 0.0094 | 6s
+seed    7 | held out BruteForce  recall@1% 0.000 | fpr@1% 0.0094 | 2s
+seed    7 | held out DoS         recall@1% 0.170 | fpr@1% 0.0094 | 2s
+seed    7 | held out Scan        recall@1% 0.020 | fpr@1% 0.0094 | 2s
+seed    7 | held out Web         recall@1% 0.865 | fpr@1% 0.0094 | 2s
+seed   13 | held out Bot         recall@1% 0.056 | fpr@1% 0.0098 | 6s
+seed   13 | held out BruteForce  recall@1% 0.000 | fpr@1% 0.0098 | 2s
+seed   13 | held out DoS         recall@1% 0.396 | fpr@1% 0.0098 | 2s
+seed   13 | held out Scan        recall@1% 0.020 | fpr@1% 0.0098 | 2s
+seed   13 | held out Web         recall@1% 0.856 | fpr@1% 0.0098 | 2s
+seed  101 | held out Bot         recall@1% 0.045 | fpr@1% 0.0105 | 6s
+seed  101 | held out BruteForce  recall@1% 0.000 | fpr@1% 0.0105 | 2s
+seed  101 | held out DoS         recall@1% 0.963 | fpr@1% 0.0105 | 2s
+seed  101 | held out Scan        recall@1% 0.040 | fpr@1% 0.0105 | 2s
+seed  101 | held out Web         recall@1% 0.846 | fpr@1% 0.0105 | 2s
+seed 2024 | held out Bot         recall@1% 0.060 | fpr@1% 0.0106 | 6s
+seed 2024 | held out BruteForce  recall@1% 0.000 | fpr@1% 0.0106 | 2s
+seed 2024 | held out DoS         recall@1% 0.970 | fpr@1% 0.0106 | 2s
+seed 2024 | held out Scan        recall@1% 0.018 | fpr@1% 0.0106 | 2s
+seed 2024 | held out Web         recall@1% 0.865 | fpr@1% 0.0106 | 2s
+
+Per held-out unit (mean over seeds): recall at each FPR budget, PR-AUC vs chance, achieved FPR
+                             recall@0.1%  recall@1%  recall@5%  pr_auc  pr_chance  fpr@1%
+model            heldout                                                                 
+iforest_category Bot              0.0000     0.0391     0.0598  0.0033     0.0034  0.0101
+                 BruteForce       0.0000     0.0001     0.0006  0.1117     0.0312  0.0101
+                 DoS              0.0008     0.6770     0.9931  0.9774     0.5537  0.0101
+                 Scan             0.0001     0.0306     0.8700  0.3293     0.0346  0.0101
+                 Web              0.0019     0.8577     0.8712  0.0455     0.0005  0.0101
+
+Macro recall@1% across held-out units (mean ± std over seeds):
+                    mean     std
+model                           
+iforest_category  0.3209  0.0767

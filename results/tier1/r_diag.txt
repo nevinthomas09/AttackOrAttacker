@@ -1,0 +1,306 @@
+
+==================== fuse_all ====================
+recall@1% by source type (dedicated attacker host vs mixed/normal host):
+                          flows  recall_at_1pct
+heldout    source_type                         
+Bot        mixed           3680          0.0644
+BruteForce dedicated      34665          1.0000
+DoS        dedicated    1333890          1.0000
+Scan       dedicated       8330          0.9968
+           mixed          30145          0.9625
+Web        dedicated        520          1.0000
+
+largest sources per held-out unit:
+   heldout                    label source_type        src_ip  flows  recall_at_1pct  src_benign_share
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0091            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0136            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0455            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.2227            0.9894
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9501            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9670            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9647            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9657            0.6473
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          1.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          1.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          1.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          1.0000            0.0006
+
+==================== gbm_flow_category_bal ====================
+recall@1% by source type (dedicated attacker host vs mixed/normal host):
+                          flows  recall_at_1pct
+heldout    source_type                         
+Bot        mixed           3680          0.3500
+BruteForce dedicated      34665          0.4596
+DoS        dedicated    1333890          0.9690
+Scan       dedicated       8330          0.0800
+           mixed          30145          0.0672
+Web        dedicated        520          0.8115
+
+largest sources per held-out unit:
+   heldout                    label source_type        src_ip  flows  recall_at_1pct  src_benign_share
+       Bot                   Botnet       mixed 192.168.10.15    220          0.5545            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.6045            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0545            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.7045            0.9894
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          0.0103            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.9781            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.9801            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.9988            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.9962            0.0006
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.0632            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.0654            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.0604            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.0735            0.6473
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.9863            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          1.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          1.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.9863            0.0006
+
+==================== gbm_flow+window_category ====================
+recall@1% by source type (dedicated attacker host vs mixed/normal host):
+                          flows  recall_at_1pct
+heldout    source_type                         
+Bot        mixed           3680          0.0584
+BruteForce dedicated      34665          1.0000
+DoS        dedicated    1333890          1.0000
+Scan       dedicated       8330          0.8473
+           mixed          30145          0.7677
+Web        dedicated        520          1.0000
+
+largest sources per held-out unit:
+   heldout                    label source_type        src_ip  flows  recall_at_1pct  src_benign_share
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0455            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0455            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0455            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0455            0.9894
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9459            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9491            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.0317            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9547            0.6473
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          1.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          1.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          1.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          1.0000            0.0006
+
+==================== ae_flow+window_category ====================
+recall@1% by source type (dedicated attacker host vs mixed/normal host):
+                          flows  recall_at_1pct
+heldout    source_type                         
+Bot        mixed           3680          0.0475
+BruteForce dedicated      34665          1.0000
+DoS        dedicated    1333890          0.9996
+Scan       dedicated       8330          0.9951
+           mixed          30145          0.9472
+Web        dedicated        520          0.9904
+
+largest sources per held-out unit:
+   heldout                    label source_type        src_ip  flows  recall_at_1pct  src_benign_share
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0318            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0318            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0364            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0409            0.9894
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.9997            0.0006
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.8744            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9675            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9824            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9410            0.6473
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.9863            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.9863            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.9863            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.9863            0.0006
+
+==================== ae_flow_category ====================
+recall@1% by source type (dedicated attacker host vs mixed/normal host):
+                          flows  recall_at_1pct
+heldout    source_type                         
+Bot        mixed           3680          0.0592
+BruteForce dedicated      34665          0.0013
+DoS        dedicated    1333890          0.2018
+Scan       dedicated       8330          0.5978
+           mixed          30145          0.8789
+Web        dedicated        520          0.0000
+
+largest sources per held-out unit:
+   heldout                    label source_type        src_ip  flows  recall_at_1pct  src_benign_share
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0455            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0409            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0455            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0409            0.9894
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          0.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          0.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          0.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          0.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.0245            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.0348            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.0336            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.0070            0.0006
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.8736            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.8794            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.8832            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.8590            0.6473
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.0000            0.0006
+
+==================== rules_v1c_category ====================
+recall@1% by source type (dedicated attacker host vs mixed/normal host):
+                          flows  recall_at_1pct
+heldout    source_type                         
+Bot        mixed           3680          0.0000
+BruteForce dedicated      34665          0.0000
+DoS        dedicated    1333890          0.9760
+Scan       dedicated       8330          0.1909
+           mixed          30145          0.8109
+Web        dedicated        520          0.0000
+
+largest sources per held-out unit:
+   heldout                    label source_type        src_ip  flows  recall_at_1pct  src_benign_share
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0000            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0000            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0000            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0000            0.9894
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          0.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          0.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          0.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          0.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.9972            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.9972            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.9972            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.9972            0.0006
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.8098            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.8217            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.7973            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.8217            0.6473
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.0000            0.0006
+
+==================== rules_v2_category ====================
+recall@1% by source type (dedicated attacker host vs mixed/normal host):
+                          flows  recall_at_1pct
+heldout    source_type                         
+Bot        mixed           3680          0.0000
+BruteForce dedicated      34665          0.0000
+DoS        dedicated    1333890          0.9760
+Scan       dedicated       8330          0.1909
+           mixed          30145          0.8109
+Web        dedicated        520          0.0000
+
+largest sources per held-out unit:
+   heldout                    label source_type        src_ip  flows  recall_at_1pct  src_benign_share
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0000            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0000            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0000            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0000            0.9894
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          0.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          0.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          0.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          0.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.9972            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.9972            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.9972            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          0.9972            0.0006
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.8098            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.8217            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.7973            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.8217            0.6473
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.0000            0.0006
+
+==================== fuse4_v2 ====================
+recall@1% by source type (dedicated attacker host vs mixed/normal host):
+                          flows  recall_at_1pct
+heldout    source_type                         
+Bot        mixed           3680          0.0231
+BruteForce dedicated      34665          1.0000
+DoS        dedicated    1333890          1.0000
+Scan       dedicated       8330          0.9791
+           mixed          30145          0.9642
+Web        dedicated        520          1.0000
+
+largest sources per held-out unit:
+   heldout                    label source_type        src_ip  flows  recall_at_1pct  src_benign_share
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0045            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0045            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0318            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0227            0.9894
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9640            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9725            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9388            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9701            0.6473
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          1.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          1.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          1.0000            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          1.0000            0.0006
+
+==================== labelfree_v2 ====================
+recall@1% by source type (dedicated attacker host vs mixed/normal host):
+                          flows  recall_at_1pct
+heldout    source_type                         
+Bot        mixed           3680          0.0296
+BruteForce dedicated      34665          0.9789
+DoS        dedicated    1333890          0.9997
+Scan       dedicated       8330          0.9818
+           mixed          30145          0.9571
+Web        dedicated        520          0.9115
+
+largest sources per held-out unit:
+   heldout                    label source_type        src_ip  flows  recall_at_1pct  src_benign_share
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0182            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0136            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0227            0.9894
+       Bot                   Botnet       mixed 192.168.10.15    220          0.0318            0.9894
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          1.0000            0.0006
+BruteForce              FTP-Patator   dedicated    172.16.0.1   3972          0.8494            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+       DoS                 DoS Hulk   dedicated    172.16.0.1 158468          1.0000            0.0006
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9041            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9784            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9876            0.6473
+      Scan  Infiltration - Portscan       mixed  192.168.10.8   6029          0.9524            0.6473
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.9863            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.4658            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.9726            0.0006
+       Web Web Attack - Brute Force   dedicated    172.16.0.1     73          0.9863            0.0006

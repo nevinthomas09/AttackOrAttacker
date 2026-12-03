@@ -1,0 +1,126 @@
+[stage3] device = cuda (Tesla T4)
+[ae_flow+window_category_hb] 101 features (fingerprint removed: ['FWD Init Win Bytes', 'Bwd Init Win Bytes', 'Fwd Seg Size Min'])
+[ae_flow+window_category_hb] seed 42 (all units): training on 832,694 benign flows
+   epoch  1 | train mse 0.34222 | val-benign mse 0.15348
+   epoch  2 | train mse 0.07907 | val-benign mse 0.07992
+   epoch  3 | train mse 0.04650 | val-benign mse 0.05583
+   epoch  4 | train mse 0.03433 | val-benign mse 0.04653
+   epoch  5 | train mse 0.03068 | val-benign mse 0.04208
+   epoch  6 | train mse 0.02739 | val-benign mse 0.03830
+   epoch  7 | train mse 0.02518 | val-benign mse 0.03563
+   epoch  8 | train mse 0.02326 | val-benign mse 0.03415
+   epoch  9 | train mse 0.02151 | val-benign mse 0.03251
+   epoch 10 | train mse 0.02004 | val-benign mse 0.03075
+   epoch 11 | train mse 0.01895 | val-benign mse 0.02932
+   epoch 12 | train mse 0.01804 | val-benign mse 0.02788
+   epoch 13 | train mse 0.01739 | val-benign mse 0.02680
+   epoch 14 | train mse 0.01643 | val-benign mse 0.02577
+   epoch 15 | train mse 0.01604 | val-benign mse 0.02523
+[ae_flow+window_category_hb] seed 42: trained + scored in 23s
+seed  42 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.022/0.072 | fpr@1% 0.0178 | PR-AUC 0.003 (chance 0.0020)
+seed  42 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.986/1.000 | fpr@1% 0.0178 | PR-AUC 0.349 (chance 0.0186)
+seed  42 | held out DoS                n=266,778 | recall@0.1/1/5% 0.007/0.999/1.000 | fpr@1% 0.0178 | PR-AUC 0.940 (chance 0.4216)
+seed  42 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.875/0.999/1.000 | fpr@1% 0.0178 | PR-AUC 0.774 (chance 0.0206)
+seed  42 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.298/1.000 | fpr@1% 0.0178 | PR-AUC 0.007 (chance 0.0003)
+[ae_flow+window_category_hb] seed 7 (all units): training on 987,470 benign flows
+   epoch  1 | train mse 0.31948 | val-benign mse 0.12542
+   epoch  2 | train mse 0.06937 | val-benign mse 0.06139
+   epoch  3 | train mse 0.04344 | val-benign mse 0.04568
+   epoch  4 | train mse 0.03399 | val-benign mse 0.03712
+   epoch  5 | train mse 0.02750 | val-benign mse 0.03093
+   epoch  6 | train mse 0.02332 | val-benign mse 0.02604
+   epoch  7 | train mse 0.02061 | val-benign mse 0.02342
+   epoch  8 | train mse 0.01863 | val-benign mse 0.02317
+   epoch  9 | train mse 0.01740 | val-benign mse 0.02077
+   epoch 10 | train mse 0.01635 | val-benign mse 0.01952
+   epoch 11 | train mse 0.01563 | val-benign mse 0.01937
+   epoch 12 | train mse 0.01501 | val-benign mse 0.01872
+   epoch 13 | train mse 0.01453 | val-benign mse 0.01754
+   epoch 14 | train mse 0.01422 | val-benign mse 0.01816
+   epoch 15 | train mse 0.01396 | val-benign mse 0.01727
+[ae_flow+window_category_hb] seed 7: trained + scored in 24s
+seed   7 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.053/0.067 | fpr@1% 0.0080 | PR-AUC 0.008 (chance 0.0038)
+seed   7 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.995/1.000 | fpr@1% 0.0080 | PR-AUC 0.840 (chance 0.0351)
+seed   7 | held out DoS                n=266,778 | recall@0.1/1/5% 0.371/1.000/1.000 | fpr@1% 0.0080 | PR-AUC 0.997 (chance 0.5830)
+seed   7 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.238/0.959/0.999 | fpr@1% 0.0080 | PR-AUC 0.889 (chance 0.0388)
+seed   7 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.990/1.000 | fpr@1% 0.0080 | PR-AUC 0.102 (chance 0.0005)
+[ae_flow+window_category_hb] seed 13 (all units): training on 1,000,000 benign flows
+   epoch  1 | train mse 0.30663 | val-benign mse 0.30293
+   epoch  2 | train mse 0.07232 | val-benign mse 0.17079
+   epoch  3 | train mse 0.04796 | val-benign mse 0.12757
+   epoch  4 | train mse 0.03644 | val-benign mse 0.10050
+   epoch  5 | train mse 0.03093 | val-benign mse 0.08899
+   epoch  6 | train mse 0.02784 | val-benign mse 0.08300
+   epoch  7 | train mse 0.02521 | val-benign mse 0.07950
+   epoch  8 | train mse 0.02332 | val-benign mse 0.07564
+   epoch  9 | train mse 0.02168 | val-benign mse 0.07250
+   epoch 10 | train mse 0.02062 | val-benign mse 0.07104
+   epoch 11 | train mse 0.01965 | val-benign mse 0.06851
+   epoch 12 | train mse 0.01895 | val-benign mse 0.06781
+   epoch 13 | train mse 0.01825 | val-benign mse 0.06693
+   epoch 14 | train mse 0.01767 | val-benign mse 0.06548
+   epoch 15 | train mse 0.01729 | val-benign mse 0.06477
+[ae_flow+window_category_hb] seed 13: trained + scored in 23s
+seed  13 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.000/0.030 | fpr@1% 0.0016 | PR-AUC 0.026 (chance 0.0077)
+seed  13 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.523/0.999 | fpr@1% 0.0016 | PR-AUC 0.920 (chance 0.0679)
+seed  13 | held out DoS                n=266,778 | recall@0.1/1/5% 0.357/0.462/0.993 | fpr@1% 0.0016 | PR-AUC 0.998 (chance 0.7370)
+seed  13 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.061/0.493/0.943 | fpr@1% 0.0016 | PR-AUC 0.949 (chance 0.0748)
+seed  13 | held out Web                n=    104 | recall@0.1/1/5% 0.144/0.971/0.990 | fpr@1% 0.0016 | PR-AUC 0.331 (chance 0.0011)
+[ae_flow+window_category_hb] seed 101 (all units): training on 1,000,000 benign flows
+   epoch  1 | train mse 0.29813 | val-benign mse 0.11693
+   epoch  2 | train mse 0.06406 | val-benign mse 0.06585
+   epoch  3 | train mse 0.04078 | val-benign mse 0.05058
+   epoch  4 | train mse 0.03282 | val-benign mse 0.04334
+   epoch  5 | train mse 0.02844 | val-benign mse 0.03762
+   epoch  6 | train mse 0.02526 | val-benign mse 0.03404
+   epoch  7 | train mse 0.02290 | val-benign mse 0.03194
+   epoch  8 | train mse 0.02089 | val-benign mse 0.03041
+   epoch  9 | train mse 0.01895 | val-benign mse 0.02758
+   epoch 10 | train mse 0.01781 | val-benign mse 0.02725
+   epoch 11 | train mse 0.01697 | val-benign mse 0.02582
+   epoch 12 | train mse 0.01624 | val-benign mse 0.02566
+   epoch 13 | train mse 0.01568 | val-benign mse 0.02422
+   epoch 14 | train mse 0.01506 | val-benign mse 0.02321
+   epoch 15 | train mse 0.01449 | val-benign mse 0.02242
+[ae_flow+window_category_hb] seed 101: trained + scored in 25s
+seed 101 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.057/0.064 | fpr@1% 0.9753 | PR-AUC 0.219 (chance 0.3774)
+seed 101 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.993/1.000 | fpr@1% 0.9753 | PR-AUC 0.671 (chance 0.8510)
+seed 101 | held out DoS                n=266,778 | recall@0.1/1/5% 0.088/1.000/1.000 | fpr@1% 0.9753 | PR-AUC 0.976 (chance 0.9955)
+seed 101 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.118/0.983/0.995 | fpr@1% 0.9753 | PR-AUC 0.731 (chance 0.8637)
+seed 101 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.990/1.000 | fpr@1% 0.9753 | PR-AUC 0.042 (chance 0.0789)
+[ae_flow+window_category_hb] seed 2024 (all units): training on 817,549 benign flows
+   epoch  1 | train mse 0.34228 | val-benign mse 0.42259
+   epoch  2 | train mse 0.10656 | val-benign mse 0.30541
+   epoch  3 | train mse 0.06617 | val-benign mse 0.25096
+   epoch  4 | train mse 0.05162 | val-benign mse 0.22015
+   epoch  5 | train mse 0.04413 | val-benign mse 0.20463
+   epoch  6 | train mse 0.03912 | val-benign mse 0.17067
+   epoch  7 | train mse 0.03614 | val-benign mse 0.16136
+   epoch  8 | train mse 0.03408 | val-benign mse 0.15669
+   epoch  9 | train mse 0.03259 | val-benign mse 0.15171
+   epoch 10 | train mse 0.03126 | val-benign mse 0.15677
+   epoch 11 | train mse 0.03015 | val-benign mse 0.15320
+   epoch 12 | train mse 0.02917 | val-benign mse 0.15677
+   early stop (best val 0.15171)
+[ae_flow+window_category_hb] seed 2024: trained + scored in 18s
+seed 2024 | held out Bot                n=    736 | recall@0.1/1/5% 0.000/0.038/0.057 | fpr@1% 0.0026 | PR-AUC 0.009 (chance 0.0023)
+seed 2024 | held out BruteForce         n=  6,933 | recall@0.1/1/5% 0.000/0.992/1.000 | fpr@1% 0.0026 | PR-AUC 0.879 (chance 0.0208)
+seed 2024 | held out DoS                n=266,778 | recall@0.1/1/5% 0.035/0.996/1.000 | fpr@1% 0.0026 | PR-AUC 0.997 (chance 0.4499)
+seed 2024 | held out Scan               n=  7,695 | recall@0.1/1/5% 0.038/0.901/0.932 | fpr@1% 0.0026 | PR-AUC 0.878 (chance 0.0230)
+seed 2024 | held out Web                n=    104 | recall@0.1/1/5% 0.000/0.837/0.981 | fpr@1% 0.0026 | PR-AUC 0.061 (chance 0.0003)
+
+Per held-out unit (mean over seeds): recall at each FPR budget, PR-AUC vs chance, achieved FPR
+                                       recall@0.1%  recall@1%  recall@5%  pr_auc  pr_chance  fpr@1%
+model                      heldout                                                                 
+ae_flow+window_category_hb Bot              0.0000     0.0340     0.0579  0.0529     0.0786  0.2011
+                           BruteForce       0.0000     0.8977     0.9999  0.7318     0.1987  0.2011
+                           DoS              0.1716     0.8915     0.9985  0.9815     0.6374  0.2011
+                           Scan             0.2660     0.8669     0.9739  0.8441     0.2042  0.2011
+                           Web              0.0288     0.8173     0.9942  0.1087     0.0162  0.2011
+
+Macro recall@1% across held-out units (mean ± std over seeds):
+                              mean     std
+model                                     
+ae_flow+window_category_hb  0.7015  0.1317
+
+saved -> /kaggle/working/nsids/results/ae_flow+window_category_hb.csv

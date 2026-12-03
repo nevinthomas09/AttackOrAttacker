@@ -1,0 +1,41 @@
+[hindy B] hindy_ae_category_hd: 101 features before their correlation filter | device cuda
+[hindy B] features after correlation filter: 72
+seed   42 | held out Bot         recall@1% 0.060 | fpr@1% 0.0093
+seed   42 | held out BruteForce  recall@1% 0.000 | fpr@1% 0.0081
+seed   42 | held out DoS         recall@1% 0.942 | fpr@1% 0.0081
+seed   42 | held out Scan        recall@1% 0.988 | fpr@1% 0.0111
+seed   42 | held out Web         recall@1% 0.856 | fpr@1% 0.0081
+seed    7 | held out Bot         recall@1% 0.060 | fpr@1% 0.0195
+seed    7 | held out BruteForce  recall@1% 0.000 | fpr@1% 0.0167
+seed    7 | held out DoS         recall@1% 0.959 | fpr@1% 0.0167
+seed    7 | held out Scan        recall@1% 0.991 | fpr@1% 0.0200
+seed    7 | held out Web         recall@1% 0.856 | fpr@1% 0.0167
+seed   13 | held out Bot         recall@1% 0.060 | fpr@1% 0.0197
+seed   13 | held out BruteForce  recall@1% 0.000 | fpr@1% 0.0156
+seed   13 | held out DoS         recall@1% 0.954 | fpr@1% 0.0156
+seed   13 | held out Scan        recall@1% 0.989 | fpr@1% 0.0206
+seed   13 | held out Web         recall@1% 0.856 | fpr@1% 0.0156
+seed  101 | held out Bot         recall@1% 0.060 | fpr@1% 0.0107
+seed  101 | held out BruteForce  recall@1% 0.000 | fpr@1% 0.0086
+seed  101 | held out DoS         recall@1% 0.953 | fpr@1% 0.0086
+seed  101 | held out Scan        recall@1% 0.966 | fpr@1% 0.0111
+seed  101 | held out Web         recall@1% 0.856 | fpr@1% 0.0086
+seed 2024 | held out Bot         recall@1% 0.060 | fpr@1% 0.0130
+seed 2024 | held out BruteForce  recall@1% 0.000 | fpr@1% 0.0109
+seed 2024 | held out DoS         recall@1% 0.958 | fpr@1% 0.0109
+seed 2024 | held out Scan        recall@1% 0.988 | fpr@1% 0.0131
+seed 2024 | held out Web         recall@1% 0.856 | fpr@1% 0.0109
+
+Per held-out unit (mean over seeds): recall at each FPR budget, PR-AUC vs chance, achieved FPR
+                                 recall@0.1%  recall@1%  recall@5%  pr_auc  pr_chance  fpr@1%
+model                heldout                                                                 
+hindy_ae_category_hd Bot              0.0497     0.0598     0.0598  0.0047     0.0034  0.0144
+                     BruteForce       0.0000     0.0002     0.5739  0.2895     0.0312  0.0120
+                     DoS              0.7063     0.9530     0.9990  0.9974     0.5537  0.0120
+                     Scan             0.9530     0.9844     1.0000  0.9464     0.0346  0.0152
+                     Web              0.0000     0.8558     1.0000  0.0359     0.0005  0.0120
+
+Macro recall@1% across held-out units (mean ± std over seeds):
+                        mean     std
+model                               
+hindy_ae_category_hd  0.5706  0.0025

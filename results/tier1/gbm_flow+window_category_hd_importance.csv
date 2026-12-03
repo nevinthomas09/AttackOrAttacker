@@ -1,0 +1,376 @@
+heldout,seed,rank,feature,gain_share
+Bot,42,1,src_uhosts_600,0.8133
+Bot,42,2,pair_frac_600,0.1513
+Bot,42,3,src_uports_600,0.022
+Bot,42,4,src_rst_600,0.0029
+Bot,42,5,Bwd Header Length,0.0018
+Bot,42,6,src_lbytes_mean_600,0.0018
+Bot,42,7,ACK Flag Count,0.0017
+Bot,42,8,src_fail_600,0.0011
+Bot,42,9,Fwd PSH Flags,0.001
+Bot,42,10,Total TCP Flow Time,0.0008
+Bot,42,11,src_n_600,0.0007
+Bot,42,12,src_n_60,0.0005
+Bot,42,13,src_uhosts_60,0.0002
+Bot,42,14,src_rst_60,0.0001
+Bot,42,15,pair_n_600,0.0001
+BruteForce,42,1,src_uports_60,0.6052
+BruteForce,42,2,src_uports_600,0.1225
+BruteForce,42,3,Packet Length Mean,0.0816
+BruteForce,42,4,Total Length of Bwd Packet,0.0431
+BruteForce,42,5,Subflow Bwd Bytes,0.0227
+BruteForce,42,6,Bwd Packet Length Max,0.021
+BruteForce,42,7,pair_frac_600,0.0148
+BruteForce,42,8,FIN Flag Count,0.0147
+BruteForce,42,9,Total TCP Flow Time,0.0107
+BruteForce,42,10,src_lbytes_mean_600,0.0087
+BruteForce,42,11,Flow Bytes/s,0.0084
+BruteForce,42,12,Bwd Packet Length Mean,0.0065
+BruteForce,42,13,Fwd Packet Length Min,0.0063
+BruteForce,42,14,Flow IAT Std,0.005
+BruteForce,42,15,src_n_600,0.0033
+DoS,42,1,src_uports_60,0.6052
+DoS,42,2,src_uports_600,0.1225
+DoS,42,3,Packet Length Mean,0.0816
+DoS,42,4,Total Length of Bwd Packet,0.0431
+DoS,42,5,Subflow Bwd Bytes,0.0227
+DoS,42,6,Bwd Packet Length Max,0.021
+DoS,42,7,pair_frac_600,0.0148
+DoS,42,8,FIN Flag Count,0.0147
+DoS,42,9,Total TCP Flow Time,0.0107
+DoS,42,10,src_lbytes_mean_600,0.0087
+DoS,42,11,Flow Bytes/s,0.0084
+DoS,42,12,Bwd Packet Length Mean,0.0065
+DoS,42,13,Fwd Packet Length Min,0.0063
+DoS,42,14,Flow IAT Std,0.005
+DoS,42,15,src_n_600,0.0033
+Scan,42,1,Subflow Bwd Bytes,0.3561
+Scan,42,2,Fwd Packet Length Mean,0.2093
+Scan,42,3,Flow Packets/s,0.1684
+Scan,42,4,Flow IAT Std,0.0557
+Scan,42,5,Flow IAT Mean,0.0467
+Scan,42,6,Flow Bytes/s,0.0386
+Scan,42,7,pair_frac_600,0.0231
+Scan,42,8,src_lbytes_std_600,0.0153
+Scan,42,9,Subflow Fwd Bytes,0.0131
+Scan,42,10,Packet Length Mean,0.0131
+Scan,42,11,Fwd Bytes/Bulk Avg,0.0083
+Scan,42,12,src_rst_600,0.0065
+Scan,42,13,Idle Std,0.0046
+Scan,42,14,Total Length of Bwd Packet,0.0038
+Scan,42,15,src_portratio_60,0.0038
+Web,42,1,src_uports_60,0.6052
+Web,42,2,src_uports_600,0.1225
+Web,42,3,Packet Length Mean,0.0816
+Web,42,4,Total Length of Bwd Packet,0.0431
+Web,42,5,Subflow Bwd Bytes,0.0227
+Web,42,6,Bwd Packet Length Max,0.021
+Web,42,7,pair_frac_600,0.0148
+Web,42,8,FIN Flag Count,0.0147
+Web,42,9,Total TCP Flow Time,0.0107
+Web,42,10,src_lbytes_mean_600,0.0087
+Web,42,11,Flow Bytes/s,0.0084
+Web,42,12,Bwd Packet Length Mean,0.0065
+Web,42,13,Fwd Packet Length Min,0.0063
+Web,42,14,Flow IAT Std,0.005
+Web,42,15,src_n_600,0.0033
+Bot,7,1,src_uhosts_600,0.6512
+Bot,7,2,pair_frac_600,0.2846
+Bot,7,3,src_uports_600,0.0316
+Bot,7,4,src_portratio_600,0.0221
+Bot,7,5,src_rst_600,0.005
+Bot,7,6,src_lbytes_mean_600,0.0014
+Bot,7,7,src_lbytes_std_600,0.001
+Bot,7,8,PSH Flag Count,0.0005
+Bot,7,9,Bwd Header Length,0.0005
+Bot,7,10,Fwd PSH Flags,0.0004
+Bot,7,11,src_fail_600,0.0003
+Bot,7,12,src_uhosts_60,0.0003
+Bot,7,13,src_n_60,0.0002
+Bot,7,14,ACK Flag Count,0.0002
+Bot,7,15,src_n_600,0.0001
+BruteForce,7,1,src_uports_60,0.6428
+BruteForce,7,2,Packet Length Mean,0.0876
+BruteForce,7,3,src_uports_600,0.0867
+BruteForce,7,4,Total TCP Flow Time,0.0504
+BruteForce,7,5,dst_n_60,0.0298
+BruteForce,7,6,Fwd Packet Length Mean,0.0215
+BruteForce,7,7,Total Length of Bwd Packet,0.0145
+BruteForce,7,8,pair_n_600,0.0106
+BruteForce,7,9,Flow Bytes/s,0.0088
+BruteForce,7,10,Bwd Packet Length Mean,0.0087
+BruteForce,7,11,Bwd Header Length,0.0071
+BruteForce,7,12,Fwd Bytes/Bulk Avg,0.0042
+BruteForce,7,13,Bwd Packet Length Max,0.0042
+BruteForce,7,14,Subflow Bwd Bytes,0.0034
+BruteForce,7,15,src_lbytes_mean_600,0.0031
+DoS,7,1,src_uports_60,0.6428
+DoS,7,2,Packet Length Mean,0.0876
+DoS,7,3,src_uports_600,0.0867
+DoS,7,4,Total TCP Flow Time,0.0504
+DoS,7,5,dst_n_60,0.0298
+DoS,7,6,Fwd Packet Length Mean,0.0215
+DoS,7,7,Total Length of Bwd Packet,0.0145
+DoS,7,8,pair_n_600,0.0106
+DoS,7,9,Flow Bytes/s,0.0088
+DoS,7,10,Bwd Packet Length Mean,0.0087
+DoS,7,11,Bwd Header Length,0.0071
+DoS,7,12,Fwd Bytes/Bulk Avg,0.0042
+DoS,7,13,Bwd Packet Length Max,0.0042
+DoS,7,14,Subflow Bwd Bytes,0.0034
+DoS,7,15,src_lbytes_mean_600,0.0031
+Scan,7,1,Total TCP Flow Time,0.5536
+Scan,7,2,Fwd Segment Size Avg,0.248
+Scan,7,3,Subflow Fwd Bytes,0.0656
+Scan,7,4,Flow Bytes/s,0.0448
+Scan,7,5,Fwd Packet Length Max,0.0166
+Scan,7,6,Bwd IAT Min,0.0144
+Scan,7,7,Total Length of Bwd Packet,0.009
+Scan,7,8,Average Packet Size,0.0083
+Scan,7,9,Fwd Packet Length Mean,0.008
+Scan,7,10,Fwd Packets/s,0.0076
+Scan,7,11,Bwd Packet Length Min,0.0069
+Scan,7,12,Bwd Header Length,0.0061
+Scan,7,13,Down/Up Ratio,0.0045
+Scan,7,14,Subflow Bwd Bytes,0.0033
+Scan,7,15,Total Length of Fwd Packet,0.0018
+Web,7,1,src_uports_60,0.6428
+Web,7,2,Packet Length Mean,0.0876
+Web,7,3,src_uports_600,0.0867
+Web,7,4,Total TCP Flow Time,0.0504
+Web,7,5,dst_n_60,0.0298
+Web,7,6,Fwd Packet Length Mean,0.0215
+Web,7,7,Total Length of Bwd Packet,0.0145
+Web,7,8,pair_n_600,0.0106
+Web,7,9,Flow Bytes/s,0.0088
+Web,7,10,Bwd Packet Length Mean,0.0087
+Web,7,11,Bwd Header Length,0.0071
+Web,7,12,Fwd Bytes/Bulk Avg,0.0042
+Web,7,13,Bwd Packet Length Max,0.0042
+Web,7,14,Subflow Bwd Bytes,0.0034
+Web,7,15,src_lbytes_mean_600,0.0031
+Bot,13,1,src_uhosts_600,0.8247
+Bot,13,2,pair_frac_600,0.1454
+Bot,13,3,src_uports_600,0.0213
+Bot,13,4,src_rst_600,0.003
+Bot,13,5,src_lbytes_mean_600,0.0016
+Bot,13,6,src_fail_600,0.0016
+Bot,13,7,ACK Flag Count,0.0004
+Bot,13,8,Flow IAT Min,0.0003
+Bot,13,9,src_uhosts_60,0.0002
+Bot,13,10,Fwd PSH Flags,0.0002
+Bot,13,11,src_n_600,0.0002
+Bot,13,12,pair_n_600,0.0001
+Bot,13,13,src_rst_60,0.0001
+Bot,13,14,src_n_60,0.0001
+Bot,13,15,src_portratio_600,0.0001
+BruteForce,13,1,src_uports_60,0.6318
+BruteForce,13,2,src_uports_600,0.0955
+BruteForce,13,3,Packet Length Mean,0.0881
+BruteForce,13,4,Bwd Packets/s,0.0364
+BruteForce,13,5,Subflow Bwd Bytes,0.0268
+BruteForce,13,6,Bwd Packet Length Max,0.0214
+BruteForce,13,7,SYN Flag Count,0.0176
+BruteForce,13,8,Fwd IAT Max,0.0174
+BruteForce,13,9,Active Min,0.0081
+BruteForce,13,10,Fwd IAT Std,0.0073
+BruteForce,13,11,Flow Bytes/s,0.0058
+BruteForce,13,12,src_lbytes_mean_600,0.0053
+BruteForce,13,13,Bwd IAT Total,0.0049
+BruteForce,13,14,Bwd Packet Length Mean,0.0042
+BruteForce,13,15,Subflow Fwd Bytes,0.0025
+DoS,13,1,src_uports_60,0.6318
+DoS,13,2,src_uports_600,0.0955
+DoS,13,3,Packet Length Mean,0.0881
+DoS,13,4,Bwd Packets/s,0.0364
+DoS,13,5,Subflow Bwd Bytes,0.0268
+DoS,13,6,Bwd Packet Length Max,0.0214
+DoS,13,7,SYN Flag Count,0.0176
+DoS,13,8,Fwd IAT Max,0.0174
+DoS,13,9,Active Min,0.0081
+DoS,13,10,Fwd IAT Std,0.0073
+DoS,13,11,Flow Bytes/s,0.0058
+DoS,13,12,src_lbytes_mean_600,0.0053
+DoS,13,13,Bwd IAT Total,0.0049
+DoS,13,14,Bwd Packet Length Mean,0.0042
+DoS,13,15,Subflow Fwd Bytes,0.0025
+Scan,13,1,Total TCP Flow Time,0.5612
+Scan,13,2,Fwd Packet Length Mean,0.1906
+Scan,13,3,Fwd Packet Length Max,0.1032
+Scan,13,4,Subflow Fwd Bytes,0.0584
+Scan,13,5,Fwd Bytes/Bulk Avg,0.0142
+Scan,13,6,pair_iat_mean_600,0.0085
+Scan,13,7,Total Bwd packets,0.0078
+Scan,13,8,Packet Length Mean,0.0076
+Scan,13,9,Fwd Packet Length Std,0.0059
+Scan,13,10,Bwd Packet Length Max,0.0039
+Scan,13,11,pair_n_600,0.0038
+Scan,13,12,ACK Flag Count,0.0037
+Scan,13,13,Bwd Packets/s,0.0034
+Scan,13,14,Bwd IAT Min,0.0023
+Scan,13,15,Flow IAT Min,0.0019
+Web,13,1,src_uports_60,0.6318
+Web,13,2,src_uports_600,0.0955
+Web,13,3,Packet Length Mean,0.0881
+Web,13,4,Bwd Packets/s,0.0364
+Web,13,5,Subflow Bwd Bytes,0.0268
+Web,13,6,Bwd Packet Length Max,0.0214
+Web,13,7,SYN Flag Count,0.0176
+Web,13,8,Fwd IAT Max,0.0174
+Web,13,9,Active Min,0.0081
+Web,13,10,Fwd IAT Std,0.0073
+Web,13,11,Flow Bytes/s,0.0058
+Web,13,12,src_lbytes_mean_600,0.0053
+Web,13,13,Bwd IAT Total,0.0049
+Web,13,14,Bwd Packet Length Mean,0.0042
+Web,13,15,Subflow Fwd Bytes,0.0025
+Bot,101,1,src_uhosts_600,0.7252
+Bot,101,2,pair_frac_600,0.1957
+Bot,101,3,src_uports_600,0.0533
+Bot,101,4,src_portratio_600,0.011
+Bot,101,5,src_rst_600,0.0033
+Bot,101,6,ACK Flag Count,0.0027
+Bot,101,7,src_fail_600,0.0018
+Bot,101,8,src_lbytes_mean_600,0.0018
+Bot,101,9,Fwd PSH Flags,0.0011
+Bot,101,10,Total TCP Flow Time,0.0009
+Bot,101,11,Bwd Header Length,0.0008
+Bot,101,12,PSH Flag Count,0.0005
+Bot,101,13,src_lbytes_std_600,0.0004
+Bot,101,14,src_n_600,0.0003
+Bot,101,15,src_n_60,0.0003
+BruteForce,101,1,src_uports_60,0.6276
+BruteForce,101,2,src_uports_600,0.0925
+BruteForce,101,3,Average Packet Size,0.0851
+BruteForce,101,4,Down/Up Ratio,0.0574
+BruteForce,101,5,Bwd Packet Length Mean,0.0235
+BruteForce,101,6,Subflow Bwd Bytes,0.0208
+BruteForce,101,7,dst_n_60,0.0182
+BruteForce,101,8,dst_usrc_60,0.0118
+BruteForce,101,9,Bwd IAT Mean,0.0106
+BruteForce,101,10,src_lbytes_mean_600,0.0081
+BruteForce,101,11,Flow Bytes/s,0.0068
+BruteForce,101,12,Bwd Packet Length Max,0.0061
+BruteForce,101,13,Flow Packets/s,0.0041
+BruteForce,101,14,Bwd Packets/s,0.0031
+BruteForce,101,15,pair_frac_600,0.0026
+DoS,101,1,src_uports_60,0.6276
+DoS,101,2,src_uports_600,0.0925
+DoS,101,3,Average Packet Size,0.0851
+DoS,101,4,Down/Up Ratio,0.0574
+DoS,101,5,Bwd Packet Length Mean,0.0235
+DoS,101,6,Subflow Bwd Bytes,0.0208
+DoS,101,7,dst_n_60,0.0182
+DoS,101,8,dst_usrc_60,0.0118
+DoS,101,9,Bwd IAT Mean,0.0106
+DoS,101,10,src_lbytes_mean_600,0.0081
+DoS,101,11,Flow Bytes/s,0.0068
+DoS,101,12,Bwd Packet Length Max,0.0061
+DoS,101,13,Flow Packets/s,0.0041
+DoS,101,14,Bwd Packets/s,0.0031
+DoS,101,15,pair_frac_600,0.0026
+Scan,101,1,Total Bwd packets,0.5745
+Scan,101,2,Packet Length Max,0.3267
+Scan,101,3,Subflow Bwd Bytes,0.0579
+Scan,101,4,Fwd Packet Length Mean,0.0219
+Scan,101,5,src_fail_60,0.0035
+Scan,101,6,Fwd Segment Size Avg,0.003
+Scan,101,7,Active Max,0.0013
+Scan,101,8,src_lbytes_mean_600,0.0012
+Scan,101,9,Total TCP Flow Time,0.0011
+Scan,101,10,Active Mean,0.001
+Scan,101,11,src_rst_60,0.0006
+Scan,101,12,Bwd Header Length,0.0006
+Scan,101,13,src_lbytes_mean_60,0.0005
+Scan,101,14,Fwd IAT Total,0.0005
+Scan,101,15,Fwd IAT Min,0.0004
+Web,101,1,src_uports_60,0.6276
+Web,101,2,src_uports_600,0.0925
+Web,101,3,Average Packet Size,0.0851
+Web,101,4,Down/Up Ratio,0.0574
+Web,101,5,Bwd Packet Length Mean,0.0235
+Web,101,6,Subflow Bwd Bytes,0.0208
+Web,101,7,dst_n_60,0.0182
+Web,101,8,dst_usrc_60,0.0118
+Web,101,9,Bwd IAT Mean,0.0106
+Web,101,10,src_lbytes_mean_600,0.0081
+Web,101,11,Flow Bytes/s,0.0068
+Web,101,12,Bwd Packet Length Max,0.0061
+Web,101,13,Flow Packets/s,0.0041
+Web,101,14,Bwd Packets/s,0.0031
+Web,101,15,pair_frac_600,0.0026
+Bot,2024,1,src_uhosts_600,0.9236
+Bot,2024,2,pair_frac_600,0.0602
+Bot,2024,3,src_rst_600,0.0028
+Bot,2024,4,src_fail_600,0.0027
+Bot,2024,5,src_uports_600,0.0026
+Bot,2024,6,ACK Flag Count,0.0025
+Bot,2024,7,Bwd Header Length,0.0018
+Bot,2024,8,Total TCP Flow Time,0.0008
+Bot,2024,9,src_n_600,0.0006
+Bot,2024,10,src_lbytes_std_600,0.0005
+Bot,2024,11,src_lbytes_mean_600,0.0004
+Bot,2024,12,src_n_60,0.0004
+Bot,2024,13,Fwd PSH Flags,0.0004
+Bot,2024,14,Fwd Header Length,0.0001
+Bot,2024,15,pair_n_600,0.0001
+BruteForce,2024,1,src_uports_60,0.6018
+BruteForce,2024,2,src_uports_600,0.1274
+BruteForce,2024,3,Packet Length Mean,0.0929
+BruteForce,2024,4,Total TCP Flow Time,0.0656
+BruteForce,2024,5,Fwd Packet Length Mean,0.0204
+BruteForce,2024,6,SYN Flag Count,0.0167
+BruteForce,2024,7,Bwd Packet Length Max,0.0154
+BruteForce,2024,8,src_fail_600,0.0097
+BruteForce,2024,9,Subflow Bwd Bytes,0.0078
+BruteForce,2024,10,Bwd Packets/s,0.0062
+BruteForce,2024,11,Fwd Packet Length Min,0.0044
+BruteForce,2024,12,Flow Bytes/s,0.0044
+BruteForce,2024,13,Bwd Packet Length Mean,0.0026
+BruteForce,2024,14,Fwd Bytes/Bulk Avg,0.0025
+BruteForce,2024,15,src_lbytes_mean_600,0.0022
+DoS,2024,1,src_uports_60,0.6018
+DoS,2024,2,src_uports_600,0.1274
+DoS,2024,3,Packet Length Mean,0.0929
+DoS,2024,4,Total TCP Flow Time,0.0656
+DoS,2024,5,Fwd Packet Length Mean,0.0204
+DoS,2024,6,SYN Flag Count,0.0167
+DoS,2024,7,Bwd Packet Length Max,0.0154
+DoS,2024,8,src_fail_600,0.0097
+DoS,2024,9,Subflow Bwd Bytes,0.0078
+DoS,2024,10,Bwd Packets/s,0.0062
+DoS,2024,11,Fwd Packet Length Min,0.0044
+DoS,2024,12,Flow Bytes/s,0.0044
+DoS,2024,13,Bwd Packet Length Mean,0.0026
+DoS,2024,14,Fwd Bytes/Bulk Avg,0.0025
+DoS,2024,15,src_lbytes_mean_600,0.0022
+Scan,2024,1,Total TCP Flow Time,0.4262
+Scan,2024,2,Fwd Packet Length Mean,0.1591
+Scan,2024,3,Bwd Packet Length Mean,0.0903
+Scan,2024,4,dst_n_60,0.0781
+Scan,2024,5,Subflow Fwd Bytes,0.0755
+Scan,2024,6,Total Fwd Packet,0.0575
+Scan,2024,7,Bwd Packet Length Max,0.0277
+Scan,2024,8,Fwd Bytes/Bulk Avg,0.0232
+Scan,2024,9,src_portratio_60,0.0078
+Scan,2024,10,Packet Length Mean,0.0063
+Scan,2024,11,Subflow Bwd Bytes,0.006
+Scan,2024,12,Bwd Packet Length Std,0.0054
+Scan,2024,13,src_n_60,0.0052
+Scan,2024,14,pair_n_600,0.0036
+Scan,2024,15,Total Length of Fwd Packet,0.0036
+Web,2024,1,src_uports_60,0.6018
+Web,2024,2,src_uports_600,0.1274
+Web,2024,3,Packet Length Mean,0.0929
+Web,2024,4,Total TCP Flow Time,0.0656
+Web,2024,5,Fwd Packet Length Mean,0.0204
+Web,2024,6,SYN Flag Count,0.0167
+Web,2024,7,Bwd Packet Length Max,0.0154
+Web,2024,8,src_fail_600,0.0097
+Web,2024,9,Subflow Bwd Bytes,0.0078
+Web,2024,10,Bwd Packets/s,0.0062
+Web,2024,11,Fwd Packet Length Min,0.0044
+Web,2024,12,Flow Bytes/s,0.0044
+Web,2024,13,Bwd Packet Length Mean,0.0026
+Web,2024,14,Fwd Bytes/Bulk Avg,0.0025
+Web,2024,15,src_lbytes_mean_600,0.0022

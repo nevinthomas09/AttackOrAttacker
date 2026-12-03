@@ -1,0 +1,8 @@
+category,flows,mean_other_attack_share,pct_flows_with_any_other_attack,mean_benign_share
+Bot,736,0.0,0.0,0.863
+BruteForce,6933,0.0,0.0,0.0
+DoS,266778,0.0,0.0,0.0
+Heartbleed,11,0.0,0.0,0.3025
+Infiltration,36,0.5474,66.67,0.4467
+Scan,7695,0.0003,78.35,0.0536
+Web,104,0.0,0.0,0.0

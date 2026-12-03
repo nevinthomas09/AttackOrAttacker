@@ -1,0 +1,16 @@
+[tier3] gbm_flow_category_bal_botbenign | seeds [42, 7, 13, 101, 2024] | units ['Bot']
+seed   42 | held out Bot         recall@1% 0.000 | fpr 0.0093 | removed 415,801 benign training flows of 5 Bot hosts | 13s
+seed    7 | held out Bot         recall@1% 0.000 | fpr 0.0162 | removed 416,053 benign training flows of 5 Bot hosts | 13s
+seed   13 | held out Bot         recall@1% 0.000 | fpr 0.0169 | removed 415,738 benign training flows of 5 Bot hosts | 15s
+seed  101 | held out Bot         recall@1% 0.285 | fpr 0.0088 | removed 416,010 benign training flows of 5 Bot hosts | 15s
+seed 2024 | held out Bot         recall@1% 0.001 | fpr 0.0101 | removed 415,645 benign training flows of 5 Bot hosts | 24s
+
+Per held-out unit (mean over seeds): recall at each FPR budget, PR-AUC vs chance, achieved FPR
+                                         recall@0.1%  recall@1%  recall@5%  pr_auc  pr_chance  fpr@1%
+model                           heldout                                                              
+gbm_flow_category_bal_botbenign Bot              0.0     0.0573     0.6057  0.0478     0.0034  0.0123
+
+Macro recall@1% across held-out units (mean ± std over seeds):
+                                   mean     std
+model                                          
+gbm_flow_category_bal_botbenign  0.0573  0.1275
